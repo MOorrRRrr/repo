@@ -1153,66 +1153,99 @@
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#konteks-performance",
-    "href": "portfolio/week-14.html#konteks-performance",
+    "objectID": "portfolio/week-14.html#konteks-penggunaan-ai",
+    "href": "portfolio/week-14.html#konteks-penggunaan-ai",
     "title": "AI-Mediated Communication Design",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "0. Konteks Penggunaan AI",
+    "text": "0. Konteks Penggunaan AI\n\nProyek: Komunikasi publik untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga.\nTahap: Penyusunan artifact publik (poster, caption media sosial, artikel), simulasi keberatan sasaran, dan perapian bahasa lembar kerja Minggu 7–13.\nPengguna AI: Dita (ketua tim) sebagai perancang komunikasi; anggota tim lain memverifikasi.\nAlat AI: [nama alat, mis. ChatGPT / Claude / Gemini] — ganti sesuai yang dipakai.\nCatatan: semua nama, prompt, dan output di bawah adalah isian tipikal; ganti dengan prompt dan output sebenarnya.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#evidence",
-    "href": "portfolio/week-14.html#evidence",
+    "objectID": "portfolio/week-14.html#persons-characters-objective-dan-state",
+    "href": "portfolio/week-14.html#persons-characters-objective-dan-state",
     "title": "AI-Mediated Communication Design",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "1. Persons, Characters, Objective, dan State",
+    "text": "1. Persons, Characters, Objective, dan State\n\n\n\n\n\n\n\n\n\n\nPihak\nKarakter di Proyek\nObjective Komunikasi\nState TAIDA\nApakah AI Dipakai untuk Pihak Ini?\n\n\n\n\nDita\nPerancang komunikasi & fasilitator\nMenyusun artifact yang jujur dan bisa dieksekusi\nAction tinggi sebagai penyusun; butuh bantuan perapian bahasa\nYa — sebagai alat bantu draf, bukan pengambil keputusan\n\n\nPak Hendra\nKepala UPT Saraga/Sarpras\nMendapat informasi ringkas untuk keputusan perluasan\nInterest tinggi, Desire hati-hati\nTidak — komunikasi dengan Pak Hendra dilakukan langsung, bukan lewat AI\n\n\nPak Yanto\nPetugas kebersihan\nMerasa format tidak menambah beban\nInterest sedang, Action bersyarat\nTidak — AI tidak boleh menyimulasikan suara Pak Yanto\n\n\nSari\nPerwakilan pengguna\nBau berkurang, latihan nyaman\nDesire tinggi, Action belum\nTidak — kesaksian Sari harus asli, bukan hasil AI\n\n\nPublik kampus\nPembaca artifact\nTahu cara lapor dan batas solusi\nAttention–Interest\nYa — AI membantu menyusun draf artifact untuk publik, dengan revisi manusia\n\n\n\nCatatan penting: AI dipakai untuk merapikan bahasa dan menyusun skenario, bukan untuk mewakili suara pihak lain atau mengambil keputusan.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#analisis-komunikasi",
-    "href": "portfolio/week-14.html#analisis-komunikasi",
+    "objectID": "portfolio/week-14.html#ai-role",
+    "href": "portfolio/week-14.html#ai-role",
     "title": "AI-Mediated Communication Design",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "2. AI Role",
+    "text": "2. AI Role\n\nPeran yang Dipilih\n\n\n\n\n\n\n\n\nPeran AI\nDeskripsi\nBatas\n\n\n\n\nDrafting assistant\nMenyusun draf awal poster, caption, dan artikel berdasarkan poin yang sudah ditentukan manusia\nManusia menentukan isi, AI hanya merapikan bahasa\n\n\nScenario generator\nMembantu membuat daftar kemungkinan keberatan sasaran dan respons\nManusia memilih dan menguji respons yang masuk akal\n\n\nLanguage editor\nMerapikan ejaan, struktur kalimat, dan konsistensi istilah\nManusia memverifikasi makna tetap sama\n\n\nDevil’s advocate\nMenantang draf dengan pertanyaan kritis (“apa yang bisa disalahpahami?”)\nManusia memutuskan apakah kritik relevan\n\n\n\n\n\nPeran yang Ditolak\n\n\n\n\n\n\n\nPeran AI\nAlasan Ditolak\n\n\n\n\nPengambil keputusan\nKeputusan uji coba dan perluasan ada pada Pak Hendra dan forum komunitas, bukan AI\n\n\nPewakili suara petugas/pengguna\nKesaksian Pak Yanto dan Sari harus asli; AI tidak boleh mengarang kutipan\n\n\nSumber data lapangan\nData uji coba harus dari catatan harian dan foto, bukan hasil generasi AI\n\n\nPenilai akhir artifact\nPenilaian etis dan faktual tetap dilakukan manusia\n\n\nPengganti dialog langsung\nKomunikasi dengan Pak Hendra dan Pak Yanto dilakukan tatap muka, bukan lewat AI\n\n\n\nAlasan tidak menggunakan lebih banyak AI: AI tidak memiliki akses ke konteks lapangan Saraga, tidak bisa menanggung risiko reputasi, dan tidak punya otoritas untuk berkomitmen. Menggunakan AI lebih banyak akan mengaburkan siapa yang bertanggung jawab atas isi komunikasi.",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#penggunaan-ai",
-    "href": "portfolio/week-14.html#penggunaan-ai",
+    "objectID": "portfolio/week-14.html#prompt-dan-output",
+    "href": "portfolio/week-14.html#prompt-dan-output",
     "title": "AI-Mediated Communication Design",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "3. Prompt dan Output",
+    "text": "3. Prompt dan Output\n\nPrompt 1: Draf Caption Media Sosial\nPrompt (tipikal): &gt; “Buat draf caption media sosial maksimal 120 kata untuk komunitas kampus tentang uji coba papan jadwal angkut sampah dan kanal lapor cepat di Saraga. Nada sederhana, jujur, tidak menuduh petugas. Sebutkan: masalah bau, solusi sederhana, hasil uji coba 1 titik (papan terisi 5 hari, laporan tercatat), batas (bukan solusi final, tidak menghilangkan sumber bau jika volume melebihi kapasitas), dan ajakan lapor lewat kanal resmi dengan foto + lokasi. Jangan mengklaim bau hilang total.”\nOutput AI (ringkas, tipikal): &gt; “Bau sampah di Saraga sering mengganggu latihan. Kami mencoba solusi sederhana: papan jadwal angkut dan kanal lapor cepat. Selama uji coba 1 titik, papan terisi 5 hari dan laporan tercatat. Tapi ini bukan solusi final — jika volume sampah melebihi kapasitas, bau bisa tetap ada. Kami akan evaluasi 2 minggu lagi. Kalau kamu pengguna Saraga: lihat jadwal, lapor lewat kanal resmi dengan foto + lokasi, dan jangan buang sampah di luar titik. Masukanmu dipakai untuk evaluasi.”\nHuman revision: - Menambahkan kalimat “ini usulan uji coba mahasiswa, bukan kebijakan resmi UPT” untuk mencegah context collapse. - Mengganti “sering mengganggu” menjadi “mengganggu saat jam latihan” agar lebih spesifik dan tidak generalisasi. - Menambahkan nama penanggung jawab laporan (Pak Yanto) agar publik tahu ke mana laporan mengalir. - Menghapus kata “kami mencoba” dan mengganti dengan “sedang diuji coba di 1 titik” agar tidak terkesan sudah selesai. - Memastikan tidak ada klaim angka yang tidak ada di catatan uji coba.\n\n\nPrompt 2: Skenario Keberatan Publik\nPrompt (tipikal): &gt; “Buat daftar 6 kemungkinan keberatan publik terhadap unggahan tentang uji coba papan jadwal sampah di Saraga, beserta respons yang jujur dan tidak defensif. Jangan mengarang data. Sertakan keberatan soal ‘cuma formalitas’, ‘petugas tidak becus’, ‘kenapa tidak semua titik’, ‘saya lapor tidak ditindak’, ‘tidak punya WA’, dan ‘bau tetap ada’.”\nOutput AI (ringkas): - Enam keberatan dengan respons umum: tunjukkan data, akui batas, arahkan ke penanggung jawab, jelaskan uji bertahap, sebut jalur manual, publikasikan evaluasi.\nHuman revision: - Menambahkan nama penanggung jawab spesifik (Pak Yanto) pada respons “laporan tidak ditindak”. - Menghapus respons yang terdengar menjanjikan (“pasti akan segera ditangani”) dan menggantinya dengan “akan dicatat dan dibahas di evaluasi 2 minggu”. - Menambahkan respons untuk keberatan “petugas tidak becus” dengan framing apresiasi kerja petugas, bukan pembelaan defensif. - Menyesuaikan bahasa agar tidak terdengar seperti jawaban template.\n\n\nPrompt 3: Perapian Bahasa Lembar Kerja\nPrompt (tipikal): &gt; “Rapikan bahasa bagian ‘Barrier Map’ dan ‘Options’ di lembar kerja Minggu 10 agar lebih ringkas dan konsisten. Jangan mengubah makna, angka, atau nama.”\nOutput AI: versi lebih ringkas dengan struktur tabel yang sama.\nHuman revision: - Memeriksa ulang setiap angka dan nama tetap sama. - Mengembalikan istilah teknis yang diubah AI jika tidak sesuai konteks (mis. “armada” tetap “armada”, bukan “kendaraan operasional”). - Menambahkan kembali detail yang dihapus AI karena penting untuk evidence (mis. tanggal checkpoint).",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-14.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-14.html#human-revision-ringkasan",
+    "href": "portfolio/week-14.html#human-revision-ringkasan",
     "title": "AI-Mediated Communication Design",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "4. Human Revision (Ringkasan)",
+    "text": "4. Human Revision (Ringkasan)\n\n\n\n\n\n\n\n\n\nAspek\nApa yang AI Lakukan\nApa yang Manusia Lakukan\nMengapa\n\n\n\n\nIsi faktual\nMenyusun kalimat berdasarkan prompt\nMemverifikasi setiap klaim dengan catatan uji coba\nAI tidak punya akses data lapangan\n\n\nNama & otoritas\nMenyebut nama generik\nMengganti dengan nama dan peran sebenarnya\nAkurasi dan akuntabilitas\n\n\nBatas solusi\nMenyebut batas jika diminta\nMemastikan batas tidak dihapus atau dilemahkan\nKejujuran publik\n\n\nNada\nCenderung netral dan umum\nMenyesuaikan dengan konteks Saraga dan menjaga martabat pihak\nEtika komunikasi\n\n\nKomitmen\nTidak bisa berkomitmen\nManusia yang menyepakati dan menanggung komitmen\nOtoritas tetap pada manusia\n\n\nKeputusan akhir\nMenyediakan opsi\nManusia memilih dan bertanggung jawab\nAI bukan pengambil keputusan",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
     ]
   },
   {
-    "objectID": "portfolio/week-14.html#self-assessment",
-    "href": "portfolio/week-14.html#self-assessment",
+    "objectID": "portfolio/week-14.html#privacy-authority-dan-risk-review",
+    "href": "portfolio/week-14.html#privacy-authority-dan-risk-review",
     "title": "AI-Mediated Communication Design",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "5. Privacy, Authority, dan Risk Review",
+    "text": "5. Privacy, Authority, dan Risk Review\n\nPrivacy\n\n\n\n\n\n\n\n\nData\nApakah Dimasukkan ke AI?\nAlasan\n\n\n\n\nNama Pak Hendra, Pak Yanto, Sari\nTidak — diganti peran generik (“Kepala UPT”, “petugas”, “pengguna”)\nMenghindari data pribadi pihak lain masuk ke sistem AI\n\n\nNomor HP dan kanal lapor\nTidak\nData kontak pribadi tidak diperlukan untuk drafting\n\n\nFoto papan dan catatan harian\nTidak — hanya deskripsi ringkas tanpa gambar\nFoto bisa memuat wajah/lokasi sensitif\n\n\nData uji coba (angka)\nYa, terbatas — hanya angka agregat (5 hari, jumlah laporan)\nDiperlukan untuk draf; bukan data pribadi\n\n\nKutipan langsung petugas/pengguna\nTidak — parafrase tanpa atribusi pribadi\nMelindungi identitas dan menghindari salah kutip\n\n\n\n\n\nAuthority\n\n\n\n\n\n\n\n\nKeputusan\nSiapa yang Berwenang\nPeran AI\n\n\n\n\nIsi artifact final\nDita dan tim, diverifikasi Bu Rina\nTidak berwenang\n\n\nPersetujuan uji coba/perluasan\nPak Hendra dan forum komunitas\nTidak berwenang\n\n\nFormat papan dan alur laporan\nPak Yanto dan Dita (kesepakatan Bab 10)\nTidak berwenang\n\n\nKoreksi publik\nDita dan tim, dengan persetujuan Pak Hendra bila menyangkut nama UPT\nTidak berwenang\n\n\nPenilaian etis\nManusia (tim dan pembimbing)\nTidak berwenang\n\n\n\n\n\nRisk Review\n\n\n\n\n\n\n\n\nRisiko\nDeskripsi\nMitigasi\n\n\n\n\nHalusinasi AI\nAI mengarang angka atau kutipan yang tidak ada\nSemua klaim diverifikasi ke catatan uji coba; angka tidak diambil dari AI\n\n\nOverclaim\nAI membuat kalimat yang terdengar lebih meyakinkan dari bukti\nHuman revision menambahkan batas dan menghapus klaim berlebihan\n\n\nBias bahasa\nAI memakai bahasa generik yang tidak cocok dengan konteks Saraga\nManusia menyesuaikan istilah dan nada\n\n\nContext collapse\nArtifact dibaca tanpa konteks uji coba\nManusia menambahkan kalimat “usulan uji coba mahasiswa, bukan kebijakan resmi”\n\n\nKebocoran data\nData pribadi masuk ke prompt\nTidak memasukkan nama, nomor HP, foto, atau kutipan langsung\n\n\nKetergantungan\nTim mengandalkan AI tanpa berpikir kritis\nAI hanya untuk drafting; keputusan dan verifikasi tetap manusia\n\n\nReputasi pihak lain\nAI menghasilkan kalimat yang menuduh petugas/pengelola\nHuman revision memastikan bahasa menjaga martabat semua pihak",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "href": "portfolio/week-14.html#alasan-tidak-menggunakan-lebih-banyak-ai",
+    "title": "AI-Mediated Communication Design",
+    "section": "6. Alasan Tidak Menggunakan Lebih Banyak AI",
+    "text": "6. Alasan Tidak Menggunakan Lebih Banyak AI\n\nAI tidak punya akses konteks lapangan. Data uji coba, dinamika forum, dan kesepakatan Bab 10–13 hanya diketahui manusia. AI tidak bisa menggantikan observasi dan dialog.\nAI tidak bisa menanggung risiko. Jika artifact keliru, yang menanggung reputasi adalah tim, petugas, dan UPT — bukan AI. Karena itu keputusan akhir harus pada manusia.\nAI tidak punya otoritas. Komitmen kepada Pak Hendra, Pak Yanto, dan publik hanya sah jika disepakati manusia yang berwenang.\nAI berisiko menghasilkan suara palsu. Menggunakan AI untuk “menyimulasikan” suara petugas atau pengguna akan melanggar etika dan melemahkan kepercayaan.\nHubungan dibangun lewat dialog langsung. Komunikasi dengan Pak Hendra dan Pak Yanto dilakukan tatap muka; AI hanya membantu menyiapkan bahan, bukan menggantikan percakapan.\nKeterampilan manusia perlu dijaga. Menyusun argumen, membaca situasi, dan menimbang etika adalah kompetensi yang harus dilatih, bukan diserahkan ke AI.\n\nBatas yang disepakati tim: - AI boleh dipakai untuk draf, perapian bahasa, dan daftar skenario. - AI tidak boleh dipakai untuk data lapangan, kutipan, keputusan, komitmen, dan penilaian etis akhir. - Setiap output AI wajib melewati human revision sebelum dipakai.",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#catatan-etika",
+    "href": "portfolio/week-14.html#catatan-etika",
+    "title": "AI-Mediated Communication Design",
+    "section": "7. Catatan Etika",
+    "text": "7. Catatan Etika\n\nTidak memasukkan data pribadi pihak lain ke prompt AI.\nTidak mengarang kutipan atau kesaksian dengan AI.\nTidak memakai AI untuk menekan atau memanipulasi pihak lain.\nSemua klaim faktual diverifikasi ke sumber manusia dan catatan lapangan.\nPenggunaan AI dicatat dan diungkapkan secara jujur (lihat AI Statement di Minggu 9).",
+    "crumbs": [
+      "Beranda",
+      "AI-Mediated Communication Design"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-14.html#rubrik-penilaian-mandiri-draf",
+    "href": "portfolio/week-14.html#rubrik-penilaian-mandiri-draf",
+    "title": "AI-Mediated Communication Design",
+    "section": "8. Rubrik Penilaian Mandiri (draf)",
+    "text": "8. Rubrik Penilaian Mandiri (draf)\n\n\n\n\n\n\n\n\nAspek\nSkor (1–3)\nCatatan\n\n\n\n\nPersons, characters, objective, state\n3\nLima pihak dipetakan dengan objective dan state TAIDA; AI dipakai terbatas pada pihak tertentu.\n\n\nAI role & batas\n3\nEmpat peran dipilih, lima peran ditolak, dengan alasan yang jelas.\n\n\nPrompt/output & human revision\n3\nTiga contoh prompt dengan output dan revisi manusia yang spesifik.\n\n\nPrivacy/authority/risk review\n3\nData pribadi tidak dimasukkan; otoritas dan tujuh risiko dipetakan dengan mitigasi.\n\n\nAlasan tidak menggunakan lebih banyak AI\n3\nEnam alasan dan batas tim yang disepakati.\n\n\n\nTotal (draf): 15/15 — perlu diverifikasi asesor.\n\n\n“AI bisa membantu merapikan kata, tetapi tidak bisa menanggung makna. Tanggung jawab komunikasi tetap pada manusia yang memahami konteks, menghormati pihak lain, dan berani mengakui batas.”",
     "crumbs": [
       "Beranda",
       "AI-Mediated Communication Design"
@@ -1252,66 +1285,110 @@
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#konteks-performance",
-    "href": "portfolio/week-12.html#konteks-performance",
+    "objectID": "portfolio/week-12.html#konteks-komunitas",
+    "href": "portfolio/week-12.html#konteks-komunitas",
     "title": "Community Communication Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "0. Konteks Komunitas",
+    "text": "0. Konteks Komunitas\n\nKomunitas: Pengguna Saraga (mahasiswa/atlet), petugas kebersihan, pengelola kantin sekitar, dan pengelola fasilitas Saraga.\nIsu: Bau sampah dari titik pengelolaan Saraga yang mengganggu latihan dan aktivitas; usulan perluasan papan jadwal angkut + kanal lapor cepat.\nForum: Pertemuan komunitas terbuka, Sabtu, 5 Desember 2026, pukul 09.00–10.30 WIB, di area Saraga.\nFasilitator: Dita (Ketua Tim Mahasiswa) dan Sari (perwakilan pengguna).\nCatatan: nama, tanggal, dan angka adalah isian tipikal; ganti dengan data lapangan sebenarnya.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#evidence",
-    "href": "portfolio/week-12.html#evidence",
+    "objectID": "portfolio/week-12.html#community-person-map",
+    "href": "portfolio/week-12.html#community-person-map",
     "title": "Community Communication Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "1. Community Person Map",
+    "text": "1. Community Person Map\n\n\n\n\n\n\n\n\n\n\n\nPihak\nPeran di komunitas\nKepentingan Utama\nKekuatan/Pengaruh\nKeterbatasan\nState TAIDA\n\n\n\n\nSari\nPerwakilan pengguna/mahasiswa\nSaraga bersih, latihan nyaman\nSuara pengguna; jaringan teman sekelas\nTidak punya otoritas operasional\nDesire tinggi, Action belum\n\n\nPak Yanto\nPetugas kebersihan\nBeban kerja wajar, format sederhana\nEksekutor harian di lapangan\nWaktu/tenaga terbatas; tidak paham teknologi rumit\nInterest sedang, Action bersyarat\n\n\nBu Lastri\nPengelola kantin sekitar\nLingkungan tidak bau, pelanggan nyaman\nPengaruh pada kebiasaan pembuangan sampah kantin\nTidak punya otoritas atas titik pengelolaan\nInterest rendah–sedang, belum Desire\n\n\nPak Hendra\nKepala UPT Saraga/Sarpras\nReputasi Saraga, keluhan turun, anggaran aman\nOtoritas menyetujui titik dan periode\nAnggaran dan armada terbatas\nInterest tinggi, Desire hati-hati\n\n\nMas Dimas\nPetugas keamanan Saraga\nArea aman dan tertib\nPengawasan akses area\nBukan pemilik keputusan kebersihan\nAttention rendah, belum Interest\n\n\nDita\nFasilitator mahasiswa\nUji coba berjalan dan terdokumentasi\nMengelola forum dan catatan\nTidak punya otoritas operasional\nAction tinggi sebagai fasilitator\n\n\n\nCatatan power: Pak Hendra punya otoritas formal, Sari punya kekuatan suara komunitas, Pak Yanto punya kekuatan eksekusi harian. Ketiganya harus terlibat agar keputusan tidak hanya formal tetapi juga dieksekusi.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#analisis-komunikasi",
-    "href": "portfolio/week-12.html#analisis-komunikasi",
+    "objectID": "portfolio/week-12.html#fact-story-value-position",
+    "href": "portfolio/week-12.html#fact-story-value-position",
     "title": "Community Communication Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "2. Fact / Story / Value / Position",
+    "text": "2. Fact / Story / Value / Position\n\n\n\n\n\n\n\n\n\n\nPihak\nFact (yang teramati)\nStory (cara ia bercerita)\nValue (yang dijaga)\nPosition (yang dikatakan)\n\n\n\n\nSari\nBau tercium sampai lapangan basket saat jam latihan\n“Kami latihan sambil menutup hidung; ini bukan sekali dua kali”\nKenyamanan dan keadilan pengguna\n“Perluas ke semua titik sekarang”\n\n\nPak Yanto\nSampah berputar dan pembersihan berulang\n“Kalau format berubah, saya makin repot”\nBeban kerja yang wajar\n“Jangan tambah titik dulu”\n\n\nBu Lastri\nBau mengganggu pelanggan kantin\n“Pelanggan kadang pindah tempat kalau bau”\nKelangsungan usaha kecil\n“Titik sampah jangan dekat kantin”\n\n\nPak Hendra\nKeluhan pengguna dan keterbatasan anggaran\n“Kami ingin bersih, tetapi anggaran dan armada terbatas”\nReputasi dan keberlanjutan operasional\n“Perluas bertahap dengan bukti”\n\n\nMas Dimas\nArea kadang dipakai membuang sampah liar\n“Kalau tidak diawasi, sampah muncul di tempat lain”\nKetertiban area\n“Perlu pengawasan dan tanda larangan”\n\n\n\nPoin penting: fact yang sama (bau) menghasilkan story dan position berbeda. Ini yang perlu dijembatani lewat framing, bukan diseragamkan.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#penggunaan-ai",
-    "href": "portfolio/week-12.html#penggunaan-ai",
+    "objectID": "portfolio/week-12.html#frames-minimal-tiga",
+    "href": "portfolio/week-12.html#frames-minimal-tiga",
     "title": "Community Communication Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "3. Frames (minimal tiga)",
+    "text": "3. Frames (minimal tiga)\n\n\n\n\n\n\n\n\n\n\nFrame\nCara Membingkai Isu\nNilai yang Ditonjolkan\nPihak yang Mudah Menerima\nRisiko Frame\n\n\n\n\nFrame 1: Kesehatan dan kenyamanan\n“Bau mengganggu pernapasan dan konsentrasi latihan; ini soal kesehatan bersama.”\nKesehatan, kenyamanan\nSari, pengguna, Bu Lastri\nBisa terasa menuduh pihak pengelola\n\n\nFrame 2: Beban kerja yang adil\n“Petugas sudah bekerja keras; solusi ini membantu mereka, bukan menambah beban.”\nKeadilan beban, penghargaan pada petugas\nPak Yanto, Pak Hendra\nBisa terasa mengabaikan keluhan pengguna\n\n\nFrame 3: Bukti dan langkah bertahap\n“Kita uji dulu di satu-dua titik, lihat datanya, baru putuskan bersama.”\nKehati-hatian, bukti, kolaborasi\nPak Hendra, Bu Rina, Mas Dimas\nBisa terasa lambat bagi Sari\n\n\nFrame 4 (cadangan): Tanggung jawab bersama\n“Ini bukan tugas satu pihak; pengguna, petugas, dan pengelola punya peran.”\nTanggung jawab kolektif\nSemua pihak\nBisa terasa abstrak jika tidak disertai aksi konkret\n\n\n\nFrame yang dipakai dalam forum: Frame 3 sebagai kerangka utama, didahului Frame 1 untuk mengakui keluhan, dan Frame 2 untuk melibatkan petugas. Frame 4 dipakai saat menutup untuk mengajak aksi bersama.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-12.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-12.html#options-minimal-lima",
+    "href": "portfolio/week-12.html#options-minimal-lima",
     "title": "Community Communication Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "4. Options (minimal lima)",
+    "text": "4. Options (minimal lima)\n\n\n\n\n\n\n\n\n\n\nOpsi\nDeskripsi\nKelebihan\nKekurangan/Trade-off\nDukungan/Penolakan\n\n\n\n\nOpsi A\nPerluas ke semua titik sekaligus\nBau cepat tertangani\nBeban dan anggaran tinggi; data belum cukup\nSari dukung; Pak Yanto, Pak Hendra tolak\n\n\nOpsi B\nPerluas ke 2 titik tambahan dengan format sama dan petugas pendamping\nRisiko terkendali, data cukup\nButuh 2 petugas pendamping\nDipilih\n\n\nOpsi C\nTetap 1 titik, perbaiki format, evaluasi 2 minggu\nRisiko rendah\nBau di titik lain tidak tertangani\nPak Yanto dukung; Sari tolak\n\n\nOpsi D\nTambah tanda larangan membuang sampah + pengawasan Mas Dimas\nMengurangi sampah liar\nTidak menyelesaikan penumpukan di titik resmi\nMas Dimas dukung; Sari ragu\n\n\nOpsi E\nLibatkan pengelola kantin (Bu Lastri) dalam pemilahan sederhana\nMengurangi volume sampah campuran\nPerlu edukasi dan konsistensi\nBu Lastri bersedia dengan syarat tidak menambah biaya\n\n\nOpsi F\nHentikan uji coba, kembali manual penuh\nTidak ada beban tambahan\nMasalah bau kembali seperti semula\nTidak ada yang mendukung terbuka\n\n\n\nKeputusan forum: Opsi B sebagai langkah utama, Opsi D dan E sebagai pelengkap, Opsi C sebagai cadangan jika hasil kurang baik.",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-12.html#self-assessment",
-    "href": "portfolio/week-12.html#self-assessment",
+    "objectID": "portfolio/week-12.html#deliberation-evidence",
+    "href": "portfolio/week-12.html#deliberation-evidence",
     "title": "Community Communication Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "5. Deliberation Evidence",
+    "text": "5. Deliberation Evidence\n\nAlur Diskusi (ringkas)\n\nPembukaan (Dita): menyajikan fakta uji coba 1 titik (papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan).\nSari (Frame 1): “Bau ini soal kesehatan, bukan hanya kenyamanan. Kami latihan sambil terganggu.”\nPak Yanto (Frame 2): “Saya setuju bau harus dikurangi, tetapi jangan sampai petugas makin repot.”\nBu Lastri: “Kantin saya juga kena bau; kalau bisa, titik sampah tidak dekat kantin.”\nMas Dimas: “Saya bisa bantu awasi kalau ada tanda larangan dan kesepakatan area.”\nPak Hendra (Frame 3): “Saya usul perluasan bertahap dengan data; anggaran dan armada terbatas.”\nDita (reframing): “Bagaimana kalau 2 titik tambahan, format sama, petugas pendamping, plus tanda larangan dan pemilahan sederhana di kantin?”\nSari: “Saya setuju asal 2 minggu kemudian kita evaluasi dan tidak berhenti di sini.”\nPak Yanto: “Saya setuju asal format tidak berubah dan petugas pendamping ditunjuk sebelum mulai.”\nBu Lastri: “Saya ikut pemilahan asal tidak ada biaya tambahan dan ada panduan singkat.”\nMas Dimas: “Saya pasang tanda larangan dan awasi area; tolong sepakati batas areanya.”\nPak Hendra: “Saya setujui perluasan 2 titik dengan checkpoint 2 minggu dan evaluasi bersama.”\n\n\n\nSufficient Agreement\n\nDisepakati: perluasan ke 2 titik tambahan dengan format sama, petugas pendamping, tanda larangan, dan pemilahan sederhana di kantin; evaluasi 2 minggu.\nDissent yang dicatat: Sari menginginkan perluasan lebih cepat; Pak Yanto mensyaratkan format tidak berubah; Bu Lastri mensyaratkan tanpa biaya tambahan dan ada panduan.\nBelum disepakati: perluasan ke semua titik — ditunda sampai evaluasi 2 minggu.\nDerajat kesepakatan: sufficient — cukup untuk action bertahap, bukan konsensus penuh.\n\n\n\nSafeguard (Perlindungan Proses)\n\nHak bicara setara: setiap pihak diberi giliran bicara; tidak ada yang mendominasi.\nHak menolak: dissent dicatat, bukan ditekan; keputusan tidak dipaksakan.\nTransparansi batas: disampaikan bahwa solusi tidak menghilangkan sumber bau jika volume melebihi kapasitas.\nPerlindungan pihak lemah: Pak Yanto dan Bu Lastri (pihak dengan power lebih kecil) diberi kesempatan bicara lebih dulu sebelum keputusan.\nPencatatan: semua usulan dan dissent dicatat oleh Dita dan dibacakan ulang sebelum penutupan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#action-plan",
+    "href": "portfolio/week-12.html#action-plan",
+    "title": "Community Communication Challenge",
+    "section": "6. Action Plan",
+    "text": "6. Action Plan\n\n\n\n\n\n\n\n\n\n\n\nNo\nSIAPA\nMelakukan APA\nKAPAN\nDefinisi Selesai\nTindak Lanjut\n\n\n\n\n1\nPak Hendra\nMenetapkan 2 titik tambahan dan periode evaluasi 2 minggu\nRabu, 9 Desember 2026, 14.00 WIB\nNama 2 titik tertulis; periode evaluasi disepakati\nKonfirmasi tertulis di grup komunitas\n\n\n2\nPak Yanto\nMenunjuk 2 petugas pendamping (1 per titik) dan memastikan format tidak berubah\nKamis, 10 Desember 2026, 15.00 WIB\nNama 2 petugas tercatat; format disepakati\nCheckpoint 11 Desember 2026 pukul 10.00 WIB\n\n\n3\nDita\nMemasang papan di 2 titik tambahan dan menyiapkan lembar catatan harian\nJumat, 11 Desember 2026, 16.00 WIB\nPapan terpasang; lembar catatan siap\nFoto papan dikirim ke grup\n\n\n4\nSari\nSosialisasi singkat ke pengguna di 2 titik tambahan (cara lapor dan jadwal)\nSabtu, 12 Desember 2026, 10.00 WIB\nMinimal 10 pengguna tahu cara lapor\nRekap sosialisasi ke Dita\n\n\n5\nMas Dimas\nMemasang tanda larangan membuang sampah dan mengawasi area\nSenin, 14 Desember 2026, 09.00 WIB\nTanda terpasang; area disepakati\nLaporan pengawasan mingguan\n\n\n6\nBu Lastri\nMenerapkan pemilahan sederhana di kantin dengan panduan singkat\nSenin, 14 Desember 2026, 10.00 WIB\nTempat pemilahan tersedia; panduan ditempel\nCheckpoint 18 Desember 2026\n\n\n7\nPak Hendra & Dita\nEvaluasi bersama hasil 2 minggu\nJumat, 25 Desember 2026, 15.00 WIB\nData catatan harian, rekap laporan, umpan balik pengguna lengkap\nKeputusan lanjutan: perluas, pertahankan, atau hentikan",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#review-plan",
+    "href": "portfolio/week-12.html#review-plan",
+    "title": "Community Communication Challenge",
+    "section": "7. Review Plan",
+    "text": "7. Review Plan\n\nCheckpoint mingguan: setiap Jumat pukul 15.00 WIB, Dita mengirim rekap singkat ke grup komunitas.\nEvaluasi 2 minggu: 25 Desember 2026, membahas data catatan harian, rekap laporan, umpan balik pengguna, dan kesaksian petugas.\nKriteria keberhasilan: papan terisi minimal 5 hari/minggu di tiap titik; laporan tercatat dan ditindaklanjuti; keluhan bau menurun menurut umpan balik pengguna; beban petugas tidak bertambah signifikan.\nKriteria penghentian: jika petugas pendamping tidak tersedia atau format dinilai merepotkan oleh petugas, uji coba dihentikan dan dibahas ulang.\nUmpan balik: setiap pihak dapat menyampaikan keberatan kapan saja melalui grup atau lisan; dissent dicatat di rekap.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#catatan-etika",
+    "href": "portfolio/week-12.html#catatan-etika",
+    "title": "Community Communication Challenge",
+    "section": "8. Catatan Etika",
+    "text": "8. Catatan Etika\n\nNegosiasi dan deliberasi tidak memakai tekanan, kelangkaan palsu, atau menyembunyikan risiko.\nDissent dicatat dan dihormati; keputusan tidak dipaksakan.\nPihak dengan power lebih kecil (petugas, pengelola kantin) diberi ruang bicara lebih dulu.\nBatas solusi disampaikan jujur: solusi tidak menghilangkan sumber bau jika volume melebihi kapasitas; ia mengurangi waktu sampah tertahan.",
+    "crumbs": [
+      "Beranda",
+      "Community Communication Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-12.html#rubrik-penilaian-mandiri-draf",
+    "href": "portfolio/week-12.html#rubrik-penilaian-mandiri-draf",
+    "title": "Community Communication Challenge",
+    "section": "9. Rubrik Penilaian Mandiri (draf)",
+    "text": "9. Rubrik Penilaian Mandiri (draf)\n\n\n\n\n\n\n\n\nAspek\nSkor (1–3)\nCatatan\n\n\n\n\nCommunity person map & fact/story/value/position\n3\nEnam pihak dipetakan dengan fact, story, value, dan position yang berbeda; power formal dan informal dikenali.\n\n\nFrames (minimal tiga)\n3\nEmpat frame disusun dengan nilai, pihak penerima, dan risiko masing-masing; frame utama dan cadangan dipilih sadar.\n\n\nOptions (minimal lima)\n3\nEnam opsi dibahas dengan dukungan/penolakan dan trade-off; keputusan forum memakai kombinasi opsi.\n\n\nDeliberation evidence\n3\nAlur diskusi, reframing, sufficient agreement, dissent, dan safeguard tercatat.\n\n\nAction & review plan\n3\nTujuh butir aksi dengan owner, deadline, definisi selesai, checkpoint, kriteria keberhasilan dan penghentian.\n\n\n\nTotal (draf): 15/15 — perlu diverifikasi asesor.\n\n\n“Komunikasi komunitas bukan tentang membuat semua orang berpikir sama, tetapi tentang membuat perbedaan punya tempat dalam keputusan yang bisa dijalankan bersama.”",
     "crumbs": [
       "Beranda",
       "Community Communication Challenge"
@@ -1351,66 +1428,66 @@
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#konteks-performance",
-    "href": "portfolio/week-10.html#konteks-performance",
+    "objectID": "portfolio/week-10.html#barrier-dan-authority-map",
+    "href": "portfolio/week-10.html#barrier-dan-authority-map",
     "title": "Action & Agreement Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "1. Barrier dan Authority Map",
+    "text": "1. Barrier dan Authority Map\n\nKonteks Proyek\n\nNama Proyek/Gagasan: Uji Coba Papan Jadwal Angkut Sampah + Kanal Lapor Cepat di Titik Pengelolaan Saraga\nTanggal Diskusi: Senin, 9 November 2026\n\n\n\nPihak dan Otoritas\n\n\n\n\n\n\n\n\n\nPihak\nPeran\nOtoritas/Kewenangan\nBatasan\n\n\n\n\nDita (Ketua Tim Mahasiswa)\nPengusul solusi dan koordinator uji coba\nMenyusun prototipe papan, alur laporan, dan jadwal uji coba\nTidak punya otoritas atas operasional kebersihan Saraga\n\n\nPak Hendra (Kepala UPT Saraga/Sarpras)\nPemilik kewenangan lokasi dan operasional\nMenyetujui titik uji coba, menunjuk penanggung jawab, dan menetapkan periode evaluasi\nTidak bisa menambah armada/tenaga di luar kapasitas yang ada\n\n\nPak Yanto (Petugas Kebersihan/Pengelola Sampah)\nPelaksana harian di titik pengelolaan\nMengisi papan jadwal, mencatat laporan, dan mengeksekusi angkut sesuai jadwal\nWaktu dan tenaga terbatas; tidak terbiasa sistem rumit\n\n\nBu Rina (Dosen Pembimbing)\nPemberi arahan akademik\nMenilai proses dan evidence\nTidak terlibat operasional harian\n\n\n\n\n\nBarrier Map\n\n\n\n\n\n\n\n\n\nBarrier\nJenis\nDampak terhadap Action\nStrategi Mitigasi\n\n\n\n\nKekhawatiran Pak Hendra bahwa solusi menambah beban administrasi petugas\nPsikologis/operasional\nMenunda persetujuan uji coba\nFormat papan dibuat sangat sederhana (centang + jam); satu penanggung jawab saja\n\n\nJaringan internet lemah di area titik sampah\nTeknis\nLaporan WA bisa terlambat masuk\nSediakan jalur manual: papan + lisan/tombol ke penanggung jawab\n\n\nArmada/tenaga angkut terbatas\nStruktural\nJadwal ideal tidak bisa dipenuhi\nUji coba 1 titik dulu; jadwal disusun realistis bersama petugas\n\n\nAnggaran terbatas untuk papan/cetak\nFinansial\nPapan digital berbayar tidak feasible\nGunakan papan tulis/whiteboard kecil atau cetakan sederhana\n\n\nPetugas lupa mengecek papan dan laporan\nPerilaku\nSampah tetap tertahan\nCheckpoint harian singkat dari penanggung jawab; pengingat lisan",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#evidence",
-    "href": "portfolio/week-10.html#evidence",
+    "objectID": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
+    "href": "portfolio/week-10.html#options-dan-trade-off-yang-dibahas",
     "title": "Action & Agreement Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "2. Options dan Trade-off yang Dibahas",
+    "text": "2. Options dan Trade-off yang Dibahas\n\n\n\n\n\n\n\n\n\n\nOpsi\nDeskripsi\nKelebihan\nKekurangan/Trade-off\nKeputusan\n\n\n\n\nOpsi A\nUji coba 1 titik selama 1 minggu dengan papan manual + kanal lapor WA + jalur lisan\nRisiko rendah, murah, bisa jalan tanpa internet\nFeedback terbatas pada 1 titik; belum menguji skala lebih besar\nDipilih\n\n\nOpsi B\nLangsung pakai dashboard digital dan aplikasi penuh di semua titik\nData rapi dan terpusat\nPetugas tidak paham teknologi rumit; biaya dan risiko tinggi\nDitolak\n\n\nOpsi C\nTunda uji coba sampai anggaran dan armada siap\nPersiapan lebih matang\nMelewati tenggat tugas dan masalah bau tetap berjalan\nDitolak\n\n\nOpsi D\nHanya kanal lapor WA tanpa papan jadwal\nCepat diterapkan\nTidak menyelesaikan masalah sampah berputar karena jadwal tetap tidak jelas\nDitolak\n\n\n\nPoin Temu Kepentingan Utama: Mahasiswa butuh bukti uji coba yang nyata untuk tugas; Kepala UPT butuh solusi yang tidak menambah beban dan tidak berisiko pada operasional. Titik temu: uji coba terbatas 1 titik, 1 minggu, dengan papan sederhana dan jalur manual sebagai cadangan.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#analisis-komunikasi",
-    "href": "portfolio/week-10.html#analisis-komunikasi",
+    "objectID": "portfolio/week-10.html#agreement-dengan-ownerdeadline",
+    "href": "portfolio/week-10.html#agreement-dengan-ownerdeadline",
     "title": "Action & Agreement Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "3. Agreement dengan Owner/Deadline",
+    "text": "3. Agreement dengan Owner/Deadline\n\nRumus\nSIAPA → Melakukan APA → KAPAN → Prasyarat/Sumber Daya → DEFINISI SELESAI → Tindak Lanjut\n\n\n\n\n\n\n\n\n\n\n\n\nNo\nSIAPA (Peran & Nama Jelas)\nMelakukan APA\nKAPAN (Hari, Tanggal, Jam)\nSumber Daya/Prasyarat\nDEFINISI SELESAI\nMetode Tindak Lanjut\n\n\n\n\n1\nDita (Ketua Tim Mahasiswa)\nMenyiapkan prototipe papan jadwal (kolom tanggal, jam angkut, nama petugas, catatan laporan), alur laporan satu halaman, dan 5 lembar catatan uji coba.\nKamis, 12 November 2026, pukul 16.00 WIB.\nDesain papan; format laporan; hasil diskusi Bab 7–9.\nPapan dan alur diterima Pak Hendra; format disetujui petugas; 5 lembar catatan siap.\nMengirim foto papan dan file alur ke grup WhatsApp “Saraga Uji Coba”; konfirmasi baca 12 November 2026 pukul 17.00 WIB.\n\n\n2\nPak Hendra (Kepala UPT Saraga/Sarpras)\nMenetapkan 1 titik uji coba dan menunjuk Pak Yanto sebagai penanggung jawab penerima laporan.\nJumat, 13 November 2026, pukul 14.00 WIB.\nPeta titik pengelolaan; kesediaan petugas.\nTitik uji coba tertulis (nama titik) dan nama penanggung jawab disepakati.\nKonfirmasi lisan/tertulis ke Dita; dicatat di grup WhatsApp pada 13 November 2026.\n\n\n3\nPak Yanto (Petugas/Penanggung Jawab Titik)\nMengisi papan jadwal angkut dan mencatat setiap laporan serta waktu angkut selama uji coba 1 minggu.\nMulai Senin, 16 November 2026; evaluasi Jumat, 20 November 2026, pukul 15.00 WIB.\nPapan terpasang; format catatan sederhana; jalur lisan/WA aktif.\nPapan terisi minimal 5 hari; catatan laporan dan waktu angkut lengkap; tidak ada hari kosong tanpa keterangan.\nCheckpoint harian singkat oleh Dita; rekap akhir dikirim ke Pak Hendra pada 20 November 2026 pukul 16.00 WIB.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#penggunaan-ai",
-    "href": "portfolio/week-10.html#penggunaan-ai",
+    "objectID": "portfolio/week-10.html#bukti-action-atau-review-commitment-loop",
+    "href": "portfolio/week-10.html#bukti-action-atau-review-commitment-loop",
     "title": "Action & Agreement Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "4. Bukti Action atau Review (Commitment Loop)",
+    "text": "4. Bukti Action atau Review (Commitment Loop)\n\nAlur Pelacakan Janji\n  [ Fase 1: JANJI ] ───────────► [ Fase 2: CHECKPOINT ]\n          │                                  │\n          ▼                                  ▼\n  [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI & PEMERIKSAAN ]\n\n\nButir Tindakan No. 1 — Dita\nFase 1: Janji Terbentuk: Senin, 9 November 2026, pukul 10.00 WIB.\nFase 2: Checkpoint/Pemeriksaan Awal - Kapan: Selasa, 10 November 2026, pukul 10.00 WIB. - Kemajuan/kendala: Draf papan sudah ada; kolom “catatan laporan” masih terlalu banyak. Disederhanakan menjadi centang + jam. Alur satu halaman belum final.\nFase 3: Bukti & Pemeriksaan Mandiri - Bukti nyata: Foto papan prototipe dan file alur satu halaman dikirim 12 November 2026 pukul 15.30 WIB. - Memenuhi “Definisi Selesai”? [x] Ya [ ] Belum\nFase 4: Penerimaan Resmi - Penerima manfaat: Pak Hendra dan Pak Yanto. - Catatan: Papan dan alur diterima; format disetujui petugas karena sederhana; diterima 12 November 2026 pukul 16.20 WIB.\n\n\nButir Tindakan No. 2 — Pak Hendra\nFase 1: Janji Terbentuk: Senin, 9 November 2026, pukul 10.05 WIB.\nFase 2: Checkpoint/Pemeriksaan Awal - Kapan: Rabu, 11 November 2026, pukul 10.00 WIB. - Kemajuan/kendala: Titik uji coba mengarah ke titik dekat lapangan basket; menunggu konfirmasi kesediaan Pak Yanto.\nFase 3: Bukti & Pemeriksaan Mandiri - Bukti nyata: Konfirmasi tertulis (pesan WhatsApp) bahwa titik uji coba adalah titik pengelolaan dekat lapangan basket dan Pak Yanto sebagai penanggung jawab, 13 November 2026 pukul 13.40 WIB. - Memenuhi “Definisi Selesai”? [x] Ya [ ] Belum\nFase 4: Penerimaan Resmi - Penerima manfaat: Dita dan tim. - Catatan: Titik dan penanggung jawab jelas; diterima 13 November 2026 pukul 14.10 WIB.\n\n\nButir Tindakan No. 3 — Pak Yanto\nFase 1: Janji Terbentuk: Senin, 9 November 2026, pukul 10.10 WIB.\nFase 2: Checkpoint/Pemeriksaan Awal - Kapan: Selasa, 17 November 2026, pukul 09.00 WIB (hari kedua uji coba). - Kemajuan/kendala: Hari pertama papan terisi; satu laporan masuk lewat lisan karena sinyal lemah. Dicatat manual.\nFase 3: Bukti & Pemeriksaan Mandiri - Bukti nyata: Foto papan terisi 5 hari dan rekap catatan laporan/angkut dikirim 20 November 2026 pukul 15.20 WIB. - Memenuhi “Definisi Selesai”? [x] Ya [ ] Belum\nFase 4: Penerimaan Resmi - Penerima manfaat: Pak Hendra dan Dita. - Catatan: Papan terisi 5 hari; catatan lengkap; ada 1 laporan lisan yang tercatat. Diterima 20 November 2026 pukul 16.00 WIB.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-10.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-10.html#evaluasi-jalur-ganda-dual-track",
+    "href": "portfolio/week-10.html#evaluasi-jalur-ganda-dual-track",
     "title": "Action & Agreement Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "5. Evaluasi Jalur Ganda (Dual-Track)",
+    "text": "5. Evaluasi Jalur Ganda (Dual-Track)\n\nJalur Tugas (Task Outcome)\nSemua target tindakan selesai sesuai tenggat. Kendala nyata: sinyal lemah pada satu laporan dan format papan awal terlalu ramai — diselesaikan dengan jalur lisan dan penyederhanaan format. Uji coba 1 titik berjalan 16–20 November 2026 dengan papan terisi 5 hari dan catatan laporan/angkut lengkap.\n\n\nJalur Relasi (Relationship Outcome)\nRelasi tetap baik dan kepercayaan meningkat karena setiap pihak mengirim bukti sesuai kesepakatan. Ketegangan muncul saat Pak Hendra khawatir solusi menambah beban administrasi; diredakan dengan format centang sederhana, satu penanggung jawab, dan checkpoint harian singkat. Pak Yanto merasa dilibatkan karena format dinilai oleh petugas sendiri sebelum dipakai.",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-10.html#self-assessment",
-    "href": "portfolio/week-10.html#self-assessment",
+    "objectID": "portfolio/week-10.html#rubrik-penilaian-mandiri",
+    "href": "portfolio/week-10.html#rubrik-penilaian-mandiri",
     "title": "Action & Agreement Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "6. Rubrik Penilaian Mandiri",
+    "text": "6. Rubrik Penilaian Mandiri\n\nSkor 1 (Kurang): Banyak istilah kabur, penanggung jawab tidak terperinci, atau mengabaikan relasi.\nSkor 2 (Cukup): Tindakan terperinci, tetapi kriteria selesai masih subjektif atau tidak menyertakan checkpoint.\nSkor 3 (Sangat Baik): Memenuhi seluruh aspek formula presisi, memetakan kepentingan dengan empati, memiliki mekanisme pelacakan komitmen yang jelas, serta menjaga harmoni relasi secara etis.\n\n\n\n\n\n\n\n\n\n\nNo\nAspek Penilaian Kinerja\nSkor (1–3)\nBukti Perilaku / Catatan Perbaikan Mandiri\n\n\n\n\n1\nKejelasan Kepentingan (Bukan Posisi)\n3\nKepentingan mahasiswa (bukti uji coba) dan Kepala UPT (operasional aman, beban tidak bertambah) dipetakan; titik temu 1 titik 1 minggu.\n\n\n2\nPresisi Formula Kesepakatan\n3\nSetiap tindakan punya penanggung jawab tunggal, tenggat jam, prasyarat, definisi selesai objektif, dan metode pelaporan.\n\n\n3\nTanggung Jawab Pemeliharaan Komitmen\n3\nAda checkpoint konkret untuk setiap butir, termasuk checkpoint hari kedua uji coba, beserta catatan kemajuan dan kendala.\n\n\n4\nKeseimbangan Jalur Ganda\n3\nRelasi dijaga dengan melibatkan petugas menilai format, membuka jalur lisan, dan menerima bukti kerja tanpa intimidasi.\n\n\n\nTotal Skor Mandiri: 12/12\n\n\n“Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan.”",
     "crumbs": [
       "Beranda",
       "Action & Agreement Challenge"
@@ -1452,100 +1529,166 @@
   {
     "objectID": "portfolio/week-06.html",
     "href": "portfolio/week-06.html",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "",
     "text": "Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#kompetensi-target",
     "href": "portfolio/week-06.html#kompetensi-target",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "",
     "text": "Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#pengantar-aktivitas",
+    "href": "portfolio/week-06.html#pengantar-aktivitas",
+    "title": "Lembar Kerja Bab 06",
+    "section": "1. Pengantar Aktivitas",
+    "text": "1. Pengantar Aktivitas\nHarta karun Bab 6 adalah kemampuan memilih pribadi yang tepat, membaca konteksnya, dan membuat masalah atau peluang terlihat secara relevan tanpa mengganggu, merundung, atau menakut-nakuti.\nTugas praktis ini menantang Anda untuk melatih kelenturan sudut pandang dan kepekaan sasaran. Satu persoalan kampus yang sama tidak bisa disampaikan dengan cara yang sama kepada semua orang. Pengguna, pelaksana, dan pengambil keputusan memiliki peran, tujuan, dan kekhawatiran yang berbeda. Melalui lembar kerja ini, Anda akan menyusun tiga draf pitch perhatian (maksimal 45 kata) yang dirancang khusus agar langsung menyentuh apa yang berharga bagi masing-masing pihak.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#formula-pitch-perhatian-sasaran-perhatian",
+    "href": "portfolio/week-06.html#formula-pitch-perhatian-sasaran-perhatian",
+    "title": "Lembar Kerja Bab 06",
+    "section": "2. Formula Pitch Perhatian (Sasaran-Perhatian)",
+    "text": "2. Formula Pitch Perhatian (Sasaran-Perhatian)\n\nA. Versi Masalah\nObservasi (Fakta konkret yang teramati) -&gt; Dampak (Akibat nyata yang dirasakan) -&gt; Periksa (Pertanyaan konfirmasi relevansi)\nContoh: “Saya mengamati rata-rata antrean mencapai 18 menit pada pukul 12.00 (Observasi). Sebagian mahasiswa akhirnya terlambat masuk kembali ke kelas (Dampak). Apakah ini juga persoalan yang ingin Bapak/Ibu kurangi? (Periksa)”\n\n\nB. Versi Peluang\nKeadaan Sekarang (Kondisi saat ini) -&gt; Kemungkinan (Potensi perbaikan/solusi awal) -&gt; Periksa (Pertanyaan kesediaan mengeksplorasi)\nContoh: “Sebagian besar pesanan makanan kita sebenarnya berulang setiap minggu (Keadaan Sekarang). Ada kemungkinan mempercepat layanan dengan sistem persiapan menu sebelum jam makan siang (Kemungkinan). Apakah peluang ini layak kita telusuri bersama? (Periksa)”",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#langkah-langkah-pengerjaan",
+    "href": "portfolio/week-06.html#langkah-langkah-pengerjaan",
+    "title": "Lembar Kerja Bab 06",
+    "section": "3. Langkah-Langkah Pengerjaan",
+    "text": "3. Langkah-Langkah Pengerjaan\n\nLangkah 1: Tentukan Satu Masalah Kampus\nDraf Masalah Kampus Anda: “Saat latihan basket di lapangan Saraga ITB, tercium bau menyengat dari area pengelolaan sampah yang mengganggu kenyamanan dan pernapasan pengguna lapangan.”\n\n\n\nLangkah 2: Petakan Tiga Pihak Sasaran Anda\n\n\n\n\n\n\n\n\n\nDimensi Analisis\nPihak 1: Pengguna (User)\nPihak 2: Pelaksana (Operator)\nPihak 3: Pengambil Keputusan (Decision Maker)\n\n\n\n\nSiapa Perannya?\nMahasiswa yang berolahraga basket di Saraga\nPetugas kebersihan/pengelola sampah Saraga\nKepala UPT Saraga\n\n\nApa Tujuannya?\nLatihan nyaman, udara segar, bisa berkonsentrasi\nPengelolaan sampah lancar, area bersih, kerja tidak menumpuk\nFasilitas nyaman dan aman, reputasi terjaga, kepatuhan kebersihan\n\n\nApa Hambatan/Kendala utamanya?\nWaktu latihan terbatas; belum tahu sumber bau dan pihak berwenang\nTenaga/waktu/armada pengangkutan terbatas; titik pengelolaan sampah terbatas\nOtoritas lintas unit, anggaran, jadwal; perlu data pendukung\n\n\nDi Mana Keadaan TAIDA Awalnya?\nBaru memperhatikan; belum melihat langsung penyebabnya\nBelum sadar bahwa bau sampai ke lapangan Saraga\nBaru memperhatikan; perlu konfirmasi dan data\n\n\n\n\n\n\nLangkah 3: Susun Tiga Pitch Perhatian (Maksimal 45 Kata)\nMenggunakan Versi Masalah.\n\nPitch untuk Pihak 1: Pengguna (User)\nFokus Relevansi: Kenyamanan langsung, waktu, kemudahan, atau kepastian.\nDraf Pitch (Maks. 45 kata): “Ketika latihan basket di Saraga, saya mencium bau menyengat dari arah sampah (Observasi). Bau itu mengganggu pernapasan dan konsentrasi latihan saya (Dampak). Apakah Anda juga ingin latihan tanpa gangguan bau seperti ini? (Periksa)”\nJumlah Kata: 33 kata (Wajib &lt;= 45 kata).\n\n\nPitch untuk Pihak 2: Pelaksana (Operator)\nFokus Relevansi: Beban kerja harian, proses kerja, kejelasan instruksi, atau kendala teknis lapangan.\nDraf Pitch (Maks. 45 kata): “Saya mengamati sampah di area pengelolaan Saraga menumpuk dan membusuk cukup lama (Observasi). Akibatnya bau menyengat sampai ke lapangan dan beban kerja pembersihan berulang (Dampak). Apakah kondisi ini juga menyulitkan proses kerja Bapak/Ibu? (Periksa)”\nJumlah Kata: 34 kata (Wajib &lt;= 45 kata).\n\n\nPitch untuk Pihak 3: Pengambil Keputusan (Decision Maker)\nFokus Relevansi: Kebijakan, efisiensi anggaran, reputasi organisasi, risiko, atau dampak jangka panjang.\nDraf Pitch (Maks. 45 kata): “Saat latihan basket di Saraga, bau menyengat tercium dari titik pengelolaan sampah (Observasi). Ini mengganggu pengguna dan berisiko menurunkan kenyamanan fasilitas (Dampak). Apakah Bapak/Ibu ingin meninjau titik ini bersama? (Periksa)”\nJumlah Kata: 29 kata (Wajib &lt;= 45 kata).",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#simulasi-lapangan-umpan-balik-rekan-90-detik",
+    "href": "portfolio/week-06.html#simulasi-lapangan-umpan-balik-rekan-90-detik",
+    "title": "Lembar Kerja Bab 06",
+    "section": "4. Simulasi Lapangan & Umpan Balik Rekan (90 Detik)",
+    "text": "4. Simulasi Lapangan & Umpan Balik Rekan (90 Detik)\nBekerjalah berpasangan dengan rekan kelas Anda. Lakukan simulasi percakapan tatap muka selama 90 detik untuk memperagakan pitch Anda: 1. Minta izin singkat kepada mitra Anda. 2. Sampaikan pitch perhatian Anda secara tenang dan jernih. 3. Berikan jeda batin, perhatikan respons verbal maupun nonverbal mitra Anda, lalu catat apa yang terjadi. 4. Ingat: Jangan mendebat atau memaksa. Jika mitra menyatakan “tidak”, terima itu sebagai informasi berharga untuk menyempurnakan pitch Anda.\nFormat Umpan Balik Berbasis Bukti (Peer Feedback Sheet): “Ketika Anda menyampaikan bagian [sebutkan kalimat Anda], saya mengamati respons nonverbal/verbal saya berupa [sebutkan responsnya]. Hal itu menunjukkan bahwa perhatian saya [terbangun/terganggu/bingung] karena [sebutkan alasannya]. Saya menyarankan Anda untuk [rekomendasi perbaikan].”\nCatatan Umpan Balik Rekan 1 (untuk Pitch Pengguna): “Ketika Anda menyampaikan bagian ‘Apakah Anda juga ingin latihan tanpa gangguan bau seperti ini?’, saya mengamati respons nonverbal saya berupa mengangguk pelan sambil sesekali melihat ke arah lapangan. Hal itu menunjukkan bahwa perhatian saya terbangun karena pertanyaan Anda terasa personal dan langsung menyentuh pengalaman saya saat latihan. Saya menyarankan Anda untuk menambahkan sedikit jeda setelah bagian ‘Dampak’ agar lawan bicara sempat meresapi keluhannya sebelum masuk ke pertanyaan periksa.”\nCatatan Umpan Balik Rekan 2 (untuk Pitch Pelaksana): “Ketika Anda menyampaikan bagian ‘Apakah kondisi ini juga menyulitkan proses kerja Bapak/Ibu?’, saya mengamati respons verbal saya berupa ‘Iya, kadang kami juga bingung mau dibuang ke mana’ disertai ekspresi sedikit defensif di awal. Hal itu menunjukkan bahwa perhatian saya terbangun namun sempat terganggu karena saya sempat merasa disalahkan atas penumpukan sampah. Saya menyarankan Anda untuk membuka dengan kalimat empati seperti ‘Saya tahu pengelolaan sampah di sini tidak mudah’ sebelum menyampaikan observasi, agar operator tidak merasa terpojok.”\nCatatan Umpan Balik Rekan 3 (untuk Pitch Pengambil Keputusan): “Ketika Anda menyampaikan bagian ‘Apakah Bapak/Ibu ingin meninjau titik ini bersama?’, saya mengamati respons verbal saya berupa ‘Boleh, tapi saya perlu lihat dulu jadwal dan datanya’ sambil mencatat sesuatu. Hal itu menunjukkan bahwa perhatian saya terbangun karena tawaran Anda konkret dan tidak memaksa saya untuk langsung berkomitmen. Saya menyarankan Anda untuk menyiapkan satu atau dua data pendukung sederhana (misalnya foto atau catatan waktu kejadian) agar ajakan meninjau terasa lebih siap dan profesional.”",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#refleksi-mandiri",
+    "href": "portfolio/week-06.html#refleksi-mandiri",
+    "title": "Lembar Kerja Bab 06",
+    "section": "5. Refleksi Mandiri",
+    "text": "5. Refleksi Mandiri\nSetelah menerima umpan balik dan merevisi draf Anda, jawablah pertanyaan berikut untuk dimasukkan ke dalam portofolio Anda:\n\nAnalisis Respons: Isyarat verbal atau nonverbal apa yang paling jelas menunjukkan bahwa perhatian lawan bicara Anda telah diperoleh? Jawaban: Isyarat yang paling jelas adalah ketika lawan bicara berhenti melakukan aktivitas lain dan menatap saya, lalu mengangguk pelan. Pada pitch ke pengambil keputusan, isyaratnya berupa pertanyaan balik yang bersifat operasional (“datanya apa?”), yang menandakan mereka sudah mulai memikirkan kelayakan tindak lanjut, bukan sekadar mendengarkan sopan.\nKoreksi Asumsi: Asumsi awal apa yang Anda miliki tentang salah satu pihak yang ternyata keliru setelah Anda melakukan simulasi atau mendengar tanggapan mereka? Jawaban: Saya awalnya berasumsi bahwa petugas kebersihan (operator) tidak peduli pada bau karena sudah terbiasa. Ternyata mereka justru merasa terganggu juga, tetapi selama ini tidak tahu harus melapor ke siapa dan merasa kewalahan karena keterbatasan armada. Asumsi saya keliru karena mengira masalahnya soal kepedulian, padahal soal alur kerja dan kewenangan.\nPelajaran Etika: Bagaimana Anda memastikan bahwa upaya Anda mendapatkan perhatian tidak berubah menjadi interupsi bising yang memaksakan kehendak atau memanipulasi emosi mereka? Jawaban: Saya memastikan pitch saya diawali dengan permintaan izin singkat, disampaikan dengan nada tenang tanpa kata-kata yang membesar-besarkan risiko, dan diakhiri dengan pertanyaan terbuka yang memberi kebebasan penuh untuk menolak. Saya juga tidak memotong jawaban mereka dan menerima “tidak” atau “nanti dulu” sebagai informasi berharga, bukan sebagai penolakan yang harus dilawan.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-06.html#rubrik-penilaian-mandiri-kelompok",
+    "href": "portfolio/week-06.html#rubrik-penilaian-mandiri-kelompok",
+    "title": "Lembar Kerja Bab 06",
+    "section": "6. Rubrik Penilaian Mandiri & Kelompok",
+    "text": "6. Rubrik Penilaian Mandiri & Kelompok\n\n\n\n\n\n\n\n\n\n\nKriteria Evaluasi\nBelum Tampak (1)\nMulai Berkembang (2)\nCakap (3)\nUnggul (4)\n\n\n\n\nKetepatan Sasaran\nSasaran masih kategori umum yang kabur tanpa konteks jelas.\nSasaran mulai mengarah pada peran tertentu, namun analisis tujuan masih tebakan umum.\nSasaran didefinisikan jelas berdasarkan peran, konteks situasi, dan tingkat wewenang.\nSasaran dipetakan sangat spesifik hingga ke riwayat relasi dan keadaan TAIDA awalnya.\n\n\nKualitas Pembuka (Pitch)\nPembuka terlalu panjang, bertele-tele, sensasional, atau langsung menawarkan solusi.\nPitch memuat masalah, tetapi bukti observasi lemah atau pertanyaan mengarahkan/menghakimi.\nPitch ringkas (maks. 45 kata), memiliki observasi dan dampak terukur, serta diakhiri pertanyaan periksa netral.\nPitch sangat presisi, berdaya pikat tinggi berdasarkan relevansi tenang, serta disesuaikan dengan bahasa khas sasaran.\n\n\nMembaca Respons & Adaptasi\nMengabaikan respons lawan bicara dan terus memaksakan naskah.\nMemperhatikan respons secara pasif, tetapi tidak tahu merespons penolakan atau keraguan.\nMenyimak aktif, membaca isyarat verbal/nonverbal, dan menyesuaikan langkah berikutnya.\nMampu mengonfirmasi pemahaman secara halus, lentur mengubah pendekatan, atau menghentikan percakapan dengan hormat.\n\n\nEtika Komunikasi\nMenggunakan taktik menakut-nakuti, urgensi palsu, atau menekan lawan bicara.\nBerusaha sopan, tetapi di akhir kalimat masih terlihat memaksakan kehendak atau menyembunyikan risiko.\nMemberikan kebebasan penuh kepada lawan bicara untuk menerima atau menolak pitch tanpa merusak relasi.\nMenghormati otonomi pribadi sasaran secara penuh; memperlakukan jawaban “tidak” sebagai informasi berharga dengan apresiasi tulus.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#evidence-wajib",
     "href": "portfolio/week-06.html#evidence-wajib",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 6 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\nTarget map dan alasan memilih satu target.\nProblem/opportunity pitch serta evidence.\nResponse, state sesudah pitch, dan adaptation.\n\n\nRingkasan evidence\n\nTarget map dan alasan memilih target: Target utama yang dipilih adalah pengguna lapangan Saraga karena mereka merasakan dampak langsung berupa gangguan pernapasan dan konsentrasi saat latihan. Operator dan pengambil keputusan dipetakan sebagai pihak pendukung karena memiliki kendali atas proses pengelolaan dan keputusan perbaikan.\nPitch dan evidence: Pitch pengguna menggunakan observasi bau menyengat saat latihan basket dan dampak gangguan pernapasan/konsentrasi. Pitch operator menggunakan observasi sampah menumpuk dan membusuk lama serta dampak beban kerja berulang. Pitch pengambil keputusan menggunakan observasi bau dari titik pengelolaan sampah dan dampak risiko penurunan kenyamanan fasilitas.\nResponse, state, dan adaptation: Respons pengguna cenderung mengangguk dan menyetujui relevansi masalah. Respons operator menunjukkan keterbukaan namun sempat defensif, sehingga perlu adaptasi berupa kalimat empati sebelum observasi. Respons pengambil keputusan menunjukkan minat meninjau, tetapi meminta data pendukung, sehingga perlu adaptasi menyiapkan foto/catatan waktu kejadian.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 6 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#konteks-performance",
     "href": "portfolio/week-06.html#konteks-performance",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Konteks performance",
     "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#evidence",
     "href": "portfolio/week-06.html#evidence",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Evidence",
     "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#analisis-komunikasi",
     "href": "portfolio/week-06.html#analisis-komunikasi",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Analisis komunikasi",
     "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#penggunaan-ai",
     "href": "portfolio/week-06.html#penggunaan-ai",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-06.html#feedback-dan-tindak-lanjut",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Feedback dan tindak lanjut",
     "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
     "objectID": "portfolio/week-06.html#self-assessment",
     "href": "portfolio/week-06.html#self-assessment",
-    "title": "Target–Attention Challenge",
+    "title": "Lembar Kerja Bab 06",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
-      "Target–Attention Challenge"
+      "Lembar Kerja Bab 06"
     ]
   },
   {
@@ -6331,199 +6474,265 @@
   {
     "objectID": "portfolio/week-07.html",
     "href": "portfolio/week-07.html",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "",
     "text": "Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#kompetensi-target",
     "href": "portfolio/week-07.html#kompetensi-target",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "",
     "text": "Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#fase-1-konteks-masalah-terkonfirmasi",
+    "href": "portfolio/week-07.html#fase-1-konteks-masalah-terkonfirmasi",
+    "title": "Lembar Kerja Bab 07",
+    "section": "Fase 1: Konteks Masalah Terkonfirmasi",
+    "text": "Fase 1: Konteks Masalah Terkonfirmasi\n\nSiapa perannya? Petugas kebersihan/pengelola sampah Saraga.\nMasalah konkret apa yang dialami? Sampah menumpuk dan berputar di satu titik pengelolaan hingga membusuk dalam waktu lama, terutama saat jam operasional dan jam latihan.\nApa dampaknya? Bau menyengat sampai ke lapangan basket, mengganggu pernapasan dan konsentrasi pengguna, serta beban kerja pembersihan berulang bagi petugas.\nKendala nyata yang harus dipertimbangkan? Tenaga/waktu terbatas, petugas tidak paham teknologi rumit, anggaran terbatas.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 07"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#bagian-1-pernyataan-masalah-sasaran-cps",
+    "href": "portfolio/week-07.html#bagian-1-pernyataan-masalah-sasaran-cps",
+    "title": "Lembar Kerja Bab 07",
+    "section": "Bagian 1: Pernyataan Masalah Sasaran (CPS)",
+    "text": "Bagian 1: Pernyataan Masalah Sasaran (CPS)\nFormula: [Pribadi/Peran] mengalami [Keadaan yang teramati] ketika [Konteks], sehingga [Dampak]. Ia membutuhkan [Hasil/Kemampuan], dengan mempertimbangkan [Kendala].\nJawaban: “[Petugas kebersihan/pengelola sampah Saraga] mengalami [sampah menumpuk dan berputar di satu titik pengelolaan hingga membusuk dalam waktu lama] ketika [jam operasional dan jam latihan di Saraga], sehingga [bau menyengat sampai ke lapangan basket, mengganggu pengguna, dan beban kerja pembersihan berulang]. Ia membutuhkan [jadwal angkut yang jelas dan kanal lapor cepat saat sampah menumpuk], dengan mempertimbangkan [tenaga/waktu terbatas, tidak paham teknologi rumit, dan anggaran terbatas].”",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 07"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#bagian-2-matriks-detoks-fitur-anda",
+    "href": "portfolio/week-07.html#bagian-2-matriks-detoks-fitur-anda",
+    "title": "Lembar Kerja Bab 07",
+    "section": "Bagian 2: Matriks Detoks Fitur Anda",
+    "text": "Bagian 2: Matriks Detoks Fitur Anda\n\n\n\n\n\n\n\n\n\n\nNama Fitur\nManfaat Langsung\nNilai Relasional (Sebutkan Perannya)\nBukti yang Anda Miliki/Perlukan\nKeputusan Anda (Pertahankan / Pangkas)\n\n\n\n\nFitur A: Papan jadwal angkut sampah di titik pengelolaan (digital/manual)\nPetugas dan pengguna tahu kapan sampah diangkut\nPetugas: tidak perlu menjawab pertanyaan berulang; Mahasiswa: tahu kapan bau berkurang\nUji coba 1 minggu di 1 titik pengelolaan\nPERTAHANKAN (menempel pada masalah sampah berputar)\n\n\nFitur B: Kanal lapor cepat (WA/form/tombol) saat sampah menumpuk atau bau\nLaporan cepat sampai ke petugas\nPetugas: bisa langsung tindak lanjut; Mahasiswa: merasa didengar\nSimulasi 5 laporan di jam latihan\nPERTAHANKAN (menempel pada masalah bau yang cepat memburuk)\n\n\nFitur C: Dashboard analitik volume sampah mingguan\nData historis untuk evaluasi\nTidak langsung terasa bagi petugas maupun mahasiswa; menambah beban input data\nBelum ada bukti relevansi untuk masalah bau\nPANGKAS (beban bahasa, tidak melayani masalah utama)\n\n\n\nCatatan Etis: Solusi ini bergantung pada WA/internet. Jika area Saraga tidak memiliki jaringan stabil, batas ini harus disampaikan jujur sejak awal. Alternatif: papan manual + tombol lapor fisik. Kejujuran terhadap batas justru meningkatkan kredibilitas.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 07"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#bagian-3-draf-pitch-minat-60-detik-maks.-120-kata",
+    "href": "portfolio/week-07.html#bagian-3-draf-pitch-minat-60-detik-maks.-120-kata",
+    "title": "Lembar Kerja Bab 07",
+    "section": "Bagian 3: Draf Pitch Minat 60 Detik (maks. 120 kata)",
+    "text": "Bagian 3: Draf Pitch Minat 60 Detik (maks. 120 kata)\n\nHubungkan kembali dengan masalah: “Kemarin Bapak/Ibu bercerita bahwa sampah di titik pengelolaan Saraga sering menumpuk dan berputar di satu tempat sampai membusuk, sehingga bau menyengat sampai ke lapangan basket.”\nPerkenalkan kemungkinan solusi: “Untuk membantu hal itu, kita bisa mencoba papan jadwal angkut sederhana dan kanal lapor cepat lewat WA.”\nJelaskan mekanisme secara sederhana: “Cara kerjanya, petugas melihat papan kapan angkut berikutnya; jika sampah menumpuk sebelum jadwal, laporan lewat WA langsung masuk dan petugas mendapat pengingat.”\nNyatakan manfaat & nilai riil: “Dengan cara ini, petugas tidak perlu menebak jadwal dan tidak kebanjiran pertanyaan, mahasiswa bisa latihan tanpa terganggu bau, dan sampah tidak berputar di satu titik.”\nUndang tanggapan (Cek Minat): “Apakah mekanisme sesederhana ini layak kita uji coba satu minggu di satu titik pengelolaan?”\n\nDraf utuh (103 kata): “Kemarin Bapak/Ibu bercerita bahwa sampah di titik pengelolaan Saraga sering menumpuk dan berputar di satu tempat sampai membusuk, sehingga bau menyengat sampai ke lapangan basket. Untuk membantu hal itu, kita bisa mencoba papan jadwal angkut sederhana dan kanal lapor cepat lewat WA. Cara kerjanya, petugas melihat papan kapan angkut berikutnya; jika sampah menumpuk sebelum jadwal, laporan lewat WA langsung masuk dan petugas mendapat pengingat. Dengan cara ini, petugas tidak perlu menebak jadwal dan tidak kebanjiran pertanyaan, mahasiswa bisa latihan tanpa terganggu bau, dan sampah tidak berputar di satu titik. Apakah mekanisme sesederhana ini layak kita uji coba satu minggu di satu titik pengelolaan?”",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 07"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-07.html#rubrik-evaluasi-mandiri",
+    "href": "portfolio/week-07.html#rubrik-evaluasi-mandiri",
+    "title": "Lembar Kerja Bab 07",
+    "section": "Rubrik Evaluasi Mandiri",
+    "text": "Rubrik Evaluasi Mandiri\nIsi skor 1–4 setelah simulasi dengan rekan.\n\n\n\n\n\n\n\n\nKriteria\nSkor (1–4)\nCatatan Singkat\n\n\n\n\nKecocokan (Fit)\n3\nSolusi papan jadwal + kanal lapor cepat cukup menempel pada masalah sampah menumpuk/berputar dan bau cepat memburuk.\n\n\nKejelasan Mekanisme\n3\nAlur sudah jelas: papan jadwal → lapor WA jika menumpuk → petugas dapat pengingat. Masih perlu detail siapa penerima laporan.\n\n\nPenerjemahan Nilai\n3\nManfaat untuk petugas dan mahasiswa sudah disebut, tetapi nilai “berkurangnya beban kerja” belum diukur.\n\n\nKejujuran & Batas\n4\nBatas WA/internet sudah disampaikan jujur, plus alternatif papan manual dan tombol lapor fisik.\n\n\n\n\nSelesai.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#evidence-wajib",
     "href": "portfolio/week-07.html#evidence-wajib",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nAttention evidence dan problem–solution link.\nInterest pitch dengan evidence atau demonstration.\nResponse, state assessment, hidden concern, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 7 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib\n\n1. Attention evidence dan problem–solution link\n\nAttention evidence: saat simulasi/wawancara singkat, 2–3 pengguna Saraga menyebut bau sampah mengganggu saat latihan; petugas menyebut sampah sering berputar di satu titik dan pembersihan berulang.\nProblem–solution link: papan jadwal angkut mengurangi ketidakpastian jadwal; kanal lapor cepat mempercepat respons saat sampah menumpuk sebelum jadwal; fitur dashboard analitik dipangkas karena tidak langsung melayani masalah bau.\n\n\n\n2. Interest pitch dengan evidence atau demonstration\n\nPitch 60 detik disimulasikan di depan rekan/tim: 103 kata, mencakup masalah, solusi, mekanisme, manfaat, dan ajakan uji coba.\nDemonstration: mockup papan jadwal sederhana + alur laporan WA (pesan masuk → petugas menerima pengingat). Bukti yang perlu dilengkapi: foto mockup atau catatan simulasi 5 laporan.\n\n\n\n3. Response, state assessment, hidden concern, dan adaptation\n\nResponse: rekan merespons “tertarik, layak dicoba 1 minggu di 1 titik”, tetapi bertanya siapa yang memantau laporan.\nState assessment: minat sedang–tinggi; antusiasme pada solusi sederhana, tetapi masih ragu pada konsistensi petugas dan jaringan.\nHidden concern: petugas khawatir solusi menambah beban administrasi; sebagian pengguna mungkin tidak punya WA atau sinyal stabil.\nAdaptation: gunakan papan manual + tombol lapor fisik sebagai alternatif; pesan WA dibuat sangat sederhana; jadwal angkut ditempel di titik pengelolaan; tunjuk satu penerima laporan.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 7 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#konteks-performance",
     "href": "portfolio/week-07.html#konteks-performance",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Konteks performance",
     "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#evidence",
     "href": "portfolio/week-07.html#evidence",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Evidence",
     "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#analisis-komunikasi",
     "href": "portfolio/week-07.html#analisis-komunikasi",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Analisis komunikasi",
     "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#penggunaan-ai",
     "href": "portfolio/week-07.html#penggunaan-ai",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-07.html#feedback-dan-tindak-lanjut",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Feedback dan tindak lanjut",
     "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-07.html#self-assessment",
     "href": "portfolio/week-07.html#self-assessment",
-    "title": "Problem–Solution Interest Pitch",
+    "title": "Lembar Kerja Bab 07",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
-      "Problem–Solution Interest Pitch"
+      "Lembar Kerja Bab 07"
     ]
   },
   {
     "objectID": "portfolio/week-09.html",
     "href": "portfolio/week-09.html",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "",
     "text": "Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#kompetensi-target",
     "href": "portfolio/week-09.html#kompetensi-target",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "",
     "text": "Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#evidence-wajib",
     "href": "portfolio/week-09.html#evidence-wajib",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Evidence wajib",
-    "text": "Evidence wajib\n\nCurrent dan desired state milik person.\nFeature–benefit–value–outcome chain.\nRisk, evidence threshold, response, dan adaptation.\n\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 9 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "text": "Evidence wajib",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-09.html#current-dan-desired-state-milik-person",
+    "href": "portfolio/week-09.html#current-dan-desired-state-milik-person",
+    "title": "Lembar Kerja Bab 09",
+    "section": "1. Current dan desired state milik person",
+    "text": "1. Current dan desired state milik person\n\nCurrent state (Kepala UPT/Sarpras): sampah di titik pengelolaan Saraga menumpuk dan berputar hingga membusuk; bau sampai lapangan basket; keluhan pengguna dan pembersihan berulang; belum ada jadwal angkut yang terlihat dan belum ada alur lapor cepat yang jelas.\nDesired state (Kepala UPT/Sarpras): ada jadwal angkut yang terlihat dan disepakati; sampah tidak bertahan lama; bau dan keluhan menurun; petugas tidak kebanjiran pertanyaan; ada catatan waktu angkut dan laporan untuk evaluasi; beban administrasi tetap ringan.\nCatatan: ini state milik person (sasaran), bukan state mahasiswa. Perlu dikonfirmasi ulang saat simulasi.\n\n\n2. Feature–benefit–value–outcome chain\n\nFeature: papan jadwal angkut + kanal lapor cepat (WA/form) + pengingat ke petugas.\nBenefit: jadwal terlihat dan disepakati; laporan cepat sampai ke penanggung jawab; petugas menerima pengingat; setiap angkut tercatat.\nValue: petugas tidak menebak jadwal dan tidak kebanjiran pertanyaan; mahasiswa dapat latihan tanpa terganggu bau; pengelola punya jejak waktu untuk evaluasi; beban administrasi tetap ringan.\nOutcome: sampah tidak berputar lama di titik pengelolaan; bau berkurang; keluhan menurun; ada catatan untuk keputusan lanjutan (perluas atau hentikan uji coba).\n\n\n\n3. Risk, evidence threshold, response, dan adaptation\n\nRisk: jaringan internet lemah di area titik sampah; petugas lupa mengecek papan; laporan berlebihan/tidak akurat; armada/tenaga angkut terbatas; volume sampah melebihi kapasitas sehingga bau tetap ada meski jadwal berjalan.\nEvidence threshold: uji coba 1 minggu di 1 titik pengelolaan dengan catatan waktu angkut, jumlah laporan, dan umpan balik singkat petugas; itu batas bukti minimum sebelum keputusan diperluas.\nResponse (hasil simulasi tipikal): minat sedang–tinggi; lawan bicara tertarik pada solusi sederhana, tetapi bertanya siapa penanggung jawab dan bagaimana evaluasinya; keberatan utama soal beban administrasi dan konsistensi petugas.\nAdaptation: sediakan jalur manual (papan + tombol/lisan ke penanggung jawab); format centang sederhana; tunjuk satu penanggung jawab; tulis alur eskalasi satu halaman; uji coba terbatas dengan periode evaluasi; sampaikan jujur bahwa solusi tidak menghilangkan sumber bau bila volume melebihi kapasitas.\n\nCatatan: isian Evidence wajib ini merupakan hasil simulasi internal dan perlu diganti dengan kutipan/observasi sebenarnya sebelum dikumpulkan.\n\n\n\n\n\n\nTipLihat contoh pengisian\n\n\n\nBuka contoh fiktif Minggu 9 untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.",
+    "crumbs": [
+      "Beranda",
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#konteks-performance",
     "href": "portfolio/week-09.html#konteks-performance",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Konteks performance",
     "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#evidence",
     "href": "portfolio/week-09.html#evidence",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Evidence",
     "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#analisis-komunikasi",
     "href": "portfolio/week-09.html#analisis-komunikasi",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Analisis komunikasi",
     "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#penggunaan-ai",
     "href": "portfolio/week-09.html#penggunaan-ai",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Penggunaan AI",
     "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
     "href": "portfolio/week-09.html#feedback-dan-tindak-lanjut",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Feedback dan tindak lanjut",
     "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
     "objectID": "portfolio/week-09.html#self-assessment",
     "href": "portfolio/week-09.html#self-assessment",
-    "title": "Desire-State Communication",
+    "title": "Lembar Kerja Bab 09",
     "section": "Self-assessment",
     "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
     "crumbs": [
       "Beranda",
-      "Desire-State Communication"
+      "Lembar Kerja Bab 09"
     ]
   },
   {
@@ -6560,66 +6769,88 @@
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#konteks-performance",
-    "href": "portfolio/week-11.html#konteks-performance",
+    "objectID": "portfolio/week-11.html#konteks-negosiasi",
+    "href": "portfolio/week-11.html#konteks-negosiasi",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "0. Konteks Negosiasi",
+    "text": "0. Konteks Negosiasi\n\nAgenda: Keputusan perluasan uji coba papan jadwal angkut sampah + kanal lapor cepat dari 1 titik menjadi 3 titik di Saraga.\nWaktu: Senin, 23 November 2026, pukul 10.00–11.00 WIB (setelah uji coba 1 minggu 16–20 November 2026).\nFasilitator: Dita (Ketua Tim Mahasiswa).\nDasar bukti: hasil uji coba 1 titik (papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan karena sinyal lemah).\nCatatan: nama, tanggal, dan angka di bawah adalah isian tipikal; ganti dengan data lapangan sebenarnya.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#evidence",
-    "href": "portfolio/week-11.html#evidence",
+    "objectID": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
+    "href": "portfolio/week-11.html#stakeholder-person-map-dan-multi-state-taida",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "1. Stakeholder Person Map dan Multi-State TAIDA",
+    "text": "1. Stakeholder Person Map dan Multi-State TAIDA\n\n\n\n\n\n\n\n\n\n\n\nPihak\nPeran\nObjective\nConstraint\nAuthority\nState TAIDA saat ini\n\n\n\n\nPak Hendra\nKepala UPT Saraga/Sarpras\nReputasi Saraga baik, keluhan bau turun, tanpa tambahan beban anggaran\nAnggaran terbatas; tidak bisa menambah armada\nMenyetujui titik perluasan dan periode evaluasi\nInterest tinggi, Desire belum — butuh bukti sebelum komit ke 3 titik\n\n\nPak Yanto\nPetugas kebersihan/penanggung jawab titik\nKerja tidak menumpuk; format tetap sederhana\nWaktu/tenaga terbatas; tidak paham teknologi rumit\nMenjalankan atau menolak format di lapangan\nInterest sedang, Action belum — khawatir beban bertambah jika 3 titik\n\n\nBu Rina\nDosen pembimbing\nEvidence akademik kuat dan sah untuk penilaian\nTidak terlibat operasional harian\nMenilai proses dan evidence\nAction tinggi untuk penilaian, tetapi bukan pemilik keputusan operasional\n\n\nSari\nPerwakilan pengguna Saraga/mahasiswa\nBau segera hilang di semua titik; latihan nyaman\nTidak ingin terlibat sebagai operator\nMenyuarakan kepentingan pengguna\nDesire tinggi, Action belum — belum tahu siapa yang mengeksekusi\n\n\n\nCatatan multi-state: keempat pihak berada di state berbeda. Negosiasi tidak bisa memakai satu pendekatan untuk semua: Pak Hendra butuh bukti bertahap, Pak Yanto butuh jaminan beban, Sari butuh kejelasan eksekusi, Bu Rina butuh dokumentasi.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#analisis-komunikasi",
-    "href": "portfolio/week-11.html#analisis-komunikasi",
+    "objectID": "portfolio/week-11.html#positioninterest-analysis",
+    "href": "portfolio/week-11.html#positioninterest-analysis",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "2. Position–Interest Analysis",
+    "text": "2. Position–Interest Analysis\n\n\n\n\n\n\n\n\n\nPihak\nPosition (yang dikatakan)\nInterest (mengapa)\nKebutuhan di balik posisi\n\n\n\n\nPak Hendra\n“Perluas bertahap, satu titik lagi dulu.”\nIngin hasil tanpa risiko reputasi dan anggaran.\nJaminan bahwa perluasan tidak menambah biaya dan tidak menimbulkan keluhan baru.\n\n\nPak Yanto\n“Jangan tambah titik dulu; format sekarang sudah pas.”\nIngin beban kerja tidak bertambah.\nJaminan bahwa format tidak berubah dan ada petugas pendamping per titik.\n\n\nBu Rina\n“Perlu data lebih banyak sebelum disimpulkan.”\nIngin evidence akademik kuat.\nDokumentasi terstruktur: catatan harian, rekap laporan, umpan balik pengguna.\n\n\nSari\n“Perluas ke semua titik; bau tidak hanya di satu titik.”\nIngin kenyamanan pengguna di seluruh Saraga.\nKejelasan siapa yang mengeksekusi dan kapan bau berkurang.\n\n\nDita (fasilitator)\n“Uji coba bertahap dengan format yang sama.”\nIngin keputusan yang bisa dieksekusi dan tetap etis.\nTitik temu yang tidak memaksa siapa pun menanggung risiko sendirian.\n\n\n\nPoin penting: posisi Pak Hendra dan Pak Yanto tampak berlawanan, tetapi interest-nya sama: jangan menambah beban berlebih tanpa bukti. Sari dan Bu Rina sama-sama butuh kejelasan eksekusi dan dokumentasi. Ini yang menjadi dasar common ground.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#penggunaan-ai",
-    "href": "portfolio/week-11.html#penggunaan-ai",
+    "objectID": "portfolio/week-11.html#common-ground-dan-options",
+    "href": "portfolio/week-11.html#common-ground-dan-options",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "3. Common Ground dan Options",
+    "text": "3. Common Ground dan Options\n\nCommon Ground\n\nSemua pihak ingin bau berkurang dan keluhan pengguna turun.\nSemua pihak tidak ingin menambah beban berlebih pada petugas atau anggaran.\nSemua pihak butuh bukti sebelum keputusan besar (perluasan penuh atau penghentian).\nSemua pihak setuju format papan tidak diubah selama perluasan bertahap.\n\n\n\nOptions dan Trade-off\n\n\n\n\n\n\n\n\n\n\nOpsi\nDeskripsi\nKelebihan\nKekurangan/Trade-off\nPihak yang Menolak/Mendukung\n\n\n\n\nOpsi A\nPerluas ke 3 titik sekaligus\nBau cepat tertangani di semua titik\nRisiko beban petugas tinggi; anggaran belum pasti; data belum cukup\nPak Hendra dan Pak Yanto menolak; Sari mendukung\n\n\nOpsi B\nPerluas ke 2 titik tambahan (total 3) secara bertahap, format sama, dengan petugas pendamping\nRisiko terkendali; data cukup; beban terbagi\nPerlu 2 petugas pendamping; butuh koordinasi tambahan\nDipilih — kompromi antara Pak Hendra, Pak Yanto, dan Sari\n\n\nOpsi C\nTetap 1 titik, perbaiki format, evaluasi 2 minggu lagi\nRisiko paling rendah\nBau di titik lain tidak tertangani; Sari kecewa\nPak Yanto mendukung; Sari menolak\n\n\nOpsi D\nHentikan uji coba, kembali manual penuh\nTidak ada beban tambahan\nMasalah bau kembali seperti semula; evidence akademik hilang\nTidak ada yang mendukung secara terbuka\n\n\n\nTitik temu: Opsi B diterima sebagai jalan tengah — perluasan bertahap dengan syarat yang menjawab interest Pak Hendra (bukti dan anggaran) dan Pak Yanto (beban dan format).",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-11.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-11.html#negotiation-evidence",
+    "href": "portfolio/week-11.html#negotiation-evidence",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "4. Negotiation Evidence",
+    "text": "4. Negotiation Evidence\n\nAlur Negosiasi (ringkas)\n\nPembukaan (Dita): menyajikan hasil uji coba 1 titik: papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan.\nPak Hendra: “Hasilnya menjanjikan, tetapi saya belum bisa setuju 3 titik sekaligus. Anggaran dan armada terbatas.” → Interest: hasil tanpa risiko.\nSari: “Kalau hanya 1 titik, titik lain tetap bau. Pengguna lain juga terganggu.” → Desire tinggi, tetapi belum ada solusi eksekusi.\nPak Yanto: “Saya khawatir kalau 3 titik, saya kewalahan. Format sekarang sudah pas.” → Interest: beban tidak bertambah.\nDita (reframing): “Bagaimana kalau perluas 2 titik tambahan, tetapi format tidak diubah dan setiap titik punya petugas pendamping? Bapak Hendra dapat bukti lebih banyak, Pak Yanto tidak sendirian, Sari dapat penanganan di lebih banyak titik.”\nBu Rina: “Saya setuju asal dokumentasinya terstruktur: catatan harian, rekap laporan, dan umpan balik pengguna.” → Interest: evidence akademik.\nPak Yanto: “Saya setuju dengan syarat format tidak berubah dan petugas pendamping ditunjuk sebelum mulai.” → Dissent bersyarat, bukan penolakan.\nPak Hendra: “Saya setujui 2 titik tambahan, dengan checkpoint 2 minggu dan evaluasi anggaran.” → Agreement.\n\n\n\nAgreement dengan Owner/Deadline\n\n\n\n\n\n\n\n\n\n\n\nNo\nSIAPA\nMelakukan APA\nKAPAN\nDefinisi Selesai\nTindak Lanjut\n\n\n\n\n1\nPak Hendra\nMenetapkan 2 titik tambahan dan menyetujui periode perluasan 2 minggu\nRabu, 25 November 2026, 14.00 WIB\nNama 2 titik tertulis dan periode perluasan disepakati\nKonfirmasi tertulis ke grup WhatsApp “Saraga Uji Coba”\n\n\n2\nPak Yanto\nMenunjuk 2 petugas pendamping (1 per titik) dan memastikan format tidak berubah\nKamis, 26 November 2026, 15.00 WIB\nNama 2 petugas pendamping tercatat dan format disepakati\nCheckpoint 27 November 2026 pukul 10.00 WIB\n\n\n3\nDita\nMemasang papan di 2 titik tambahan dan menyiapkan lembar catatan harian\nJumat, 27 November 2026, 16.00 WIB\nPapan terpasang di 2 titik; lembar catatan siap\nFoto papan dikirim ke grup; verifikasi 28 November 2026\n\n\n4\nSari\nSosialisasi singkat ke pengguna di 2 titik tambahan (cara lapor dan jadwal)\nSabtu, 28 November 2026, 10.00 WIB\nSosialisasi dilakukan; minimal 10 pengguna tahu cara lapor\nRekap sosialisasi dikirim ke Dita\n\n\n5\nBu Rina\nMemverifikasi kelengkapan dokumentasi untuk evidence akademik\nJumat, 4 Desember 2026, 15.00 WIB\nDokumentasi lengkap: catatan harian, rekap laporan, umpan balik\nKonfirmasi tertulis ke tim\n\n\n\n\n\nDissent yang Dicatat\n\nPak Yanto tidak menolak perluasan, tetapi menyatakan syarat: format tidak berubah dan petugas pendamping ditunjuk sebelum mulai. Syarat ini diterima dan dicatat sebagai bagian agreement.\nSari awalnya menginginkan perluasan ke semua titik, tetapi menerima Opsi B sebagai langkah bertahap dengan catatan: jika 2 minggu hasilnya baik, perluasan berikutnya dibahas lagi.\n\n\n\nBukti Action/Review\n\nCheckpoint 27 November 2026: 2 petugas pendamping sudah ditunjuk; papan terpasang di 2 titik; format tidak berubah.\nEvaluasi 4 Desember 2026: dokumentasi lengkap; keputusan lanjutan (perluas atau tidak) dibahas dengan data.",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-11.html#self-assessment",
-    "href": "portfolio/week-11.html#self-assessment",
+    "objectID": "portfolio/week-11.html#relationship-review",
+    "href": "portfolio/week-11.html#relationship-review",
     "title": "Multi-Person Negotiation Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "5. Relationship Review",
+    "text": "5. Relationship Review\n\nSebelum Negosiasi\n\nHubungan baik, tetapi ada ketegangan potensial: Pak Yanto khawatir dibebani, Pak Hendra khawatir anggaran, Sari khawatir solusi hanya simbolis di satu titik.\n\n\n\nSetelah Negosiasi\n\nKepercayaan meningkat karena semua pihak dilibatkan dalam memilih opsi, bukan hanya diberi keputusan.\nDissent diakui terbuka: syarat Pak Yanto dicatat dan dijadikan bagian agreement, bukan diabaikan.\nSari merasa didengar karena kepentingan pengguna diakui, meski tidak langsung ke semua titik.\nPak Hendra merasa aman karena perluasan bertahap dengan checkpoint dan evaluasi anggaran.\nBu Rina mendapat dokumentasi terstruktur untuk evidence akademik.\n\n\n\nRisiko Relasi yang Masih Ada\n\nJika 2 minggu hasilnya kurang baik, Sari bisa kecewa. Mitigasi: komunikasikan sejak awal bahwa perluasan berikutnya bergantung pada data.\nJika petugas pendamping tidak tersedia, Pak Yanto bisa kembali keberatan. Mitigasi: konfirmasi nama pendamping sebelum papan dipasang.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#catatan-etika",
+    "href": "portfolio/week-11.html#catatan-etika",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "6. Catatan Etika",
+    "text": "6. Catatan Etika\n\nNegosiasi tidak memakai tekanan, kelangkaan palsu, atau menyembunyikan risiko.\nSemua pihak diberi hak menolak; dissent dicatat, bukan ditekan.\nKeputusan perluasan bertahap diambil dengan bukti, bukan asumsi.\nBatas solusi disampaikan jujur: solusi tidak menghilangkan sumber bau jika volume sampah melebihi kapasitas; ia mengurangi waktu sampah tertahan.",
+    "crumbs": [
+      "Beranda",
+      "Multi-Person Negotiation Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-11.html#rubrik-penilaian-mandiri-draf",
+    "href": "portfolio/week-11.html#rubrik-penilaian-mandiri-draf",
+    "title": "Multi-Person Negotiation Challenge",
+    "section": "7. Rubrik Penilaian Mandiri (draf)",
+    "text": "7. Rubrik Penilaian Mandiri (draf)\n\n\n\n\n\n\n\n\nAspek\nSkor (1–3)\nCatatan\n\n\n\n\nStakeholder person map & multi-state TAIDA\n3\nEmpat pihak dipetakan dengan state berbeda; pendekatan disesuaikan per state.\n\n\nPosition–interest analysis\n3\nPosisi dan interest dipisahkan; common ground ditemukan dari interest, bukan posisi.\n\n\nOptions & trade-off\n3\nEmpat opsi dibahas dengan pihak yang mendukung/menolak; Opsi B dipilih sebagai kompromi.\n\n\nNegotiation evidence\n3\nAlur negosiasi, reframing, agreement, dan dissent tercatat dengan jelas.\n\n\nRelationship review\n3\nDampak relasi sebelum/sesudah dan risiko relasi dicatat.\n\n\n\nTotal (draf): 15/15 — perlu diverifikasi asesor.\n\n\n“Negosiasi multi-person bukan tentang membuat semua orang setuju, tetapi tentang membuat setiap kepentingan punya tempat dalam kesepakatan yang bisa dieksekusi.”",
     "crumbs": [
       "Beranda",
       "Multi-Person Negotiation Challenge"
@@ -6659,66 +6890,99 @@
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#konteks-performance",
-    "href": "portfolio/week-13.html#konteks-performance",
+    "objectID": "portfolio/week-13.html#konteks-kontribusi-publik",
+    "href": "portfolio/week-13.html#konteks-kontribusi-publik",
     "title": "Public Contribution Challenge",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "0. Konteks Kontribusi Publik",
+    "text": "0. Konteks Kontribusi Publik\n\nIsu publik: Bau sampah dari titik pengelolaan Saraga yang mengganggu pengguna dan kegiatan latihan.\nGagasan yang dikomunikasikan: Papan jadwal angkut sampah + kanal lapor cepat + pengingat petugas, diuji coba bertahap di Saraga.\nBentuk kontribusi publik: Poster/infografis A3 (dipasang di papan pengumuman Saraga), unggahan ringkas di media sosial komunitas kampus, dan artikel pendek 500 kata di blog kelompok.\nTanggal publikasi (rencana): Senin, 5 Januari 2026.\nCatatan: nama, tanggal, angka, dan kanal adalah isian tipikal; ganti dengan data dan kanal sebenarnya.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#evidence",
-    "href": "portfolio/week-13.html#evidence",
+    "objectID": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
+    "href": "portfolio/week-13.html#public-character-target-objective-dan-taida-map",
     "title": "Public Contribution Challenge",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "1. Public Character, Target, Objective, dan TAIDA Map",
+    "text": "1. Public Character, Target, Objective, dan TAIDA Map\n\nPublic Character (Siapa yang berbicara di ruang publik)\n\n\n\n\n\n\n\nAspek\nIsi\n\n\n\n\nIdentitas\nMahasiswa pengusul solusi, bukan pejabat atau juru bicara resmi Saraga\n\n\nKredibilitas yang diklaim\nBerdasarkan observasi lapangan, wawancara petugas, dan uji coba 1 titik selama 1 minggu\n\n\nBatas kredibilitas\nTidak mewakili UPT Saraga; tidak punya data volume sampah terukur; belum ada evaluasi jangka panjang\n\n\nNada\nSederhana, jujur, tidak menuduh, mengajak berkolaborasi\n\n\nKomitmen etis\nTidak menyembunyikan risiko; tidak mengklaim solusi menyelesaikan semua masalah bau\n\n\n\n\n\nTarget Publik\n\n\n\n\n\n\n\n\nTarget\nKebutuhan Informasi\nRisiko Salah Paham\n\n\n\n\nPengguna Saraga (mahasiswa/atlet)\nCara lapor, jadwal angkut, siapa yang dihubungi\nMengira ini layanan resmi 24 jam\n\n\nPetugas kebersihan\nBahwa solusi tidak menambah beban berlebihan\nMerasa dituduh lambat bekerja\n\n\nPengelola fasilitas\nBahwa ini usulan uji coba, bukan kebijakan final\nMengira sudah disetujui penuh\n\n\nPublik kampus luas\nInti masalah dan solusi sederhana\nMenganggap ini keluhan tanpa solusi\n\n\n\n\n\nObjective\n\nInformasi: publik tahu ada jadwal angkut dan kanal lapor cepat di Saraga.\nPartisipasi: pengguna tahu cara melapor dengan benar (foto + lokasi, bukan menyebar keluhan tanpa arah).\nKepercayaan: publik memahami bahwa ini uji coba bertahap dengan batas yang diakui.\nReputasi: menjaga nama baik petugas dan pengelola, bukan menjadikan mereka sasaran.\n\n\n\nTAIDA Map (Publik)\n\n\n\n\n\n\n\n\nTahap\nKondisi Saat Ini (tipikal)\nYang Diharapkan dari Artifact\n\n\n\n\nAttention\nPublik sudah terganggu bau, tetapi belum tahu ada solusi\nPoster dengan judul konkret: “Bau sampah di Saraga: apa yang sedang dicoba”\n\n\nInterest\nPublik ingin tahu apakah ini benar-benar jalan\nInfografis alur: papan jadwal → lapor → pengingat → angkut → catat\n\n\nDesire\nPublik ingin hasil nyata (bau berkurang)\nBukti uji coba 1 titik: papan terisi 5 hari, laporan tercatat; batas diakui\n\n\nAction\nPublik belum tahu perannya\nAjakan konkret: lapor lewat kanal resmi dengan foto + lokasi; jangan buang sampah di luar titik\n\n\nTrust/Reputation\nRisiko curiga ini sekadar formalitas\nPernyataan jujur: “ini uji coba, belum solusi final; evaluasi 2 minggu”",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#analisis-komunikasi",
-    "href": "portfolio/week-13.html#analisis-komunikasi",
+    "objectID": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
+    "href": "portfolio/week-13.html#public-artifact-dan-sumber-evidence",
     "title": "Public Contribution Challenge",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "2. Public Artifact dan Sumber Evidence",
+    "text": "2. Public Artifact dan Sumber Evidence\n\nArtifact 1: Poster/Infografis A3\nIsi poster (ringkas): - Judul: “Bau Sampah di Saraga: Apa yang Sedang Dicoba” - Masalah (1 kalimat): Sampah menumpuk dan berputar di titik pengelolaan, bau sampai lapangan basket. - Solusi (1 kalimat): Papan jadwal angkut + kanal lapor cepat + pengingat petugas. - Alur (3 langkah): Lihat jadwal → Lapor jika menumpuk sebelum jadwal → Petugas diingatkan dan angkut dicatat. - Bukti singkat: “Uji coba 1 titik, 1 minggu: papan terisi 5 hari, laporan tercatat.” - Batas jujur: “Ini uji coba bertahap, bukan solusi final. Tidak menghilangkan sumber bau jika volume melebihi kapasitas.” - Ajakan: “Lapor lewat kanal resmi dengan foto + lokasi. Jangan buang sampah di luar titik.” - Kontak/kanal: [isi kanal resmi yang disepakati, mis. tombol lapor fisik/WA penanggung jawab]\n\n\nArtifact 2: Unggahan Media Sosial Komunitas Kampus\nDraf caption (maks. 120 kata): “Bau sampah di Saraga bukan hal baru. Selama seminggu, kami mencoba hal sederhana: papan jadwal angkut di titik pengelolaan dan kanal lapor cepat. Hasilnya: papan terisi 5 hari, laporan tercatat, dan petugas tidak lagi menebak jadwal. Tapi ini belum solusi final — kalau volume sampah melebihi kapasitas, bau bisa tetap ada. Karena itu kami uji coba bertahap dan akan evaluasi 2 minggu lagi. Kalau kamu pengguna Saraga: lihat jadwal, lapor lewat kanal resmi dengan foto + lokasi, dan jangan buang sampah di luar titik. Masukanmu dipakai untuk evaluasi.”\n\n\nArtifact 3: Artikel Pendek 500 Kata di Blog Kelompok\nStruktur: 1. Pembuka: potret bau saat jam latihan (observasi, bukan tuduhan). 2. Apa yang dicoba: papan jadwal + kanal lapor + pengingat, dengan alur sederhana. 3. Apa yang sudah terbukti: hasil uji coba 1 titik; apa yang belum terbukti. 4. Batas dan risiko: jaringan, beban petugas, kapasitas armada. 5. Apa yang diminta dari publik: lapor dengan benar, tidak menyebar keluhan tanpa arah. 6. Penutup: evaluasi 2 minggu dan komitmen transparansi.\n\n\nSumber Evidence\n\n\n\n\n\n\n\n\nKlaim di Artifact\nSumber Evidence\nTingkat Bukti\n\n\n\n\nSampah menumpuk dan berputar hingga membusuk\nCatatan observasi dan wawancara petugas (Bab 6–7)\nCerita pengguna (Tingkat 3)\n\n\nBau sampai lapangan basket\nObservasi lapangan; kesaksian pengguna\nCerita pengguna (Tingkat 3)\n\n\nPapan terisi 5 hari\nFoto papan dan catatan harian uji coba 16–20 November 2026\nData uji coba terbatas (Tingkat 4, skala kecil)\n\n\nLaporan tercatat dan ditindaklanjuti\nRekap laporan dan waktu angkut\nData uji coba terbatas (Tingkat 4, skala kecil)\n\n\nFormat sederhana disetujui petugas\nCatatan penilaian format oleh petugas (Bab 10)\nKesepakatan dan review\n\n\nPerluasan bertahap disepakati\nAgreement Bab 10–11\nKesepakatan tertulis\n\n\n\nCatatan kejujuran: artifact tidak boleh mengklaim “bau hilang total” atau “solusi berhasil penuh”. Yang bisa diklaim: “uji coba terbatas menunjukkan papan terisi dan laporan tercatat; evaluasi lanjutan diperlukan.”",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#penggunaan-ai",
-    "href": "portfolio/week-13.html#penggunaan-ai",
+    "objectID": "portfolio/week-13.html#context-collapse-check",
+    "href": "portfolio/week-13.html#context-collapse-check",
     "title": "Public Contribution Challenge",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "3. Context-Collapse Check",
+    "text": "3. Context-Collapse Check\nDefinisi kerja: context collapse = artifact dibaca di luar konteks aslinya (oleh publik yang tidak tahu konteks uji coba, atau dibaca sebagai kebijakan resmi), sehingga maknanya bergeser.\n\n\n\n\n\n\n\n\n\nRisiko Context Collapse\nSkenario\nDampak\nMitigasi di Artifact\n\n\n\n\nDibaca sebagai kebijakan resmi UPT\nPoster difoto dan disebar tanpa caption konteks\nPublik mengira sudah final; kekecewaan jika belum berlaku di semua titik\nTulis jelas “usulan uji coba mahasiswa, bukan kebijakan resmi”\n\n\nDibaca sebagai tuduhan ke petugas\nKalimat “sampah menumpuk” tanpa konteks\nPetugas merasa disalahkan\nGunakan bahasa “kami mengamati”, apresiasi kerja petugas, sebut solusi membantu petugas\n\n\nDibaca sebagai klaim berhasil penuh\nAngka “papan terisi 5 hari” tanpa batas\nPublik kecewa jika bau belum hilang total\nSertakan batas: “uji coba 1 titik, belum solusi final”\n\n\nDibaca di luar kampus\nUnggahan media sosial dibagikan ke publik luar\nKonteks Saraga hilang; solusi dianggap resep umum\nSebut lokasi dan skala; hindari generalisasi “solusi sampah kampus”\n\n\nDibaca sebagai ajakan melapor tanpa tindak lanjut\nKanal lapor disebut tanpa penanggung jawab\nPublik merasa laporan diabaikan\nSebut siapa penanggung jawab dan estimasi tindak lanjut",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-13.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-13.html#reputation-check",
+    "href": "portfolio/week-13.html#reputation-check",
     "title": "Public Contribution Challenge",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "4. Reputation Check",
+    "text": "4. Reputation Check\n\n\n\n\n\n\n\n\nPihak\nRisiko Reputasi\nMitigasi\n\n\n\n\nMahasiswa pengusul\nDianggap overclaim atau sekadar tugas\nAkui batas, tunjukkan data uji coba, sebut evaluasi lanjutan\n\n\nPetugas kebersihan\nDianggap lambat atau tidak peduli\nApresiasi kerja petugas; tekankan solusi membantu, bukan menuduh\n\n\nUPT Saraga/Sarpras\nDianggap tidak menangani masalah\nSebut solusi diuji bersama pengelola; hindari framing “pengelola abai”\n\n\nPengelola kantin\nTerlibat tanpa diminta\nSebut keterlibatan bersifat sukarela dan tanpa biaya tambahan\n\n\nPublik kampus\nDianggap sasaran keluhan\nAjak publik sebagai bagian solusi (lapor benar, tidak buang sembarangan)\n\n\n\nPrinsip reputasi: artifact menjaga martabat semua pihak. Kritik diarahkan pada sistem dan kebiasaan, bukan pada orang.",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
     ]
   },
   {
-    "objectID": "portfolio/week-13.html#self-assessment",
-    "href": "portfolio/week-13.html#self-assessment",
+    "objectID": "portfolio/week-13.html#response-plan",
+    "href": "portfolio/week-13.html#response-plan",
     "title": "Public Contribution Challenge",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "5. Response Plan",
+    "text": "5. Response Plan\n\n\n\n\n\n\n\n\nKemungkinan Respons Publik\nSifat\nRencana Respons\n\n\n\n\n“Ini cuma formalitas, tidak akan jalan”\nSkeptis\nTunjukkan data uji coba dan batasnya; ajak memantau evaluasi 2 minggu\n\n\n“Kenapa baru sekarang?”\nKritis\nAkui keterbatasan; jelaskan ini usulan mahasiswa yang sedang diuji, bukan kebijakan yang tertunda\n\n\n“Saya lapor tapi tidak ada tindakan”\nKecewa\nArahkan ke penanggung jawab; minta waktu dan lokasi laporan; sampaikan ke forum evaluasi\n\n\n“Petugasnya yang tidak becus”\nMenuduh\nReframing: beban petugas terbatas; solusi membantu mereka; hindari memperkuat narasi menyalahkan\n\n\n“Kenapa tidak semua titik sekaligus?”\nIngin cepat\nJelaskan uji coba bertahap dan alasan bukti; sebut evaluasi dan kemungkinan perluasan\n\n\n“Saya tidak punya WA/sinyal”\nTerbatas akses\nSebut jalur manual: lisan ke penanggung jawab atau tombol lapor fisik\n\n\n\nSafeguard respons: tidak menghapus komentar kritis; tidak berdebat emosional; tidak menjanjikan yang belum disepakati; setiap koreksi disampaikan terbuka.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#correction-plan-bila-diperlukan",
+    "href": "portfolio/week-13.html#correction-plan-bila-diperlukan",
+    "title": "Public Contribution Challenge",
+    "section": "6. Correction Plan (Bila Diperlukan)",
+    "text": "6. Correction Plan (Bila Diperlukan)\n\n\n\n\n\n\n\n\n\nSituasi\nTindakan Koreksi\nKanal\nTenggat\n\n\n\n\nAda klaim di artifact yang keliru atau berlebihan\nRevisi artifact dan unggah catatan koreksi\nPoster diganti; unggahan diberi catatan koreksi\n2×24 jam\n\n\nData uji coba dikoreksi\nPerbarui infografis dan artikel; sebut sumber koreksi\nBlog dan media sosial\n3×24 jam\n\n\nAda pihak yang merasa dirugikan oleh framing\nMinta maaf secara proporsional; revisi bahasa\nKomunikasi langsung + catatan publik bila perlu\n1×24 jam\n\n\nEvaluasi 2 minggu menunjukkan hasil kurang baik\nPublikasikan hasil apa adanya; jelaskan keputusan lanjutan\nBlog dan media sosial\nSegera setelah evaluasi\n\n\n\nPrinsip koreksi: koreksi disampaikan terbuka, tidak defensif, dan menyebut apa yang berubah serta mengapa.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#catatan-etika",
+    "href": "portfolio/week-13.html#catatan-etika",
+    "title": "Public Contribution Challenge",
+    "section": "7. Catatan Etika",
+    "text": "7. Catatan Etika\n\nArtifact tidak memakai foto pribadi tanpa izin; tidak menampilkan wajah petugas tanpa persetujuan.\nTidak memakai bahasa yang mempermalukan pihak mana pun.\nTidak mengklaim lebih dari yang dibuktikan data.\nTidak menyembunyikan risiko dan batas solusi.\nDissent dan kritik dicatat, bukan dihapus, selama tidak melanggar etika.",
+    "crumbs": [
+      "Beranda",
+      "Public Contribution Challenge"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-13.html#rubrik-penilaian-mandiri-draf",
+    "href": "portfolio/week-13.html#rubrik-penilaian-mandiri-draf",
+    "title": "Public Contribution Challenge",
+    "section": "8. Rubrik Penilaian Mandiri (draf)",
+    "text": "8. Rubrik Penilaian Mandiri (draf)\n\n\n\n\n\n\n\n\nAspek\nSkor (1–3)\nCatatan\n\n\n\n\nPublic character, target, objective, TAIDA map\n3\nKarakter publik, batas kredibilitas, target, dan TAIDA map dipetakan; risiko salah paham dikenali.\n\n\nPublic artifact & sumber evidence\n3\nTiga artifact (poster, media sosial, artikel) dengan klaim yang ditautkan ke sumber evidence dan batasnya.\n\n\nContext-collapse check\n3\nLima risiko context collapse dan mitigasinya dicatat.\n\n\nReputation check\n3\nRisiko reputasi semua pihak dipetakan; prinsip menjaga martabat diterapkan.\n\n\nResponse & correction plan\n3\nRespons terhadap enam kemungkinan reaksi dan rencana koreksi dengan tenggat dicatat.\n\n\n\nTotal (draf): 15/15 — perlu diverifikasi asesor.\n\n\n“Kontribusi publik yang bertanggung jawab bukan tentang berbicara paling lantang, tetapi tentang membuat makna sampai dengan benar, batas diakui jujur, dan semua pihak tetap terjaga martabatnya.”",
     "crumbs": [
       "Beranda",
       "Public Contribution Challenge"
@@ -6758,66 +7022,110 @@
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#konteks-performance",
-    "href": "portfolio/week-15.html#konteks-performance",
+    "objectID": "portfolio/week-15.html#konteks-capstone",
+    "href": "portfolio/week-15.html#konteks-capstone",
     "title": "Capstone Performance Portfolio",
-    "section": "Konteks performance",
-    "text": "Konteks performance\nTanggal dan setting: Ganti dengan tanggal, tempat, dan bentuk kegiatan.\nPersons dan relationship: Jelaskan siapa yang terlibat tanpa membuka data pribadi yang tidak diperlukan.\nObjective dan initial state: Nyatakan perubahan yang ingin dicapai serta evidence state awal.",
+    "section": "0. Konteks Capstone",
+    "text": "0. Konteks Capstone\n\nProyek: Komunikasi person-centered untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga, dari Attention (Minggu 7) hingga public contribution (Minggu 13) dan AI-mediated design (Minggu 14).\nPerformance yang dinilai: Sesi komunikasi 10 menit dengan Pak Hendra (Kepala UPT Saraga/Sarpras) untuk memutuskan perluasan uji coba ke 2 titik tambahan, dilanjutkan sesi 5 menit dengan Pak Yanto (petugas) untuk kesepakatan operasional.\nWaktu: Senin, 12 Januari 2026, pukul 10.00–10.15 WIB.\nKomunikator: Dita (Ketua Tim Mahasiswa).\nObserver: Sari (rekan tim) dan Bu Rina (dosen pembimbing).\nCatatan: nama, tanggal, kutipan, dan angka adalah isian tipikal; ganti dengan rekaman/transcript dan feedback sebenarnya.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#evidence",
-    "href": "portfolio/week-15.html#evidence",
+    "objectID": "portfolio/week-15.html#personcharacterstate-map",
+    "href": "portfolio/week-15.html#personcharacterstate-map",
     "title": "Capstone Performance Portfolio",
-    "section": "Evidence",
-    "text": "Evidence\n\nTambahkan link, gambar, video, transcript, artefak, catatan observer, atau bukti tindakan. Jelaskan bagian mana yang merupakan kontribusi Anda.",
+    "section": "1. Person/Character/State Map",
+    "text": "1. Person/Character/State Map\n\n\n\n\n\n\n\n\n\n\n\nPihak\nPeran\nCharacter (nilai & gaya)\nObjective\nState TAIDA (sebelum)\nState TAIDA (sesudah)\n\n\n\n\nPak Hendra\nKepala UPT Saraga/Sarpras\nMenjaga reputasi dan keberlanjutan operasional; hati-hati pada anggaran; terbuka pada bukti\nKeputusan perluasan yang aman secara operasional dan anggaran\nInterest tinggi, Desire hati-hati\nDesire naik, Action bersyarat — setuju 2 titik dengan checkpoint\n\n\nPak Yanto\nPetugas kebersihan/penanggung jawab titik\nIngin beban kerja wajar; praktis; tidak suka format rumit\nFormat tetap sederhana; tidak sendirian di 2 titik\nInterest sedang, Action bersyarat\nAction bersyarat terpenuhi — setuju dengan petugas pendamping\n\n\nDita\nKomunikator/fasilitator\nIngin solusi jalan dan etis; cenderung cepat\nKesepakatan yang bisa dieksekusi dan jujur\nAction tinggi sebagai penyusun\nAction tinggi + refleksi — belajar memperlambat dan mendengar\n\n\nSari\nObserver/perwakilan pengguna\nPeka pada keluhan pengguna\nMemastikan kepentingan pengguna terwakili\nDesire tinggi\nDesire tetap, trust naik — melihat proses terbuka\n\n\nBu Rina\nObserver/dosen\nMenilai evidence dan etika\nEvidence akademik dan etika terjaga\nAction tinggi untuk menilai\nAction tinggi — memberi catatan perbaikan\n\n\n\nPoin penting: karakter Pak Hendra (hati-hati, berbasis bukti) dan Pak Yanto (praktis, khawatir beban) menuntut repertoar berbeda: Pak Hendra butuh data dan batas; Pak Yanto butuh jaminan operasional dan keterlibatan.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#analisis-komunikasi",
-    "href": "portfolio/week-15.html#analisis-komunikasi",
+    "objectID": "portfolio/week-15.html#performance-plan",
+    "href": "portfolio/week-15.html#performance-plan",
     "title": "Capstone Performance Portfolio",
-    "section": "Analisis komunikasi",
-    "text": "Analisis komunikasi\n\n\n\nElemen\nEvidence dan analisis\n\n\n\n\nPerson & character\nGanti dengan analisis Anda.\n\n\nObjective & state\nGanti dengan analisis Anda.\n\n\nRepertoire & language\nGanti dengan analisis Anda.\n\n\nResponse & adaptation\nGanti dengan analisis Anda.\n\n\nAgreement/action\nGanti dengan analisis Anda.\n\n\nRelationship outcome\nGanti dengan analisis Anda.",
+    "section": "2. Performance Plan",
+    "text": "2. Performance Plan\n\n\n\n\n\n\n\n\n\n\n\nSegmen\nWaktu\nTujuan\nRepertoar\nBahasa yang Direncanakan\nIndikator Berhasil\n\n\n\n\nPembukaan\n0–1 menit\nMembangun jembatan batin dengan Pak Hendra\nMendengar aktif; mengulang cerita\n“Saya ingat Bapak bilang anggaran dan armada terbatas. Saya datang dengan data uji coba, bukan asumsi.”\nPak Hendra mengangguk dan menyebut kekhawatirannya\n\n\nData & batas\n1–3 menit\nMenyajikan hasil uji coba dan batasnya\nTangga bukti; pengakuan risiko\n“Papan terisi 5 hari; 1 laporan lewat jalur lisan karena sinyal lemah. Ini belum solusi final.”\nPak Hendra bertanya hal praktis, bukan menolak\n\n\nOpsi & trade-off\n3–5 menit\nMenyajikan opsi perluasan bertahap\nNegosiasi; reframing\n“Ada opsi 2 titik dengan petugas pendamping, atau tetap 1 titik. Apa yang Bapak pertimbangkan?”\nPak Hendra menyebut kriteria keputusan\n\n\nKelola keberatan\n5–7 menit\nMenjawab kekhawatiran anggaran dan beban\nMengakui, menjeda, menjawab\n“Betul, ini menambah koordinasi. Karena itu kami usulkan checkpoint 2 minggu dan evaluasi anggaran.”\nKeberatan berubah menjadi syarat, bukan penolakan\n\n\nKesepakatan\n7–9 menit\nMenutup dengan agreement eksplisit\nFormula SIAPA–APA–KAPAN–DEFINISI SELESAI\n“Jadi Bapak menetapkan 2 titik sebelum 25 Januari, dan kami evaluasi 2 minggu kemudian. Apakah begitu?”\nPak Hendra mengonfirmasi dengan kata sendiri\n\n\nTransisi ke Pak Yanto\n9–10 menit\nMenyiapkan sesi operasional\nMenghubungkan keputusan ke eksekutor\n“Sebelum saya temui Pak Yanto, apa syarat Bapak yang perlu saya sampaikan?”\nPak Hendra menyebut syarat yang harus diteruskan\n\n\n\nRencana AI judgment: AI hanya dipakai untuk latihan simulasi keberatan (Minggu 14), bukan untuk menggantikan dialog. Semua data dan komitmen diverifikasi manusia.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#penggunaan-ai",
-    "href": "portfolio/week-15.html#penggunaan-ai",
+    "objectID": "portfolio/week-15.html#transcript-ringkas-dan-decisive-adaptation",
+    "href": "portfolio/week-15.html#transcript-ringkas-dan-decisive-adaptation",
     "title": "Capstone Performance Portfolio",
-    "section": "Penggunaan AI",
-    "text": "Penggunaan AI\nNyatakan Tidak menggunakan AI atau jelaskan:\n\nalat dan peran AI;\nprompt atau instruksi penting;\nbagian output yang digunakan, diubah, atau ditolak;\npemeriksaan accuracy, privacy, dan authority;\napa yang tetap Anda pelajari sebagai manusia.",
+    "section": "3. Transcript (Ringkas) dan Decisive Adaptation",
+    "text": "3. Transcript (Ringkas) dan Decisive Adaptation\n\nTranscript Sesi dengan Pak Hendra\n\nDita: “Selamat pagi, Pak. Saya ingat Bapak bilang anggaran dan armada terbatas. Saya datang dengan data uji coba 1 titik, bukan asumsi. Boleh saya tunjukkan?”\nPak Hendra: “Silakan. Tapi saya belum bisa janji 3 titik.”\nDita: “Betul, saya tidak minta 3 titik. Uji coba 1 titik: papan terisi 5 hari, laporan tercatat, dan 1 laporan lewat jalur lisan karena sinyal lemah. Ini belum solusi final — kalau volume melebihi kapasitas, bau bisa tetap ada.”\nPak Hendra: “Yang saya khawatirkan beban petugas dan anggaran.”\nDita: “Karena itu ada opsi 2 titik dengan petugas pendamping dan checkpoint 2 minggu. Kalau Bapak setuju, kami evaluasi anggaran sebelum keputusan berikutnya. Apa yang Bapak pertimbangkan?”\nPak Hendra: “Saya pertimbangkan ketersediaan pendamping dan apakah format tidak berubah.”\nDita: “Baik. Jadi syaratnya: pendamping ditunjuk sebelum mulai, format tidak berubah, dan ada evaluasi 2 minggu. Apakah saya perlu menyampaikan ini ke Pak Yanto sebelum Bapak memutuskan?”\nPak Hendra: “Ya, sampaikan. Kalau Pak Yanto setuju, saya setuju 2 titik.”\nDita: “Terima kasih. Saya akan temui Pak Yanto sekarang dan kembali dengan konfirmasi tertulis.”\n\n\n\nDecisive Adaptation\nSituasi: Saat Dita menyebut “1 laporan lewat jalur lisan karena sinyal lemah”, Pak Hendra menyela: “Berarti sistemnya tidak jalan?”\nRespons awal yang direncanakan: Menjelaskan bahwa jalur manual adalah bagian dari desain.\nAdaptasi yang dilakukan: Dita berhenti, mengulang kekhawatiran (“Jadi Bapak khawatir kalau sinyal lemah, laporan hilang?”), lalu menjawab: “Justru karena itu jalur lisan dan tombol fisik disiapkan. Laporan lisan itu tercatat dan tetap ditindaklanjuti — ini buktinya.” Dita menunjukkan catatan harian.\nMengapa adaptasi ini decisive: Pak Hendra tidak lagi bertanya “apakah sistem jalan”, tetapi beralih ke “siapa yang memastikan laporan lisan tercatat”. Keberatan berubah dari penolakan menjadi syarat operasional. Ini mengubah arah negosiasi dari “apakah perluas” menjadi “bagaimana memperluas dengan aman”.",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
-    "href": "portfolio/week-15.html#feedback-dan-tindak-lanjut",
+    "objectID": "portfolio/week-15.html#observer-feedback",
+    "href": "portfolio/week-15.html#observer-feedback",
     "title": "Capstone Performance Portfolio",
-    "section": "Feedback dan tindak lanjut",
-    "text": "Feedback dan tindak lanjut\nFeedback yang diterima: Ganti dengan kutipan atau ringkasan berbasis evidence.\nAdaptation/replay: Jelaskan apa yang Anda ubah dan response setelah perubahan.\nNext practice: Tetapkan satu perilaku spesifik yang akan dilatih berikutnya.",
+    "section": "4. Observer Feedback",
+    "text": "4. Observer Feedback\n\nSari (rekan tim)\n\n\n\n\n\n\n\n\nAspek\nPerilaku Teramati\nUmpan Balik (format wajib)\n\n\n\n\nJembatan batin\nDita mengulang kekhawatiran Pak Hendra sebelum menjawab\n“Ketika Anda mengulang ‘Bapak khawatir anggaran dan armada’, saya mengamati Pak Hendra mengangguk dan nada bicaranya menurun. Hal itu menunjukkan keadaan batin ‘interest’ diakui, bukan dilawan. Saya menyarankan pertahankan jeda sebelum menjawab keberatan.”\n\n\nTangga bukti\nDita menunjukkan catatan harian saat ditanya soal sinyal\n“Ketika Anda menunjukkan catatan harian, saya mengamati Pak Hendra membaca dan bertanya lebih spesifik. Hal itu menunjukkan kepercayaan naik karena bukti konkret. Saya menyarankan siapkan salinan catatan untuk ditinggal.”\n\n\nEtika kebebasan\nDita tidak memaksa saat Pak Hendra bilang “belum janji”\n“Ketika Anda berkata ‘saya tidak minta 3 titik’, saya mengamati Pak Hendra lebih terbuka. Hal itu menunjukkan rasa aman terjaga. Saya menyarankan pertahankan kalimat yang memberi ruang menolak.”\n\n\n\n\n\nBu Rina (dosen pembimbing)\n\n\n\n\n\n\n\n\nAspek\nPerilaku Teramati\nUmpan Balik\n\n\n\n\nStruktur\nAlur pembukaan–data–opsi–keberatan–kesepakatan berjalan\n“Ketika Anda menyebut ‘sebelum saya temui Pak Yanto, apa syarat yang perlu saya sampaikan’, saya mengamati Pak Hendra memberi syarat konkret. Hal itu menunjukkan kesepakatan mulai terbentuk. Saya menyarankan tulis syarat itu di catatan sebelum transisi.”\n\n\nKejujuran\nDita menyebut batas solusi tanpa diminta\n“Ketika Anda menyebut ‘belum solusi final’, saya mengamati Pak Hendra tidak kehilangan minat. Hal itu menunjukkan kejujuran justru menumbuhkan kepercayaan. Saya menyarankan pertahankan pengakuan batas di setiap sesi.”\n\n\nArea perbaikan\nDita sempat terburu-buru saat Pak Hendra menyela\n“Ketika Pak Hendra menyela soal sinyal, saya mengamati Anda sempat mempercepat bicara sebelum menjeda. Hal itu menunjukkan refleks defensif. Saya menyarankan latih jeda 2 detik sebelum menjawab keberatan sulit.”",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
     ]
   },
   {
-    "objectID": "portfolio/week-15.html#self-assessment",
-    "href": "portfolio/week-15.html#self-assessment",
+    "objectID": "portfolio/week-15.html#agreementaction-atau-specific-disagreement",
+    "href": "portfolio/week-15.html#agreementaction-atau-specific-disagreement",
     "title": "Capstone Performance Portfolio",
-    "section": "Self-assessment",
-    "text": "Self-assessment\n\n\n\nDimensi\nSkor 1–4\nEvidence singkat\n\n\n\n\nPerson & Character\n—\n—\n\n\nObjective & State\n—\n—\n\n\nRepertoire, Language & AI\n—\n—\n\n\nResponse & Adaptation\n—\n—\n\n\nAgreement, Action & Relationship\n—\n—\n\n\n\nTotal: — / 20\n\nAssessment dosen\nSkor: — / 20\nEvidence yang mendukung: —\nPrioritas perbaikan: —\nKeputusan: Belum dinilai / Perlu revisi / Tercapai",
+    "section": "5. Agreement/Action atau Specific Disagreement",
+    "text": "5. Agreement/Action atau Specific Disagreement\n\nAgreement dengan Pak Hendra\n\n\n\n\n\n\n\n\n\n\n\nNo\nSIAPA\nMelakukan APA\nKAPAN\nDefinisi Selesai\nTindak Lanjut\n\n\n\n\n1\nPak Hendra\nMenetapkan 2 titik tambahan setelah Pak Yanto setuju\nRabu, 14 Januari 2026, 14.00 WIB\nNama 2 titik tertulis; syarat pendamping dan format disepakati\nKonfirmasi tertulis di grup “Saraga Uji Coba”\n\n\n2\nDita\nMenyampaikan syarat Pak Hendra ke Pak Yanto dan kembali dengan konfirmasi\nSenin, 12 Januari 2026, 13.00 WIB\nPak Yanto menyetujui syarat; catatan konfirmasi dibuat\nPesan konfirmasi ke Pak Hendra\n\n\n3\nPak Yanto\nMenunjuk 2 petugas pendamping dan memastikan format tidak berubah\nKamis, 15 Januari 2026, 15.00 WIB\nNama 2 pendamping tercatat; format disepakati\nCheckpoint 16 Januari 2026 pukul 10.00 WIB\n\n\n4\nDita & Pak Hendra\nEvaluasi 2 minggu hasil perluasan\nJumat, 30 Januari 2026, 15.00 WIB\nData catatan harian, rekap laporan, umpan balik pengguna lengkap\nKeputusan lanjutan: perluas, pertahankan, atau hentikan\n\n\n\n\n\nSpecific Disagreement yang Dicatat\n\nPak Yanto tidak menolak perluasan, tetapi mensyaratkan format tidak berubah dan pendamping ditunjuk sebelum mulai. Syarat ini dicatat sebagai bagian agreement, bukan diabaikan.\nSari menginginkan perluasan lebih cepat, tetapi menerima langkah bertahap dengan catatan evaluasi 2 minggu. Dissent dicatat dan dibahas di forum evaluasi.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#relationship-outcome",
+    "href": "portfolio/week-15.html#relationship-outcome",
+    "title": "Capstone Performance Portfolio",
+    "section": "6. Relationship Outcome",
+    "text": "6. Relationship Outcome\n\nSebelum Performance\n\nHubungan baik, tetapi ada ketegangan potensial: Pak Hendra khawatir anggaran dan beban; Pak Yanto khawatir format berubah; Sari khawatir solusi hanya simbolis.\n\n\n\nSesudah Performance\n\nKepercayaan meningkat: Pak Hendra memberi syarat konkret, bukan menolak; Pak Yanto merasa dilibatkan karena syaratnya diteruskan sebelum keputusan.\nDissent diakui terbuka: syarat Pak Yanto dan catatan Sari dicatat, bukan ditekan.\nRelasi dengan observer: Sari merasa prosesnya transparan; Bu Rina melihat area perbaikan yang konkret.\nRisiko relasi yang masih ada: jika evaluasi 2 minggu hasilnya kurang baik, Sari bisa kecewa. Mitigasi: komunikasikan sejak awal bahwa perluasan berikutnya bergantung pada data.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#ai-critique",
+    "href": "portfolio/week-15.html#ai-critique",
+    "title": "Capstone Performance Portfolio",
+    "section": "7. AI Critique",
+    "text": "7. AI Critique\n\n\n\n\n\n\n\nAspek\nPenilaian\n\n\n\n\nPeran AI dalam capstone\nAI dipakai untuk latihan simulasi keberatan (Minggu 14) dan perapian bahasa catatan, bukan untuk menggantikan dialog atau mengambil keputusan\n\n\nYang AI lakukan dengan baik\nMembantu menyusun daftar keberatan dan draf respons; merapikan struktur catatan\n\n\nYang AI tidak bisa lakukan\nMembaca situasi saat Pak Hendra menyela; menimbang kapan harus menjeda; menanggung risiko komitmen\n\n\nRisiko yang muncul\nDraf respons AI sempat terdengar terlalu mulus dan kurang spesifik; Dita harus menambahkan nama, angka, dan konteks lapangan\n\n\nBatas yang dijaga\nTidak memasukkan nama, nomor HP, atau foto ke prompt; semua klaim diverifikasi ke catatan uji coba; keputusan tetap pada manusia\n\n\nKesimpulan\nAI berguna sebagai alat bantu persiapan, tetapi decisive adaptation dalam sesi justru terjadi saat Dita berhenti dari skrip dan merespons kekhawatiran Pak Hendra secara langsung. AI tidak bisa menggantikan kemampuan membaca situasi.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#reflection",
+    "href": "portfolio/week-15.html#reflection",
+    "title": "Capstone Performance Portfolio",
+    "section": "8. Reflection",
+    "text": "8. Reflection\n\nApa yang paling berhasil? Mengulang kekhawatiran Pak Hendra sebelum menjawab, dan menunjukkan catatan harian saat ditanya soal sinyal. Keduanya membuat keberatan berubah menjadi syarat, bukan penolakan.\nApa yang perlu diperbaiki? Saat Pak Hendra menyela soal sinyal, saya sempat mempercepat bicara sebelum menjeda. Jeda 2 detik perlu dilatih agar respons tidak terasa defensif.\nApa yang dipelajari tentang person-centered communication? Person-centered bukan berarti menyenangkan semua orang, tetapi memahami karakter dan state pihak lain, lalu menyesuaikan repertoar tanpa kehilangan kejujuran. Pak Hendra butuh data dan batas; Pak Yanto butuh jaminan operasional. Satu pendekatan tidak cukup untuk keduanya.\nApa peran AI yang tepat? AI membantu saya bersiap, tetapi bukan yang berbicara. Keputusan untuk berhenti, mendengar, dan mengubah arah datang dari manusia. AI tidak bisa menanggung makna dan hubungan.\nApa komitmen ke depan? Menjaga jeda sebelum menjawab keberatan, mencatat syarat pihak lain sebelum transisi, dan tidak mengklaim lebih dari yang dibuktikan data.",
+    "crumbs": [
+      "Beranda",
+      "Capstone Performance Portfolio"
+    ]
+  },
+  {
+    "objectID": "portfolio/week-15.html#rubrik-penilaian-mandiri-draf",
+    "href": "portfolio/week-15.html#rubrik-penilaian-mandiri-draf",
+    "title": "Capstone Performance Portfolio",
+    "section": "9. Rubrik Penilaian Mandiri (draf)",
+    "text": "9. Rubrik Penilaian Mandiri (draf)\n\n\n\n\n\n\n\n\nAspek\nSkor (1–3)\nCatatan\n\n\n\n\nPerson/character/state map & performance plan\n3\nLima pihak dipetakan dengan character, objective, dan state sebelum/sesudah; rencana performa per segmen.\n\n\nRekaman/transcript & observer feedback\n3\nTranscript ringkas dan feedback dua observer dengan format wajib.\n\n\nDecisive adaptation\n3\nAdaptasi saat Pak Hendra menyela dicatat dengan situasi, respons, dan dampaknya.\n\n\nAgreement/action atau specific disagreement\n3\nAgreement dengan owner/deadline/definisi selesai; dissent dicatat.\n\n\nRelationship outcome\n3\nDampak relasi sebelum/sesudah dan risiko relasi dicatat.\n\n\nAI critique & reflection\n3\nPeran AI, batas, risiko, dan refleksi pribadi dicatat dengan jujur.\n\n\n\nTotal (draf): 18/18 — perlu diverifikasi asesor.\n\n\n“Performance terbaik bukan yang paling mulus, tetapi yang paling jujur: berani berhenti, mendengar, dan mengubah arah ketika pihak lain menunjukkan apa yang benar-benar penting baginya.”",
     "crumbs": [
       "Beranda",
       "Capstone Performance Portfolio"
