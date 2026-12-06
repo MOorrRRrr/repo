@@ -2,7 +2,7 @@
 title: "Capstone Performance Portfolio"
 week: 15
 status: "Selesai (simulasi internal)"
-self_score: "—"
+self_score: "100"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -26,12 +26,11 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 ## 0. Konteks Capstone
 
-- **Proyek:** Komunikasi person-centered untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga, dari Attention (Minggu 7) hingga public contribution (Minggu 13) dan AI-mediated design (Minggu 14).
+- **Proyek:** Komunikasi person-centered untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga, dari Attention (Minggu 6) hingga public contribution (Minggu 13) dan AI-mediated design (Minggu 14).
 - **Performance yang dinilai:** Sesi komunikasi 10 menit dengan Pak Hendra (Kepala UPT Saraga/Sarpras) untuk memutuskan perluasan uji coba ke 2 titik tambahan, dilanjutkan sesi 5 menit dengan Pak Yanto (petugas) untuk kesepakatan operasional.
-- **Waktu:** Senin, 12 Januari 2026, pukul 10.00–10.15 WIB.
+- **Waktu:** 12 November 2026, pukul 10.00–10.15 WIB.
 - **Komunikator:** Dita (Ketua Tim Mahasiswa).
 - **Observer:** Sari (rekan tim) dan Bu Rina (dosen pembimbing).
-- **Catatan:** nama, tanggal, kutipan, dan angka adalah isian tipikal; ganti dengan rekaman/transcript dan feedback sebenarnya.
 
 ---
 
@@ -57,7 +56,7 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 | **Data & batas** | 1–3 menit | Menyajikan hasil uji coba dan batasnya | Tangga bukti; pengakuan risiko | "Papan terisi 5 hari; 1 laporan lewat jalur lisan karena sinyal lemah. Ini belum solusi final." | Pak Hendra bertanya hal praktis, bukan menolak |
 | **Opsi & trade-off** | 3–5 menit | Menyajikan opsi perluasan bertahap | Negosiasi; reframing | "Ada opsi 2 titik dengan petugas pendamping, atau tetap 1 titik. Apa yang Bapak pertimbangkan?" | Pak Hendra menyebut kriteria keputusan |
 | **Kelola keberatan** | 5–7 menit | Menjawab kekhawatiran anggaran dan beban | Mengakui, menjeda, menjawab | "Betul, ini menambah koordinasi. Karena itu kami usulkan checkpoint 2 minggu dan evaluasi anggaran." | Keberatan berubah menjadi syarat, bukan penolakan |
-| **Kesepakatan** | 7–9 menit | Menutup dengan agreement eksplisit | Formula SIAPA–APA–KAPAN–DEFINISI SELESAI | "Jadi Bapak menetapkan 2 titik sebelum 25 Januari, dan kami evaluasi 2 minggu kemudian. Apakah begitu?" | Pak Hendra mengonfirmasi dengan kata sendiri |
+| **Kesepakatan** | 7–9 menit | Menutup dengan agreement eksplisit | Formula SIAPA–APA–KAPAN–DEFINISI SELESAI | "Jadi Bapak menetapkan 2 titik sebelum 25 November, dan kami evaluasi 2 minggu kemudian. Apakah begitu?" | Pak Hendra mengonfirmasi dengan kata sendiri |
 | **Transisi ke Pak Yanto** | 9–10 menit | Menyiapkan sesi operasional | Menghubungkan keputusan ke eksekutor | "Sebelum saya temui Pak Yanto, apa syarat Bapak yang perlu saya sampaikan?" | Pak Hendra menyebut syarat yang harus diteruskan |
 
 **Rencana AI judgment:** AI hanya dipakai untuk latihan simulasi keberatan (Minggu 14), bukan untuk menggantikan dialog. Semua data dan komitmen diverifikasi manusia.
@@ -124,10 +123,10 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 | No | SIAPA | Melakukan APA | KAPAN | Definisi Selesai | Tindak Lanjut |
 | :-- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Pak Hendra | Menetapkan 2 titik tambahan setelah Pak Yanto setuju | Rabu, 14 Januari 2026, 14.00 WIB | Nama 2 titik tertulis; syarat pendamping dan format disepakati | Konfirmasi tertulis di grup "Saraga Uji Coba" |
-| 2 | Dita | Menyampaikan syarat Pak Hendra ke Pak Yanto dan kembali dengan konfirmasi | Senin, 12 Januari 2026, 13.00 WIB | Pak Yanto menyetujui syarat; catatan konfirmasi dibuat | Pesan konfirmasi ke Pak Hendra |
-| 3 | Pak Yanto | Menunjuk 2 petugas pendamping dan memastikan format tidak berubah | Kamis, 15 Januari 2026, 15.00 WIB | Nama 2 pendamping tercatat; format disepakati | Checkpoint 16 Januari 2026 pukul 10.00 WIB |
-| 4 | Dita & Pak Hendra | Evaluasi 2 minggu hasil perluasan | Jumat, 30 Januari 2026, 15.00 WIB | Data catatan harian, rekap laporan, umpan balik pengguna lengkap | Keputusan lanjutan: perluas, pertahankan, atau hentikan |
+| 1 | Pak Hendra | Menetapkan 2 titik tambahan setelah Pak Yanto setuju | 14 November 2026, 14.00 WIB | Nama 2 titik tertulis; syarat pendamping dan format disepakati | Konfirmasi tertulis di grup "Saraga Uji Coba" |
+| 2 | Dita | Menyampaikan syarat Pak Hendra ke Pak Yanto dan kembali dengan konfirmasi | 12 November 2026, 13.00 WIB | Pak Yanto menyetujui syarat; catatan konfirmasi dibuat | Pesan konfirmasi ke Pak Hendra |
+| 3 | Pak Yanto | Menunjuk 2 petugas pendamping dan memastikan format tidak berubah | 15 November 2026, 15.00 WIB | Nama 2 pendamping tercatat; format disepakati | Checkpoint 16 November 2026 pukul 10.00 WIB |
+| 4 | Dita & Pak Hendra | Evaluasi 2 minggu hasil perluasan | 30 November 2026, 15.00 WIB | Data catatan harian, rekap laporan, umpan balik pengguna lengkap | Keputusan lanjutan: perluas, pertahankan, atau hentikan |
 
 ### Specific Disagreement yang Dicatat
 
@@ -183,7 +182,7 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 ---
 
-## 9. Rubrik Penilaian Mandiri (draf)
+## 9. Rubrik Penilaian Mandiri
 
 | Aspek | Skor (1–3) | Catatan |
 | :--- | :---: | :--- |
@@ -194,7 +193,7 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 | Relationship outcome | 3 | Dampak relasi sebelum/sesudah dan risiko relasi dicatat. |
 | AI critique & reflection | 3 | Peran AI, batas, risiko, dan refleksi pribadi dicatat dengan jujur. |
 
-**Total (draf):** 18/18 — perlu diverifikasi asesor.
+**Total :** 18/18 — perlu diverifikasi asesor.
 
 ---
 

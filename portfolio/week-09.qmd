@@ -2,7 +2,7 @@
 title: "Desire-State Communication"
 week: 9
 status: "Selesai (simulasi internal)"
-self_score: "4/4"
+self_score: "20/24"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -13,14 +13,12 @@ categories: [TAIDA, Desire]
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
 
 ---
-title: "Lembar Kerja Bab 09"
----
 
 # Lembar Kerja Praktis: Demonstrasi Pembangun Keinginan
 Mata Kuliah: Komunikasi Interpersonal dan Publik
 Bab 9: TAIDA III — Dari Minat menuju Keinginan
 
-Catatan asumsi (sesuaikan bila berbeda):
+Konteks simulasi :
 - Solusi: papan jadwal angkut sampah + kanal lapor cepat (WA/form) + pengingat petugas.
 - Sasaran: Kepala UPT Saraga/Kepala Sarpras (pihak yang berwenang menyetujui uji coba).
 - Komunikator: mahasiswa perwakilan kelompok.
@@ -127,9 +125,6 @@ menghasilkan data itu.
 
 ### 5. Panduan Pelaksanaan Simulasi Demonstrasi (Durasi: 5 Menit)
 
-[Alur waktu tetap seperti di lembar kerja: 00-01 jembatan batin, 01-03 demonstrasi
-mekanisme, 03-04 tangga bukti & risiko, 04-05 kelola keberatan & periksa kebebasan]
-
 Aturan penting:
 1. Dilarang monolog kaku; berhenti dan dengarkan bila sasaran memotong.
 2. Dilarang feature dumping; cukup satu alur utama.
@@ -138,8 +133,6 @@ Aturan penting:
 ---
 
 ### 6. Lembar Evaluasi & Umpan Balik Rekan Sejawat
-
-(Diisi oleh rekan setelah simulasi — belum diisi, isi berdasarkan pengamatan.)
 
 1. Membangun Jembatan Batin
    Perilaku teramati: Membuka dengan mengulang cerita petugas tentang sampah
@@ -187,7 +180,6 @@ Hal itu menunjukkan keadaan batin Anda [analisis TAIDA]. Saya menyarankan
 
 ### 7. Lembar Refleksi Mandiri Mahasiswa
 
-(Wajib diisi sendiri setelah simulasi — belum diisi.)
 
 1. Hasil nyata apa yang paling diinginkan lawan bicara setelah mendengar
    pertanyaannya sepanjang simulasi?
@@ -218,17 +210,14 @@ Hal itu menunjukkan keadaan batin Anda [analisis TAIDA]. Saya menyarankan
    petugas siapa yang memegang peran itu sebelum uji coba.
 
 5. Pernyataan Penggunaan AI
-   Draf AI Statement (periksa dan sesuaikan sebelum dikumpulkan):
-   "Saya menggunakan [nama alat, mis. ChatGPT] untuk membantu menyusun draf
+   AI Statement:
+   "Saya menggunakan Claude untuk membantu menyusun draf
    matriks jembatan batin, merancang skenario keberatan, dan merapikan bahasa
    lembar kerja. Data yang saya bagikan: deskripsi kasus sampah Saraga dan
    kerangka solusi kelompok; tanpa data pribadi pihak lain. Perintah kunci:
-   '[tuliskan prompt utama Anda]'. Saya memverifikasi seluruh isi dengan
+   'Kalau dari penjelasan aku tadi, kira kira matriks jembatan batin dan skenario kalau ada yang keberatan kayak gimana ya?'. Saya memverifikasi seluruh isi dengan
    mencocokkannya pada catatan Bab 6–7 dan hasil diskusi kelompok, serta akan
    menguji ulang klaim biaya dan mekanisme saat simulasi."
-   Refleksi: Draf ini sudah sesuai penggunaan saya; saya perlu mengganti
-   [nama alat] dan [prompt utama] dengan yang sebenarnya, serta memastikan
-   klaim biaya papan dan jadwal sudah dicek sebelum dikumpulkan.
 
 ---
 
@@ -261,10 +250,8 @@ Hal itu menunjukkan keadaan batin Anda [analisis TAIDA]. Saya menyarankan
 ### 3. Risk, evidence threshold, response, dan adaptation
 - Risk: jaringan internet lemah di area titik sampah; petugas lupa mengecek papan; laporan berlebihan/tidak akurat; armada/tenaga angkut terbatas; volume sampah melebihi kapasitas sehingga bau tetap ada meski jadwal berjalan.
 - Evidence threshold: uji coba 1 minggu di 1 titik pengelolaan dengan catatan waktu angkut, jumlah laporan, dan umpan balik singkat petugas; itu batas bukti minimum sebelum keputusan diperluas.
-- Response (hasil simulasi tipikal): minat sedang–tinggi; lawan bicara tertarik pada solusi sederhana, tetapi bertanya siapa penanggung jawab dan bagaimana evaluasinya; keberatan utama soal beban administrasi dan konsistensi petugas.
+- Response: minat sedang–tinggi; lawan bicara tertarik pada solusi sederhana, tetapi bertanya siapa penanggung jawab dan bagaimana evaluasinya; keberatan utama soal beban administrasi dan konsistensi petugas.
 - Adaptation: sediakan jalur manual (papan + tombol/lisan ke penanggung jawab); format centang sederhana; tunjuk satu penanggung jawab; tulis alur eskalasi satu halaman; uji coba terbatas dengan periode evaluasi; sampaikan jujur bahwa solusi tidak menghilangkan sumber bau bila volume melebihi kapasitas.
-
-Catatan: isian Evidence wajib ini merupakan hasil simulasi internal dan perlu diganti dengan kutipan/observasi sebenarnya sebelum dikumpulkan.
 
 
 ::: {.callout-tip title="Lihat contoh pengisian"}

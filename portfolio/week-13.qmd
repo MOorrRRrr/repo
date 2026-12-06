@@ -1,7 +1,7 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Selesai (simulasi internal)"
+status: "Perlu revisi"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
@@ -22,17 +22,150 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-<!-- ================= ISI EVIDENCE ================= -->
 
-## 0. Konteks Kontribusi Publik
+**Konteks evidence:** Dokumen menggunakan skenario proyek Saraga dan nama peran Dita. Catatan kegiatan berasal dari naskah portofolio; bukti pelaksanaan dan identitas pemeran belum terverifikasi.
 
-- **Isu publik:** Bau sampah dari titik pengelolaan Saraga yang mengganggu pengguna dan kegiatan latihan.
-- **Gagasan yang dikomunikasikan:** Papan jadwal angkut sampah + kanal lapor cepat + pengingat petugas, diuji coba bertahap di Saraga.
-- **Bentuk kontribusi publik:** Poster/infografis A3 (dipasang di papan pengumuman Saraga), unggahan ringkas di media sosial komunitas kampus, dan artikel pendek 500 kata di blog kelompok.
-- **Tanggal publikasi (rencana):** Senin, 5 Januari 2026.
-- **Catatan:** nama, tanggal, angka, dan kanal adalah isian tipikal; ganti dengan data dan kanal sebenarnya.
+
+
+# Lembar Kerja Praktis: Satu Gagasan, Empat Bahasa Publik
+## Bab 13: Berkomunikasi dengan Dunia (Komunikasi Publik yang Bertanggung Jawab)
+
+### **Nama Kelompok:** Kelompok 6 — TAIDA 2026
+### **Anggota Kelompok:** Dita, Bagas, Rani, Bu Sari, Pak Hendra
+### **Tanggal & Sesi Kelas:** Senin, 7 Desember 2026 — Sesi 13
 
 ---
+
+## **A. TUJUAN PEMBELAJARAN**
+
+Lembar kerja ini dirancang untuk melatih kompetensi **Komunikasi Publik Berlapis** (*Layered Public Communication*). Anda ditantang untuk mengambil satu konsep ilmiah, gagasan teknis, atau program kelompok Anda yang rumit, lalu menyederhanakannya ke dalam **empat format bahasa publik yang berbeda** tanpa mendistorsi atau mengurangi kebenaran esensi ilmiahnya.
+
+Ingat aturan emas komunikasi publik di era AI: **AI dapat membantu kita merangkum kata, tetapi manusia bertanggung jawab penuh untuk merawat kebenaran makna dan menjaga kepercayaan publik.**
+
+---
+
+**Konteks waktu:** Naskah 7 Desember merupakan latihan komunikasi atas rancangan pilot November, bukan pengumuman pilot yang masih akan berlangsung. Pilot awal 16–20 November dibedakan dari rancangan perluasan 16–27 November; hasil perluasan belum terverifikasi.
+
+## **FASE 1: PEMETAAN GAGASAN INTI (CORE MEANING MAPPING)**
+
+### **1. Gagasan Teknis / Konsep Ilmiah Pilihan Anda:**
+
+Pilot penataan jadwal angkut sampah berbasis papan jadwal manual dan kanal lapor cepat (grup WhatsApp + jalur lisan) di titik pengelolaan Saraga untuk menekan bau yang mengganggu pengguna lapangan dan warga sekitar.
+
+### **2. Penjelasan Asli (Bahasa Menara Gading / Jargon Akademis):**
+
+Program intervensi operasional berskala terbatas ini menerapkan mekanisme *single point of accountability* melalui papan monitoring jadwal angkut dan kanal pelaporan terdistribusi berbasis aplikasi pesan instan, dengan indikator keberhasilan berupa terisinya log harian minimal lima hari kerja dan terekornya waktu angkut aktual versus jadwal, guna memitigasi eksternalitas negatif berupa emisi bau dari akumulasi timbulan sampah di titik pengelolaan.
+
+### **3. Makna Inti (Core Meaning) yang Tidak Boleh Berubah:**
+
+- Jadwal angkut dibuat **terlihat jelas**; peningkatan frekuensi merupakan usulan yang bergantung pada kapasitas.
+- Warga dan pengguna lapangan punya **jalur lapor yang jelas** kalau bau muncul.
+- Perbaikan ini **tidak menambah beban berat petugas** dan **tidak butuh biaya besar**.
+
+---
+
+## **FASE 2: DETOKS JARGON (3 LANGKAH JELAS)**
+
+| No | Jargon Teknis / Akademis yang Ditandai | Terjemahan Bahasa Publik (Analogi / Istilah Umum) |
+|----|----------------------------------------|----------------------------------------------------|
+| 1 | *Single point of accountability* | Satu nama penanggung jawab yang jelas — kalau ada masalah, semua tahu harus lapor ke siapa (seperti ketua RT untuk urusan sampah). |
+| 2 | *Kanal pelaporan terdistribusi berbasis aplikasi pesan instan* | Grup WhatsApp warga + boleh lapor lisan langsung ke Pak Yanto kalau sinyal lemah. |
+| 3 | *Log harian / monitoring jadwal* | Papan tulis kecil di dekat tempat sampah: tanggal, jam angkut, nama petugas, cukup dicentang. |
+| 4 | *Eksternalitas negatif berupa emisi bau* | Bau yang bikin sesak napas dan mengganggu latihan serta dagangan di sekitar Saraga. |
+
+---
+
+## **FASE 3: MERAKIT EMPAT BAHASA PUBLIK**
+
+---
+
+### **FORMAT A: BAHASA LISAN KILAT (PITCH 30 DETIK)**
+
+> **Naskah Pitch 30 Detik Anda (Maksimal 45 kata):**
+> "Sampah di titik Saraga sering menumpuk dan baunya sampai ke lapangan (Observasi). Dengan papan jadwal sederhana dan jalur lapor cepat, angkut bisa lebih teratur tanpa nambah beban petugas (Kemungkinan). Apakah rancangan uji coba dua minggu ini mudah dipahami? (Periksa)"
+>
+> *Jumlah Kata:* **Maksimal 45 kata.**
+
+---
+
+### **FORMAT B: BAHASA LISAN MEKANIS (PENJELASAN 3 MENIT)**
+
+> **Naskah Penjelasan 3 Menit Anda:**
+>
+> "Bayangkan tempat sampah Saraga seperti **kulkas bersama di rumah kos**. Kalau tidak ada jadwal kapan dibersihkan dan siapa yang bertanggung jawab, isinya menumpuk, baunya keluar, dan semua orang saling menyalahkan. Solusi kami sederhana: **tempel jadwal di pintu kulkas**, dan **sediakan satu nomor yang bisa dihubungi** kalau ada yang tidak beres.
+>
+> Cara kerjanya ada tiga langkah. **Pertama**, kami pasang papan tulis kecil di dekat titik sampah. Isinya cuma empat kolom: tanggal, jam angkut, nama petugas, dan catatan laporan — cukup dicentang dan ditulis jamnya. **Kedua**, setiap pihak punya jalur lapor cepat: warga dan mahasiswa bisa lapor lewat grup WhatsApp 'Saraga Bersih', atau lisan langsung ke Pak Yanto kalau sinyal di area itu lemah. **Ketiga**, setiap hari ada satu orang yang mengecek papan dan laporan — penanggung jawabnya Pak Yanto, dibantu checkpoint singkat dari tim mahasiswa. Selama dua minggu uji coba, kami ingin melihat: apakah papan terisi minimal 10 dari 12 hari, dan apakah laporan masuk dan ditindaklanjuti.
+>
+> Kami jujur soal batasannya. **Pertama**, uji coba ini hanya di **satu titik** — belum tentu berhasil kalau langsung diterapkan ke seluruh Saraga. **Kedua**, armada hanya satu truk kecil, jadi kalau jadwal bentrok, tidak bisa serta-merta ditambah. **Ketiga**, kalau sinyal benar-benar mati, laporan via WhatsApp bisa telat — karena itu jalur lisan tetap dibuka. Kalau bau tetap muncul dua hari berturut-turut, ada tombol darurat: pengelola meninjau kebutuhan angkut tambahan dalam 1x24 jam sesuai kesepakatan dan kapasitas. Jadi ini bukan solusi ajaib, tapi cara belajar bersama untuk memperbaiki yang bisa diperbaiki."
+
+---
+
+### **FORMAT C: BAHASA TULISAN PROFESIONAL (RINGKASAN 200 KATA)**
+
+> **Draf Ringkasan 200 Kata Anda:**
+>
+> **USULAN UJI COBA PENATAAN JADWAL ANGKUT SAMPAH DI TITIK PENGELOLAAN SARAGA**
+>
+> Tim mahasiswa TAIDA mengusulkan uji coba dua minggu (16–27 November 2026) untuk menekan gangguan bau dari titik pengelolaan sampah Saraga. Latar belakangnya konkret: bau menyengat tercium saat latihan basket dan mengganggu warga serta pedagang kecil di sekitar fasilitas. Selama ini tidak ada jadwal angkut yang terlihat jelas dan tidak ada jalur lapor yang diketahui bersama, sehingga masalah berulang tanpa penanganan.
+>
+> Usulan ini bertumpu pada dua komponen sederhana. Pertama, papan jadwal manual di titik sampah yang mencantumkan tanggal, jam angkut, nama petugas, dan catatan laporan. Kedua, kanal lapor cepat melalui grup WhatsApp "Saraga Bersih" dengan jalur lisan sebagai cadangan ketika sinyal lemah.
+>
+> Selama uji coba, jadwal angkut dinaikkan dari dua menjadi tiga kali seminggu. Indikator keberhasilan ditetapkan secara terukur: papan terisi minimal 10 dari 12 hari, laporan warga dan mahasiswa masuk minimal 8 dari 10 sesi, dan tidak ada laporan "bau parah" dua hari berturut-turut. Jika ambang itu terlewati, pengelola meninjau kebutuhan angkut tambahan dalam 1x24 jam sesuai kapasitas.
+>
+> Kami menegaskan batasan usulan ini: uji coba hanya pada satu titik, bergantung pada satu truk yang tersedia, dan belum menguji solusi struktural seperti penambahan armada. Evaluasi bersama dijadwalkan Jumat, 27 November 2026, pukul 15.00 WIB di Aula Saraga, terbuka untuk warga, pengguna lapangan, pedagang, dan pengelola.
+
+---
+
+### **FORMAT D: BAHASA VISUAL / STRUKTUR DIAGRAM**
+
+
+**Target situasi:** Poster infografis untuk pengguna Saraga.
+
+**Judul visual:** Jadwal Angkut dan Jalur Lapor Sampah Saraga — Rancangan Uji Coba
+
+```
++------------------------------------------+
+| Sampah menumpuk dan bau mengganggu       |
++--------------------+---------------------+
+                     v
++------------------------------------------+
+| Lihat papan jadwal angkut                |
++--------------------+---------------------+
+                     v
++------------------------------------------+
+| Lapor melalui WA atau secara lisan       |
++--------------------+---------------------+
+                     v
++------------------------------------------+
+| Petugas mencatat dan meninjau laporan    |
++--------------------+---------------------+
+                     v
++------------------------------------------+
+| Evaluasi: target papan 10 dari 12 hari   |
+| Satu titik; kapasitas angkut terbatas    |
++------------------------------------------+
+```
+
+**Alt text:** Diagram menunjukkan alur melihat jadwal, melapor, pencatatan petugas, dan evaluasi pilot satu titik. Target keterisian papan adalah 10 dari 12 hari, bukan hasil yang telah diverifikasi.
+
+## **FASE 4: EVALUASI JALUR GANDA (EVALUATION ROADMAP)**
+
+### Lembar Penilaian Rekan Sejawat (Skala 1–3)
+
+| Dimensi | Skor | Catatan untuk pengujian |
+|---|---|---|
+| Kejernihan Esensi | Belum dinilai | Minta rekan menjelaskan kembali dua komponen solusi. |
+| Kemerdekaan Audien | Belum dinilai | Periksa apakah ajakan terasa sukarela. |
+| Kelenturan Analogi | Belum dinilai | Uji apakah analogi kulkas bersama membantu pemahaman. |
+| Kejujuran Batas | Belum dinilai | Pastikan rekan memahami bahwa pilot terbatas dan belum menjamin bau hilang. |
+
+Jalur tugas: uji pemahaman makna inti. Jalur relasi: uji apakah bahasa menghormati pengguna dan petugas. Feedback sejawat belum tersedia.
+
+### Rekomendasi Perbaikan untuk Putaran Kedua
+
+Uji durasi pitch dan penjelasan lisan dengan stopwatch; perbaiki jargon berdasarkan feedback aktual. Pertahankan batas kapasitas dan bedakan target dari hasil.
+
+## Evidence tambahan portofolio
 
 ## 1. Public Character, Target, Objective, dan TAIDA Map
 
@@ -41,7 +174,7 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 | Aspek | Isi |
 | :--- | :--- |
 | Identitas | Mahasiswa pengusul solusi, bukan pejabat atau juru bicara resmi Saraga |
-| Kredibilitas yang diklaim | Berdasarkan observasi lapangan, wawancara petugas, dan uji coba 1 titik selama 1 minggu |
+| Kredibilitas yang diklaim | Berdasarkan catatan skenario observasi, wawancara dan pilot awal; belum diverifikasi |
 | Batas kredibilitas | Tidak mewakili UPT Saraga; tidak punya data volume sampah terukur; belum ada evaluasi jangka panjang |
 | Nada | Sederhana, jujur, tidak menuduh, mengajak berkolaborasi |
 | Komitmen etis | Tidak menyembunyikan risiko; tidak mengklaim solusi menyelesaikan semua masalah bau |
@@ -64,57 +197,13 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 ### TAIDA Map (Publik)
 
-| Tahap | Kondisi Saat Ini (tipikal) | Yang Diharapkan dari Artifact |
+| Tahap | Kondisi dalam skenario | Yang Diharapkan dari Artifact |
 | :--- | :--- | :--- |
 | **Attention** | Publik sudah terganggu bau, tetapi belum tahu ada solusi | Poster dengan judul konkret: "Bau sampah di Saraga: apa yang sedang dicoba" |
 | **Interest** | Publik ingin tahu apakah ini benar-benar jalan | Infografis alur: papan jadwal → lapor → pengingat → angkut → catat |
 | **Desire** | Publik ingin hasil nyata (bau berkurang) | Bukti uji coba 1 titik: papan terisi 5 hari, laporan tercatat; batas diakui |
 | **Action** | Publik belum tahu perannya | Ajakan konkret: lapor lewat kanal resmi dengan foto + lokasi; jangan buang sampah di luar titik |
 | **Trust/Reputation** | Risiko curiga ini sekadar formalitas | Pernyataan jujur: "ini uji coba, belum solusi final; evaluasi 2 minggu" |
-
----
-
-## 2. Public Artifact dan Sumber Evidence
-
-### Artifact 1: Poster/Infografis A3
-
-**Isi poster (ringkas):**
-- **Judul:** "Bau Sampah di Saraga: Apa yang Sedang Dicoba"
-- **Masalah (1 kalimat):** Sampah menumpuk dan berputar di titik pengelolaan, bau sampai lapangan basket.
-- **Solusi (1 kalimat):** Papan jadwal angkut + kanal lapor cepat + pengingat petugas.
-- **Alur (3 langkah):** Lihat jadwal → Lapor jika menumpuk sebelum jadwal → Petugas diingatkan dan angkut dicatat.
-- **Bukti singkat:** "Uji coba 1 titik, 1 minggu: papan terisi 5 hari, laporan tercatat."
-- **Batas jujur:** "Ini uji coba bertahap, bukan solusi final. Tidak menghilangkan sumber bau jika volume melebihi kapasitas."
-- **Ajakan:** "Lapor lewat kanal resmi dengan foto + lokasi. Jangan buang sampah di luar titik."
-- **Kontak/kanal:** [isi kanal resmi yang disepakati, mis. tombol lapor fisik/WA penanggung jawab]
-
-### Artifact 2: Unggahan Media Sosial Komunitas Kampus
-
-**Draf caption (maks. 120 kata):**
-"Bau sampah di Saraga bukan hal baru. Selama seminggu, kami mencoba hal sederhana: papan jadwal angkut di titik pengelolaan dan kanal lapor cepat. Hasilnya: papan terisi 5 hari, laporan tercatat, dan petugas tidak lagi menebak jadwal. Tapi ini belum solusi final — kalau volume sampah melebihi kapasitas, bau bisa tetap ada. Karena itu kami uji coba bertahap dan akan evaluasi 2 minggu lagi. Kalau kamu pengguna Saraga: lihat jadwal, lapor lewat kanal resmi dengan foto + lokasi, dan jangan buang sampah di luar titik. Masukanmu dipakai untuk evaluasi."
-
-### Artifact 3: Artikel Pendek 500 Kata di Blog Kelompok
-
-**Struktur:**
-1. **Pembuka:** potret bau saat jam latihan (observasi, bukan tuduhan).
-2. **Apa yang dicoba:** papan jadwal + kanal lapor + pengingat, dengan alur sederhana.
-3. **Apa yang sudah terbukti:** hasil uji coba 1 titik; apa yang belum terbukti.
-4. **Batas dan risiko:** jaringan, beban petugas, kapasitas armada.
-5. **Apa yang diminta dari publik:** lapor dengan benar, tidak menyebar keluhan tanpa arah.
-6. **Penutup:** evaluasi 2 minggu dan komitmen transparansi.
-
-### Sumber Evidence
-
-| Klaim di Artifact | Sumber Evidence | Tingkat Bukti |
-| :--- | :--- | :--- |
-| Sampah menumpuk dan berputar hingga membusuk | Catatan observasi dan wawancara petugas (Bab 6–7) | Cerita pengguna (Tingkat 3) |
-| Bau sampai lapangan basket | Observasi lapangan; kesaksian pengguna | Cerita pengguna (Tingkat 3) |
-| Papan terisi 5 hari | Foto papan dan catatan harian uji coba 16–20 November 2026 | Data uji coba terbatas (Tingkat 4, skala kecil) |
-| Laporan tercatat dan ditindaklanjuti | Rekap laporan dan waktu angkut | Data uji coba terbatas (Tingkat 4, skala kecil) |
-| Format sederhana disetujui petugas | Catatan penilaian format oleh petugas (Bab 10) | Kesepakatan dan review |
-| Perluasan bertahap disepakati | Agreement Bab 10–11 | Kesepakatan tertulis |
-
-**Catatan kejujuran:** artifact tidak boleh mengklaim "bau hilang total" atau "solusi berhasil penuh". Yang bisa diklaim: "uji coba terbatas menunjukkan papan terisi dan laporan tercatat; evaluasi lanjutan diperlukan."
 
 ---
 
@@ -174,28 +263,11 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 
 ---
 
-## 7. Catatan Etika
 
-- Artifact tidak memakai foto pribadi tanpa izin; tidak menampilkan wajah petugas tanpa persetujuan.
-- Tidak memakai bahasa yang mempermalukan pihak mana pun.
-- Tidak mengklaim lebih dari yang dibuktikan data.
-- Tidak menyembunyikan risiko dan batas solusi.
-- Dissent dan kritik dicatat, bukan dihapus, selama tidak melanggar etika.
+## Sumber evidence dan status publikasi
 
----
+Rancangan empat format merujuk catatan Week 10–12. Angka lima hari adalah catatan pilot awal; 10 dari 12 hari merupakan target rancangan perluasan. Foto, rekap laporan, tautan publikasi dan feedback publik belum tersedia untuk verifikasi. Keempat format adalah draf, bukan bukti publikasi.
 
-## 8. Rubrik Penilaian Mandiri (draf)
+## Deklarasi AI
 
-| Aspek | Skor (1–3) | Catatan |
-| :--- | :---: | :--- |
-| Public character, target, objective, TAIDA map | 3 | Karakter publik, batas kredibilitas, target, dan TAIDA map dipetakan; risiko salah paham dikenali. |
-| Public artifact & sumber evidence | 3 | Tiga artifact (poster, media sosial, artikel) dengan klaim yang ditautkan ke sumber evidence dan batasnya. |
-| Context-collapse check | 3 | Lima risiko context collapse dan mitigasinya dicatat. |
-| Reputation check | 3 | Risiko reputasi semua pihak dipetakan; prinsip menjaga martabat diterapkan. |
-| Response & correction plan | 3 | Respons terhadap enam kemungkinan reaksi dan rencana koreksi dengan tenggat dicatat. |
-
-**Total (draf):** 15/15 — perlu diverifikasi asesor.
-
----
-
-> *"Kontribusi publik yang bertanggung jawab bukan tentang berbicara paling lantang, tetapi tentang membuat makna sampai dengan benar, batas diakui jujur, dan semua pihak tetap terjaga martabatnya."*
+AI membantu melengkapi struktur LK, diagram teks, dan penyuntingan konsistensi. Penulis bertanggung jawab memeriksa makna, data, dan kelayakan publikasi.

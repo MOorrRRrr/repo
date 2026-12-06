@@ -13,8 +13,6 @@ categories: [TAIDA, Attention]
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
 ---
-title: "Lembar Kerja Bab 06"
----
 
 # Lembar Kerja Praktis: Tiga Pitch untuk Tiga Pihak
 Materi Pendamping Bab 6: Menemukan Sasaran dan Memperoleh Perhatian

@@ -13,8 +13,6 @@ categories: [TAIDA, Interest]
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
 ---
-title: "Lembar Kerja Bab 07"
----
 
 # Lembar Kerja Praktis: Panduan Detoks Fitur
 Materi Pendamping Kuliah 7 (Bab 7: TAIDA II – Menumbuhkan Minat)
@@ -23,7 +21,6 @@ Catatan asumsi:
 - Solusi: papan jadwal angkut sampah + kanal lapor cepat + pengingat ke petugas.
 - Peran utama CPS: petugas kebersihan/pengelola sampah Saraga.
 - Kendala: tenaga/waktu terbatas, tidak paham teknologi rumit, anggaran terbatas.
-Sesuaikan jika berbeda dengan rancangan Anda.
 
 ---
 
