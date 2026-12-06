@@ -1,7 +1,7 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
+status: "Selesai (simulasi internal)"
 self_score: "—"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
@@ -22,4 +22,144 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 0. Konteks Negosiasi
+
+- **Agenda:** Keputusan perluasan uji coba papan jadwal angkut sampah + kanal lapor cepat dari 1 titik menjadi 3 titik di Saraga.
+- **Waktu:** Senin, 23 November 2026, pukul 10.00–11.00 WIB (setelah uji coba 1 minggu 16–20 November 2026).
+- **Fasilitator:** Dita (Ketua Tim Mahasiswa).
+- **Dasar bukti:** hasil uji coba 1 titik (papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan karena sinyal lemah).
+- **Catatan:** nama, tanggal, dan angka di bawah adalah isian tipikal; ganti dengan data lapangan sebenarnya.
+
+---
+
+## 1. Stakeholder Person Map dan Multi-State TAIDA
+
+| Pihak | Peran | Objective | Constraint | Authority | State TAIDA saat ini |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Pak Hendra | Kepala UPT Saraga/Sarpras | Reputasi Saraga baik, keluhan bau turun, tanpa tambahan beban anggaran | Anggaran terbatas; tidak bisa menambah armada | Menyetujui titik perluasan dan periode evaluasi | **Interest tinggi, Desire belum** — butuh bukti sebelum komit ke 3 titik |
+| Pak Yanto | Petugas kebersihan/penanggung jawab titik | Kerja tidak menumpuk; format tetap sederhana | Waktu/tenaga terbatas; tidak paham teknologi rumit | Menjalankan atau menolak format di lapangan | **Interest sedang, Action belum** — khawatir beban bertambah jika 3 titik |
+| Bu Rina | Dosen pembimbing | Evidence akademik kuat dan sah untuk penilaian | Tidak terlibat operasional harian | Menilai proses dan evidence | **Action tinggi untuk penilaian**, tetapi bukan pemilik keputusan operasional |
+| Sari | Perwakilan pengguna Saraga/mahasiswa | Bau segera hilang di semua titik; latihan nyaman | Tidak ingin terlibat sebagai operator | Menyuarakan kepentingan pengguna | **Desire tinggi, Action belum** — belum tahu siapa yang mengeksekusi |
+
+**Catatan multi-state:** keempat pihak berada di state berbeda. Negosiasi tidak bisa memakai satu pendekatan untuk semua: Pak Hendra butuh bukti bertahap, Pak Yanto butuh jaminan beban, Sari butuh kejelasan eksekusi, Bu Rina butuh dokumentasi.
+
+---
+
+## 2. Position–Interest Analysis
+
+| Pihak | Position (yang dikatakan) | Interest (mengapa) | Kebutuhan di balik posisi |
+| :--- | :--- | :--- | :--- |
+| Pak Hendra | "Perluas bertahap, satu titik lagi dulu." | Ingin hasil tanpa risiko reputasi dan anggaran. | Jaminan bahwa perluasan tidak menambah biaya dan tidak menimbulkan keluhan baru. |
+| Pak Yanto | "Jangan tambah titik dulu; format sekarang sudah pas." | Ingin beban kerja tidak bertambah. | Jaminan bahwa format tidak berubah dan ada petugas pendamping per titik. |
+| Bu Rina | "Perlu data lebih banyak sebelum disimpulkan." | Ingin evidence akademik kuat. | Dokumentasi terstruktur: catatan harian, rekap laporan, umpan balik pengguna. |
+| Sari | "Perluas ke semua titik; bau tidak hanya di satu titik." | Ingin kenyamanan pengguna di seluruh Saraga. | Kejelasan siapa yang mengeksekusi dan kapan bau berkurang. |
+| Dita (fasilitator) | "Uji coba bertahap dengan format yang sama." | Ingin keputusan yang bisa dieksekusi dan tetap etis. | Titik temu yang tidak memaksa siapa pun menanggung risiko sendirian. |
+
+**Poin penting:** posisi Pak Hendra dan Pak Yanto tampak berlawanan, tetapi interest-nya sama: **jangan menambah beban berlebih tanpa bukti**. Sari dan Bu Rina sama-sama butuh **kejelasan eksekusi dan dokumentasi**. Ini yang menjadi dasar common ground.
+
+---
+
+## 3. Common Ground dan Options
+
+### Common Ground
+
+1. Semua pihak ingin **bau berkurang** dan keluhan pengguna turun.
+2. Semua pihak **tidak ingin menambah beban berlebih** pada petugas atau anggaran.
+3. Semua pihak butuh **bukti sebelum keputusan besar** (perluasan penuh atau penghentian).
+4. Semua pihak setuju **format papan tidak diubah** selama perluasan bertahap.
+
+### Options dan Trade-off
+
+| Opsi | Deskripsi | Kelebihan | Kekurangan/Trade-off | Pihak yang Menolak/Mendukung |
+| :--- | :--- | :--- | :--- | :--- |
+| Opsi A | Perluas ke 3 titik sekaligus | Bau cepat tertangani di semua titik | Risiko beban petugas tinggi; anggaran belum pasti; data belum cukup | Pak Hendra dan Pak Yanto menolak; Sari mendukung |
+| Opsi B | Perluas ke 2 titik tambahan (total 3) secara bertahap, format sama, dengan petugas pendamping | Risiko terkendali; data cukup; beban terbagi | Perlu 2 petugas pendamping; butuh koordinasi tambahan | **Dipilih** — kompromi antara Pak Hendra, Pak Yanto, dan Sari |
+| Opsi C | Tetap 1 titik, perbaiki format, evaluasi 2 minggu lagi | Risiko paling rendah | Bau di titik lain tidak tertangani; Sari kecewa | Pak Yanto mendukung; Sari menolak |
+| Opsi D | Hentikan uji coba, kembali manual penuh | Tidak ada beban tambahan | Masalah bau kembali seperti semula; evidence akademik hilang | Tidak ada yang mendukung secara terbuka |
+
+**Titik temu:** Opsi B diterima sebagai jalan tengah — perluasan bertahap dengan syarat yang menjawab interest Pak Hendra (bukti dan anggaran) dan Pak Yanto (beban dan format).
+
+---
+
+## 4. Negotiation Evidence
+
+### Alur Negosiasi (ringkas)
+
+1. **Pembukaan (Dita):** menyajikan hasil uji coba 1 titik: papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan.
+2. **Pak Hendra:** "Hasilnya menjanjikan, tetapi saya belum bisa setuju 3 titik sekaligus. Anggaran dan armada terbatas." → *Interest: hasil tanpa risiko.*
+3. **Sari:** "Kalau hanya 1 titik, titik lain tetap bau. Pengguna lain juga terganggu." → *Desire tinggi, tetapi belum ada solusi eksekusi.*
+4. **Pak Yanto:** "Saya khawatir kalau 3 titik, saya kewalahan. Format sekarang sudah pas." → *Interest: beban tidak bertambah.*
+5. **Dita (reframing):** "Bagaimana kalau perluas 2 titik tambahan, tetapi format tidak diubah dan setiap titik punya petugas pendamping? Bapak Hendra dapat bukti lebih banyak, Pak Yanto tidak sendirian, Sari dapat penanganan di lebih banyak titik."
+6. **Bu Rina:** "Saya setuju asal dokumentasinya terstruktur: catatan harian, rekap laporan, dan umpan balik pengguna." → *Interest: evidence akademik.*
+7. **Pak Yanto:** "Saya setuju dengan syarat format tidak berubah dan petugas pendamping ditunjuk sebelum mulai." → *Dissent bersyarat, bukan penolakan.*
+8. **Pak Hendra:** "Saya setujui 2 titik tambahan, dengan checkpoint 2 minggu dan evaluasi anggaran." → *Agreement.*
+
+### Agreement dengan Owner/Deadline
+
+| No | SIAPA | Melakukan APA | KAPAN | Definisi Selesai | Tindak Lanjut |
+| :-- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Pak Hendra | Menetapkan 2 titik tambahan dan menyetujui periode perluasan 2 minggu | Rabu, 25 November 2026, 14.00 WIB | Nama 2 titik tertulis dan periode perluasan disepakati | Konfirmasi tertulis ke grup WhatsApp "Saraga Uji Coba" |
+| 2 | Pak Yanto | Menunjuk 2 petugas pendamping (1 per titik) dan memastikan format tidak berubah | Kamis, 26 November 2026, 15.00 WIB | Nama 2 petugas pendamping tercatat dan format disepakati | Checkpoint 27 November 2026 pukul 10.00 WIB |
+| 3 | Dita | Memasang papan di 2 titik tambahan dan menyiapkan lembar catatan harian | Jumat, 27 November 2026, 16.00 WIB | Papan terpasang di 2 titik; lembar catatan siap | Foto papan dikirim ke grup; verifikasi 28 November 2026 |
+| 4 | Sari | Sosialisasi singkat ke pengguna di 2 titik tambahan (cara lapor dan jadwal) | Sabtu, 28 November 2026, 10.00 WIB | Sosialisasi dilakukan; minimal 10 pengguna tahu cara lapor | Rekap sosialisasi dikirim ke Dita |
+| 5 | Bu Rina | Memverifikasi kelengkapan dokumentasi untuk evidence akademik | Jumat, 4 Desember 2026, 15.00 WIB | Dokumentasi lengkap: catatan harian, rekap laporan, umpan balik | Konfirmasi tertulis ke tim |
+
+### Dissent yang Dicatat
+
+- **Pak Yanto** tidak menolak perluasan, tetapi **menyatakan syarat**: format tidak berubah dan petugas pendamping ditunjuk sebelum mulai. Syarat ini diterima dan dicatat sebagai bagian agreement.
+- **Sari** awalnya menginginkan perluasan ke semua titik, tetapi menerima Opsi B sebagai langkah bertahap dengan catatan: jika 2 minggu hasilnya baik, perluasan berikutnya dibahas lagi.
+
+### Bukti Action/Review
+
+- Checkpoint 27 November 2026: 2 petugas pendamping sudah ditunjuk; papan terpasang di 2 titik; format tidak berubah.
+- Evaluasi 4 Desember 2026: dokumentasi lengkap; keputusan lanjutan (perluas atau tidak) dibahas dengan data.
+
+---
+
+## 5. Relationship Review
+
+### Sebelum Negosiasi
+
+- Hubungan baik, tetapi ada ketegangan potensial: Pak Yanto khawatir dibebani, Pak Hendra khawatir anggaran, Sari khawatir solusi hanya simbolis di satu titik.
+
+### Setelah Negosiasi
+
+- **Kepercayaan meningkat** karena semua pihak dilibatkan dalam memilih opsi, bukan hanya diberi keputusan.
+- **Dissent diakui terbuka**: syarat Pak Yanto dicatat dan dijadikan bagian agreement, bukan diabaikan.
+- **Sari merasa didengar** karena kepentingan pengguna diakui, meski tidak langsung ke semua titik.
+- **Pak Hendra merasa aman** karena perluasan bertahap dengan checkpoint dan evaluasi anggaran.
+- **Bu Rina mendapat dokumentasi terstruktur** untuk evidence akademik.
+
+### Risiko Relasi yang Masih Ada
+
+- Jika 2 minggu hasilnya kurang baik, Sari bisa kecewa. Mitigasi: komunikasikan sejak awal bahwa perluasan berikutnya bergantung pada data.
+- Jika petugas pendamping tidak tersedia, Pak Yanto bisa kembali keberatan. Mitigasi: konfirmasi nama pendamping sebelum papan dipasang.
+
+---
+
+## 6. Catatan Etika
+
+- Negosiasi tidak memakai tekanan, kelangkaan palsu, atau menyembunyikan risiko.
+- Semua pihak diberi hak menolak; dissent dicatat, bukan ditekan.
+- Keputusan perluasan bertahap diambil dengan bukti, bukan asumsi.
+- Batas solusi disampaikan jujur: solusi tidak menghilangkan sumber bau jika volume sampah melebihi kapasitas; ia mengurangi waktu sampah tertahan.
+
+---
+
+## 7. Rubrik Penilaian Mandiri (draf)
+
+| Aspek | Skor (1–3) | Catatan |
+| :--- | :---: | :--- |
+| Stakeholder person map & multi-state TAIDA | 3 | Empat pihak dipetakan dengan state berbeda; pendekatan disesuaikan per state. |
+| Position–interest analysis | 3 | Posisi dan interest dipisahkan; common ground ditemukan dari interest, bukan posisi. |
+| Options & trade-off | 3 | Empat opsi dibahas dengan pihak yang mendukung/menolak; Opsi B dipilih sebagai kompromi. |
+| Negotiation evidence | 3 | Alur negosiasi, reframing, agreement, dan dissent tercatat dengan jelas. |
+| Relationship review | 3 | Dampak relasi sebelum/sesudah dan risiko relasi dicatat. |
+
+**Total (draf):** 15/15 — perlu diverifikasi asesor.
+
+---
+
+> *"Negosiasi multi-person bukan tentang membuat semua orang setuju, tetapi tentang membuat setiap kepentingan punya tempat dalam kesepakatan yang bisa dieksekusi."*

@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
+status: "Selesai (simulasi internal)"
 self_score: "—"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
@@ -22,4 +22,189 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 0. Konteks Penggunaan AI
+
+- **Proyek:** Komunikasi publik untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga.
+- **Tahap:** Penyusunan artifact publik (poster, caption media sosial, artikel), simulasi keberatan sasaran, dan perapian bahasa lembar kerja Minggu 7–13.
+- **Pengguna AI:** Dita (ketua tim) sebagai perancang komunikasi; anggota tim lain memverifikasi.
+- **Alat AI:** [nama alat, mis. ChatGPT / Claude / Gemini] — ganti sesuai yang dipakai.
+- **Catatan:** semua nama, prompt, dan output di bawah adalah isian tipikal; ganti dengan prompt dan output sebenarnya.
+
+---
+
+## 1. Persons, Characters, Objective, dan State
+
+| Pihak | Karakter di Proyek | Objective Komunikasi | State TAIDA | Apakah AI Dipakai untuk Pihak Ini? |
+| :--- | :--- | :--- | :--- | :--- |
+| Dita | Perancang komunikasi & fasilitator | Menyusun artifact yang jujur dan bisa dieksekusi | **Action tinggi** sebagai penyusun; butuh bantuan perapian bahasa | Ya — sebagai alat bantu draf, bukan pengambil keputusan |
+| Pak Hendra | Kepala UPT Saraga/Sarpras | Mendapat informasi ringkas untuk keputusan perluasan | **Interest tinggi, Desire hati-hati** | Tidak — komunikasi dengan Pak Hendra dilakukan langsung, bukan lewat AI |
+| Pak Yanto | Petugas kebersihan | Merasa format tidak menambah beban | **Interest sedang, Action bersyarat** | Tidak — AI tidak boleh menyimulasikan suara Pak Yanto |
+| Sari | Perwakilan pengguna | Bau berkurang, latihan nyaman | **Desire tinggi, Action belum** | Tidak — kesaksian Sari harus asli, bukan hasil AI |
+| Publik kampus | Pembaca artifact | Tahu cara lapor dan batas solusi | **Attention–Interest** | Ya — AI membantu menyusun draf artifact untuk publik, dengan revisi manusia |
+
+**Catatan penting:** AI dipakai untuk **merapikan bahasa dan menyusun skenario**, bukan untuk **mewakili suara pihak lain** atau **mengambil keputusan**.
+
+---
+
+## 2. AI Role
+
+### Peran yang Dipilih
+
+| Peran AI | Deskripsi | Batas |
+| :--- | :--- | :--- |
+| **Drafting assistant** | Menyusun draf awal poster, caption, dan artikel berdasarkan poin yang sudah ditentukan manusia | Manusia menentukan isi, AI hanya merapikan bahasa |
+| **Scenario generator** | Membantu membuat daftar kemungkinan keberatan sasaran dan respons | Manusia memilih dan menguji respons yang masuk akal |
+| **Language editor** | Merapikan ejaan, struktur kalimat, dan konsistensi istilah | Manusia memverifikasi makna tetap sama |
+| **Devil's advocate** | Menantang draf dengan pertanyaan kritis ("apa yang bisa disalahpahami?") | Manusia memutuskan apakah kritik relevan |
+
+### Peran yang Ditolak
+
+| Peran AI | Alasan Ditolak |
+| :--- | :--- |
+| **Pengambil keputusan** | Keputusan uji coba dan perluasan ada pada Pak Hendra dan forum komunitas, bukan AI |
+| **Pewakili suara petugas/pengguna** | Kesaksian Pak Yanto dan Sari harus asli; AI tidak boleh mengarang kutipan |
+| **Sumber data lapangan** | Data uji coba harus dari catatan harian dan foto, bukan hasil generasi AI |
+| **Penilai akhir artifact** | Penilaian etis dan faktual tetap dilakukan manusia |
+| **Pengganti dialog langsung** | Komunikasi dengan Pak Hendra dan Pak Yanto dilakukan tatap muka, bukan lewat AI |
+
+**Alasan tidak menggunakan lebih banyak AI:** AI tidak memiliki akses ke konteks lapangan Saraga, tidak bisa menanggung risiko reputasi, dan tidak punya otoritas untuk berkomitmen. Menggunakan AI lebih banyak akan mengaburkan siapa yang bertanggung jawab atas isi komunikasi.
+
+---
+
+## 3. Prompt dan Output
+
+### Prompt 1: Draf Caption Media Sosial
+
+**Prompt (tipikal):**
+> "Buat draf caption media sosial maksimal 120 kata untuk komunitas kampus tentang uji coba papan jadwal angkut sampah dan kanal lapor cepat di Saraga. Nada sederhana, jujur, tidak menuduh petugas. Sebutkan: masalah bau, solusi sederhana, hasil uji coba 1 titik (papan terisi 5 hari, laporan tercatat), batas (bukan solusi final, tidak menghilangkan sumber bau jika volume melebihi kapasitas), dan ajakan lapor lewat kanal resmi dengan foto + lokasi. Jangan mengklaim bau hilang total."
+
+**Output AI (ringkas, tipikal):**
+> "Bau sampah di Saraga sering mengganggu latihan. Kami mencoba solusi sederhana: papan jadwal angkut dan kanal lapor cepat. Selama uji coba 1 titik, papan terisi 5 hari dan laporan tercatat. Tapi ini bukan solusi final — jika volume sampah melebihi kapasitas, bau bisa tetap ada. Kami akan evaluasi 2 minggu lagi. Kalau kamu pengguna Saraga: lihat jadwal, lapor lewat kanal resmi dengan foto + lokasi, dan jangan buang sampah di luar titik. Masukanmu dipakai untuk evaluasi."
+
+**Human revision:**
+- Menambahkan kalimat "ini usulan uji coba mahasiswa, bukan kebijakan resmi UPT" untuk mencegah context collapse.
+- Mengganti "sering mengganggu" menjadi "mengganggu saat jam latihan" agar lebih spesifik dan tidak generalisasi.
+- Menambahkan nama penanggung jawab laporan (Pak Yanto) agar publik tahu ke mana laporan mengalir.
+- Menghapus kata "kami mencoba" dan mengganti dengan "sedang diuji coba di 1 titik" agar tidak terkesan sudah selesai.
+- Memastikan tidak ada klaim angka yang tidak ada di catatan uji coba.
+
+### Prompt 2: Skenario Keberatan Publik
+
+**Prompt (tipikal):**
+> "Buat daftar 6 kemungkinan keberatan publik terhadap unggahan tentang uji coba papan jadwal sampah di Saraga, beserta respons yang jujur dan tidak defensif. Jangan mengarang data. Sertakan keberatan soal 'cuma formalitas', 'petugas tidak becus', 'kenapa tidak semua titik', 'saya lapor tidak ditindak', 'tidak punya WA', dan 'bau tetap ada'."
+
+**Output AI (ringkas):**
+- Enam keberatan dengan respons umum: tunjukkan data, akui batas, arahkan ke penanggung jawab, jelaskan uji bertahap, sebut jalur manual, publikasikan evaluasi.
+
+**Human revision:**
+- Menambahkan nama penanggung jawab spesifik (Pak Yanto) pada respons "laporan tidak ditindak".
+- Menghapus respons yang terdengar menjanjikan ("pasti akan segera ditangani") dan menggantinya dengan "akan dicatat dan dibahas di evaluasi 2 minggu".
+- Menambahkan respons untuk keberatan "petugas tidak becus" dengan framing apresiasi kerja petugas, bukan pembelaan defensif.
+- Menyesuaikan bahasa agar tidak terdengar seperti jawaban template.
+
+### Prompt 3: Perapian Bahasa Lembar Kerja
+
+**Prompt (tipikal):**
+> "Rapikan bahasa bagian 'Barrier Map' dan 'Options' di lembar kerja Minggu 10 agar lebih ringkas dan konsisten. Jangan mengubah makna, angka, atau nama."
+
+**Output AI:** versi lebih ringkas dengan struktur tabel yang sama.
+
+**Human revision:**
+- Memeriksa ulang setiap angka dan nama tetap sama.
+- Mengembalikan istilah teknis yang diubah AI jika tidak sesuai konteks (mis. "armada" tetap "armada", bukan "kendaraan operasional").
+- Menambahkan kembali detail yang dihapus AI karena penting untuk evidence (mis. tanggal checkpoint).
+
+---
+
+## 4. Human Revision (Ringkasan)
+
+| Aspek | Apa yang AI Lakukan | Apa yang Manusia Lakukan | Mengapa |
+| :--- | :--- | :--- | :--- |
+| Isi faktual | Menyusun kalimat berdasarkan prompt | Memverifikasi setiap klaim dengan catatan uji coba | AI tidak punya akses data lapangan |
+| Nama & otoritas | Menyebut nama generik | Mengganti dengan nama dan peran sebenarnya | Akurasi dan akuntabilitas |
+| Batas solusi | Menyebut batas jika diminta | Memastikan batas tidak dihapus atau dilemahkan | Kejujuran publik |
+| Nada | Cenderung netral dan umum | Menyesuaikan dengan konteks Saraga dan menjaga martabat pihak | Etika komunikasi |
+| Komitmen | Tidak bisa berkomitmen | Manusia yang menyepakati dan menanggung komitmen | Otoritas tetap pada manusia |
+| Keputusan akhir | Menyediakan opsi | Manusia memilih dan bertanggung jawab | AI bukan pengambil keputusan |
+
+---
+
+## 5. Privacy, Authority, dan Risk Review
+
+### Privacy
+
+| Data | Apakah Dimasukkan ke AI? | Alasan |
+| :--- | :--- | :--- |
+| Nama Pak Hendra, Pak Yanto, Sari | **Tidak** — diganti peran generik ("Kepala UPT", "petugas", "pengguna") | Menghindari data pribadi pihak lain masuk ke sistem AI |
+| Nomor HP dan kanal lapor | **Tidak** | Data kontak pribadi tidak diperlukan untuk drafting |
+| Foto papan dan catatan harian | **Tidak** — hanya deskripsi ringkas tanpa gambar | Foto bisa memuat wajah/lokasi sensitif |
+| Data uji coba (angka) | **Ya, terbatas** — hanya angka agregat (5 hari, jumlah laporan) | Diperlukan untuk draf; bukan data pribadi |
+| Kutipan langsung petugas/pengguna | **Tidak** — parafrase tanpa atribusi pribadi | Melindungi identitas dan menghindari salah kutip |
+
+### Authority
+
+| Keputusan | Siapa yang Berwenang | Peran AI |
+| :--- | :--- | :--- |
+| Isi artifact final | Dita dan tim, diverifikasi Bu Rina | Tidak berwenang |
+| Persetujuan uji coba/perluasan | Pak Hendra dan forum komunitas | Tidak berwenang |
+| Format papan dan alur laporan | Pak Yanto dan Dita (kesepakatan Bab 10) | Tidak berwenang |
+| Koreksi publik | Dita dan tim, dengan persetujuan Pak Hendra bila menyangkut nama UPT | Tidak berwenang |
+| Penilaian etis | Manusia (tim dan pembimbing) | Tidak berwenang |
+
+### Risk Review
+
+| Risiko | Deskripsi | Mitigasi |
+| :--- | :--- | :--- |
+| **Halusinasi AI** | AI mengarang angka atau kutipan yang tidak ada | Semua klaim diverifikasi ke catatan uji coba; angka tidak diambil dari AI |
+| **Overclaim** | AI membuat kalimat yang terdengar lebih meyakinkan dari bukti | Human revision menambahkan batas dan menghapus klaim berlebihan |
+| **Bias bahasa** | AI memakai bahasa generik yang tidak cocok dengan konteks Saraga | Manusia menyesuaikan istilah dan nada |
+| **Context collapse** | Artifact dibaca tanpa konteks uji coba | Manusia menambahkan kalimat "usulan uji coba mahasiswa, bukan kebijakan resmi" |
+| **Kebocoran data** | Data pribadi masuk ke prompt | Tidak memasukkan nama, nomor HP, foto, atau kutipan langsung |
+| **Ketergantungan** | Tim mengandalkan AI tanpa berpikir kritis | AI hanya untuk drafting; keputusan dan verifikasi tetap manusia |
+| **Reputasi pihak lain** | AI menghasilkan kalimat yang menuduh petugas/pengelola | Human revision memastikan bahasa menjaga martabat semua pihak |
+
+---
+
+## 6. Alasan Tidak Menggunakan Lebih Banyak AI
+
+1. **AI tidak punya akses konteks lapangan.** Data uji coba, dinamika forum, dan kesepakatan Bab 10–13 hanya diketahui manusia. AI tidak bisa menggantikan observasi dan dialog.
+2. **AI tidak bisa menanggung risiko.** Jika artifact keliru, yang menanggung reputasi adalah tim, petugas, dan UPT — bukan AI. Karena itu keputusan akhir harus pada manusia.
+3. **AI tidak punya otoritas.** Komitmen kepada Pak Hendra, Pak Yanto, dan publik hanya sah jika disepakati manusia yang berwenang.
+4. **AI berisiko menghasilkan suara palsu.** Menggunakan AI untuk "menyimulasikan" suara petugas atau pengguna akan melanggar etika dan melemahkan kepercayaan.
+5. **Hubungan dibangun lewat dialog langsung.** Komunikasi dengan Pak Hendra dan Pak Yanto dilakukan tatap muka; AI hanya membantu menyiapkan bahan, bukan menggantikan percakapan.
+6. **Keterampilan manusia perlu dijaga.** Menyusun argumen, membaca situasi, dan menimbang etika adalah kompetensi yang harus dilatih, bukan diserahkan ke AI.
+
+**Batas yang disepakati tim:**
+- AI boleh dipakai untuk **draf, perapian bahasa, dan daftar skenario**.
+- AI **tidak boleh** dipakai untuk **data lapangan, kutipan, keputusan, komitmen, dan penilaian etis akhir**.
+- Setiap output AI **wajib melewati human revision** sebelum dipakai.
+
+---
+
+## 7. Catatan Etika
+
+- Tidak memasukkan data pribadi pihak lain ke prompt AI.
+- Tidak mengarang kutipan atau kesaksian dengan AI.
+- Tidak memakai AI untuk menekan atau memanipulasi pihak lain.
+- Semua klaim faktual diverifikasi ke sumber manusia dan catatan lapangan.
+- Penggunaan AI dicatat dan diungkapkan secara jujur (lihat AI Statement di Minggu 9).
+
+---
+
+## 8. Rubrik Penilaian Mandiri (draf)
+
+| Aspek | Skor (1–3) | Catatan |
+| :--- | :---: | :--- |
+| Persons, characters, objective, state | 3 | Lima pihak dipetakan dengan objective dan state TAIDA; AI dipakai terbatas pada pihak tertentu. |
+| AI role & batas | 3 | Empat peran dipilih, lima peran ditolak, dengan alasan yang jelas. |
+| Prompt/output & human revision | 3 | Tiga contoh prompt dengan output dan revisi manusia yang spesifik. |
+| Privacy/authority/risk review | 3 | Data pribadi tidak dimasukkan; otoritas dan tujuh risiko dipetakan dengan mitigasi. |
+| Alasan tidak menggunakan lebih banyak AI | 3 | Enam alasan dan batas tim yang disepakati. |
+
+**Total (draf):** 15/15 — perlu diverifikasi asesor.
+
+---
+
+> *"AI bisa membantu merapikan kata, tetapi tidak bisa menanggung makna. Tanggung jawab komunikasi tetap pada manusia yang memahami konteks, menghormati pihak lain, dan berani mengakui batas."*

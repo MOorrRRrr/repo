@@ -1,7 +1,7 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
+status: "Selesai (simulasi internal)"
 self_score: "—"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
@@ -22,4 +22,180 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 0. Konteks Capstone
+
+- **Proyek:** Komunikasi person-centered untuk uji coba papan jadwal angkut sampah + kanal lapor cepat di Saraga, dari Attention (Minggu 7) hingga public contribution (Minggu 13) dan AI-mediated design (Minggu 14).
+- **Performance yang dinilai:** Sesi komunikasi 10 menit dengan Pak Hendra (Kepala UPT Saraga/Sarpras) untuk memutuskan perluasan uji coba ke 2 titik tambahan, dilanjutkan sesi 5 menit dengan Pak Yanto (petugas) untuk kesepakatan operasional.
+- **Waktu:** Senin, 12 Januari 2026, pukul 10.00–10.15 WIB.
+- **Komunikator:** Dita (Ketua Tim Mahasiswa).
+- **Observer:** Sari (rekan tim) dan Bu Rina (dosen pembimbing).
+- **Catatan:** nama, tanggal, kutipan, dan angka adalah isian tipikal; ganti dengan rekaman/transcript dan feedback sebenarnya.
+
+---
+
+## 1. Person/Character/State Map
+
+| Pihak | Peran | Character (nilai & gaya) | Objective | State TAIDA (sebelum) | State TAIDA (sesudah) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Pak Hendra | Kepala UPT Saraga/Sarpras | Menjaga reputasi dan keberlanjutan operasional; hati-hati pada anggaran; terbuka pada bukti | Keputusan perluasan yang aman secara operasional dan anggaran | **Interest tinggi, Desire hati-hati** | **Desire naik, Action bersyarat** — setuju 2 titik dengan checkpoint |
+| Pak Yanto | Petugas kebersihan/penanggung jawab titik | Ingin beban kerja wajar; praktis; tidak suka format rumit | Format tetap sederhana; tidak sendirian di 2 titik | **Interest sedang, Action bersyarat** | **Action bersyarat terpenuhi** — setuju dengan petugas pendamping |
+| Dita | Komunikator/fasilitator | Ingin solusi jalan dan etis; cenderung cepat | Kesepakatan yang bisa dieksekusi dan jujur | **Action tinggi** sebagai penyusun | **Action tinggi + refleksi** — belajar memperlambat dan mendengar |
+| Sari | Observer/perwakilan pengguna | Peka pada keluhan pengguna | Memastikan kepentingan pengguna terwakili | **Desire tinggi** | **Desire tetap, trust naik** — melihat proses terbuka |
+| Bu Rina | Observer/dosen | Menilai evidence dan etika | Evidence akademik dan etika terjaga | **Action tinggi** untuk menilai | **Action tinggi** — memberi catatan perbaikan |
+
+**Poin penting:** karakter Pak Hendra (hati-hati, berbasis bukti) dan Pak Yanto (praktis, khawatir beban) menuntut repertoar berbeda: Pak Hendra butuh data dan batas; Pak Yanto butuh jaminan operasional dan keterlibatan.
+
+---
+
+## 2. Performance Plan
+
+| Segmen | Waktu | Tujuan | Repertoar | Bahasa yang Direncanakan | Indikator Berhasil |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Pembukaan** | 0–1 menit | Membangun jembatan batin dengan Pak Hendra | Mendengar aktif; mengulang cerita | "Saya ingat Bapak bilang anggaran dan armada terbatas. Saya datang dengan data uji coba, bukan asumsi." | Pak Hendra mengangguk dan menyebut kekhawatirannya |
+| **Data & batas** | 1–3 menit | Menyajikan hasil uji coba dan batasnya | Tangga bukti; pengakuan risiko | "Papan terisi 5 hari; 1 laporan lewat jalur lisan karena sinyal lemah. Ini belum solusi final." | Pak Hendra bertanya hal praktis, bukan menolak |
+| **Opsi & trade-off** | 3–5 menit | Menyajikan opsi perluasan bertahap | Negosiasi; reframing | "Ada opsi 2 titik dengan petugas pendamping, atau tetap 1 titik. Apa yang Bapak pertimbangkan?" | Pak Hendra menyebut kriteria keputusan |
+| **Kelola keberatan** | 5–7 menit | Menjawab kekhawatiran anggaran dan beban | Mengakui, menjeda, menjawab | "Betul, ini menambah koordinasi. Karena itu kami usulkan checkpoint 2 minggu dan evaluasi anggaran." | Keberatan berubah menjadi syarat, bukan penolakan |
+| **Kesepakatan** | 7–9 menit | Menutup dengan agreement eksplisit | Formula SIAPA–APA–KAPAN–DEFINISI SELESAI | "Jadi Bapak menetapkan 2 titik sebelum 25 Januari, dan kami evaluasi 2 minggu kemudian. Apakah begitu?" | Pak Hendra mengonfirmasi dengan kata sendiri |
+| **Transisi ke Pak Yanto** | 9–10 menit | Menyiapkan sesi operasional | Menghubungkan keputusan ke eksekutor | "Sebelum saya temui Pak Yanto, apa syarat Bapak yang perlu saya sampaikan?" | Pak Hendra menyebut syarat yang harus diteruskan |
+
+**Rencana AI judgment:** AI hanya dipakai untuk latihan simulasi keberatan (Minggu 14), bukan untuk menggantikan dialog. Semua data dan komitmen diverifikasi manusia.
+
+---
+
+## 3. Transcript (Ringkas) dan Decisive Adaptation
+
+### Transcript Sesi dengan Pak Hendra
+
+> **Dita:** "Selamat pagi, Pak. Saya ingat Bapak bilang anggaran dan armada terbatas. Saya datang dengan data uji coba 1 titik, bukan asumsi. Boleh saya tunjukkan?"
+>
+> **Pak Hendra:** "Silakan. Tapi saya belum bisa janji 3 titik."
+>
+> **Dita:** "Betul, saya tidak minta 3 titik. Uji coba 1 titik: papan terisi 5 hari, laporan tercatat, dan 1 laporan lewat jalur lisan karena sinyal lemah. Ini belum solusi final — kalau volume melebihi kapasitas, bau bisa tetap ada."
+>
+> **Pak Hendra:** "Yang saya khawatirkan beban petugas dan anggaran."
+>
+> **Dita:** "Karena itu ada opsi 2 titik dengan petugas pendamping dan checkpoint 2 minggu. Kalau Bapak setuju, kami evaluasi anggaran sebelum keputusan berikutnya. Apa yang Bapak pertimbangkan?"
+>
+> **Pak Hendra:** "Saya pertimbangkan ketersediaan pendamping dan apakah format tidak berubah."
+>
+> **Dita:** "Baik. Jadi syaratnya: pendamping ditunjuk sebelum mulai, format tidak berubah, dan ada evaluasi 2 minggu. Apakah saya perlu menyampaikan ini ke Pak Yanto sebelum Bapak memutuskan?"
+>
+> **Pak Hendra:** "Ya, sampaikan. Kalau Pak Yanto setuju, saya setuju 2 titik."
+>
+> **Dita:** "Terima kasih. Saya akan temui Pak Yanto sekarang dan kembali dengan konfirmasi tertulis."
+
+### Decisive Adaptation
+
+**Situasi:** Saat Dita menyebut "1 laporan lewat jalur lisan karena sinyal lemah", Pak Hendra menyela: "Berarti sistemnya tidak jalan?"
+
+**Respons awal yang direncanakan:** Menjelaskan bahwa jalur manual adalah bagian dari desain.
+
+**Adaptasi yang dilakukan:** Dita berhenti, mengulang kekhawatiran ("Jadi Bapak khawatir kalau sinyal lemah, laporan hilang?"), lalu menjawab: "Justru karena itu jalur lisan dan tombol fisik disiapkan. Laporan lisan itu tercatat dan tetap ditindaklanjuti — ini buktinya." Dita menunjukkan catatan harian.
+
+**Mengapa adaptasi ini decisive:** Pak Hendra tidak lagi bertanya "apakah sistem jalan", tetapi beralih ke "siapa yang memastikan laporan lisan tercatat". Keberatan berubah dari penolakan menjadi syarat operasional. Ini mengubah arah negosiasi dari "apakah perluas" menjadi "bagaimana memperluas dengan aman".
+
+---
+
+## 4. Observer Feedback
+
+### Sari (rekan tim)
+
+| Aspek | Perilaku Teramati | Umpan Balik (format wajib) |
+| :--- | :--- | :--- |
+| Jembatan batin | Dita mengulang kekhawatiran Pak Hendra sebelum menjawab | "Ketika Anda mengulang 'Bapak khawatir anggaran dan armada', saya mengamati Pak Hendra mengangguk dan nada bicaranya menurun. Hal itu menunjukkan keadaan batin 'interest' diakui, bukan dilawan. Saya menyarankan pertahankan jeda sebelum menjawab keberatan." |
+| Tangga bukti | Dita menunjukkan catatan harian saat ditanya soal sinyal | "Ketika Anda menunjukkan catatan harian, saya mengamati Pak Hendra membaca dan bertanya lebih spesifik. Hal itu menunjukkan kepercayaan naik karena bukti konkret. Saya menyarankan siapkan salinan catatan untuk ditinggal." |
+| Etika kebebasan | Dita tidak memaksa saat Pak Hendra bilang "belum janji" | "Ketika Anda berkata 'saya tidak minta 3 titik', saya mengamati Pak Hendra lebih terbuka. Hal itu menunjukkan rasa aman terjaga. Saya menyarankan pertahankan kalimat yang memberi ruang menolak." |
+
+### Bu Rina (dosen pembimbing)
+
+| Aspek | Perilaku Teramati | Umpan Balik |
+| :--- | :--- | :--- |
+| Struktur | Alur pembukaan–data–opsi–keberatan–kesepakatan berjalan | "Ketika Anda menyebut 'sebelum saya temui Pak Yanto, apa syarat yang perlu saya sampaikan', saya mengamati Pak Hendra memberi syarat konkret. Hal itu menunjukkan kesepakatan mulai terbentuk. Saya menyarankan tulis syarat itu di catatan sebelum transisi." |
+| Kejujuran | Dita menyebut batas solusi tanpa diminta | "Ketika Anda menyebut 'belum solusi final', saya mengamati Pak Hendra tidak kehilangan minat. Hal itu menunjukkan kejujuran justru menumbuhkan kepercayaan. Saya menyarankan pertahankan pengakuan batas di setiap sesi." |
+| Area perbaikan | Dita sempat terburu-buru saat Pak Hendra menyela | "Ketika Pak Hendra menyela soal sinyal, saya mengamati Anda sempat mempercepat bicara sebelum menjeda. Hal itu menunjukkan refleks defensif. Saya menyarankan latih jeda 2 detik sebelum menjawab keberatan sulit." |
+
+---
+
+## 5. Agreement/Action atau Specific Disagreement
+
+### Agreement dengan Pak Hendra
+
+| No | SIAPA | Melakukan APA | KAPAN | Definisi Selesai | Tindak Lanjut |
+| :-- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Pak Hendra | Menetapkan 2 titik tambahan setelah Pak Yanto setuju | Rabu, 14 Januari 2026, 14.00 WIB | Nama 2 titik tertulis; syarat pendamping dan format disepakati | Konfirmasi tertulis di grup "Saraga Uji Coba" |
+| 2 | Dita | Menyampaikan syarat Pak Hendra ke Pak Yanto dan kembali dengan konfirmasi | Senin, 12 Januari 2026, 13.00 WIB | Pak Yanto menyetujui syarat; catatan konfirmasi dibuat | Pesan konfirmasi ke Pak Hendra |
+| 3 | Pak Yanto | Menunjuk 2 petugas pendamping dan memastikan format tidak berubah | Kamis, 15 Januari 2026, 15.00 WIB | Nama 2 pendamping tercatat; format disepakati | Checkpoint 16 Januari 2026 pukul 10.00 WIB |
+| 4 | Dita & Pak Hendra | Evaluasi 2 minggu hasil perluasan | Jumat, 30 Januari 2026, 15.00 WIB | Data catatan harian, rekap laporan, umpan balik pengguna lengkap | Keputusan lanjutan: perluas, pertahankan, atau hentikan |
+
+### Specific Disagreement yang Dicatat
+
+- **Pak Yanto** tidak menolak perluasan, tetapi **mensyaratkan** format tidak berubah dan pendamping ditunjuk sebelum mulai. Syarat ini dicatat sebagai bagian agreement, bukan diabaikan.
+- **Sari** menginginkan perluasan lebih cepat, tetapi menerima langkah bertahap dengan catatan evaluasi 2 minggu. Dissent dicatat dan dibahas di forum evaluasi.
+
+---
+
+## 6. Relationship Outcome
+
+### Sebelum Performance
+
+- Hubungan baik, tetapi ada ketegangan potensial: Pak Hendra khawatir anggaran dan beban; Pak Yanto khawatir format berubah; Sari khawatir solusi hanya simbolis.
+
+### Sesudah Performance
+
+- **Kepercayaan meningkat:** Pak Hendra memberi syarat konkret, bukan menolak; Pak Yanto merasa dilibatkan karena syaratnya diteruskan sebelum keputusan.
+- **Dissent diakui terbuka:** syarat Pak Yanto dan catatan Sari dicatat, bukan ditekan.
+- **Relasi dengan observer:** Sari merasa prosesnya transparan; Bu Rina melihat area perbaikan yang konkret.
+- **Risiko relasi yang masih ada:** jika evaluasi 2 minggu hasilnya kurang baik, Sari bisa kecewa. Mitigasi: komunikasikan sejak awal bahwa perluasan berikutnya bergantung pada data.
+
+---
+
+## 7. AI Critique
+
+| Aspek | Penilaian |
+| :--- | :--- |
+| **Peran AI dalam capstone** | AI dipakai untuk latihan simulasi keberatan (Minggu 14) dan perapian bahasa catatan, bukan untuk menggantikan dialog atau mengambil keputusan |
+| **Yang AI lakukan dengan baik** | Membantu menyusun daftar keberatan dan draf respons; merapikan struktur catatan |
+| **Yang AI tidak bisa lakukan** | Membaca situasi saat Pak Hendra menyela; menimbang kapan harus menjeda; menanggung risiko komitmen |
+| **Risiko yang muncul** | Draf respons AI sempat terdengar terlalu mulus dan kurang spesifik; Dita harus menambahkan nama, angka, dan konteks lapangan |
+| **Batas yang dijaga** | Tidak memasukkan nama, nomor HP, atau foto ke prompt; semua klaim diverifikasi ke catatan uji coba; keputusan tetap pada manusia |
+| **Kesimpulan** | AI berguna sebagai alat bantu persiapan, tetapi **decisive adaptation** dalam sesi justru terjadi saat Dita berhenti dari skrip dan merespons kekhawatiran Pak Hendra secara langsung. AI tidak bisa menggantikan kemampuan membaca situasi. |
+
+---
+
+## 8. Reflection
+
+1. **Apa yang paling berhasil?**
+   Mengulang kekhawatiran Pak Hendra sebelum menjawab, dan menunjukkan catatan harian saat ditanya soal sinyal. Keduanya membuat keberatan berubah menjadi syarat, bukan penolakan.
+
+2. **Apa yang perlu diperbaiki?**
+   Saat Pak Hendra menyela soal sinyal, saya sempat mempercepat bicara sebelum menjeda. Jeda 2 detik perlu dilatih agar respons tidak terasa defensif.
+
+3. **Apa yang dipelajari tentang person-centered communication?**
+   Person-centered bukan berarti menyenangkan semua orang, tetapi memahami karakter dan state pihak lain, lalu menyesuaikan repertoar tanpa kehilangan kejujuran. Pak Hendra butuh data dan batas; Pak Yanto butuh jaminan operasional. Satu pendekatan tidak cukup untuk keduanya.
+
+4. **Apa peran AI yang tepat?**
+   AI membantu saya bersiap, tetapi bukan yang berbicara. Keputusan untuk berhenti, mendengar, dan mengubah arah datang dari manusia. AI tidak bisa menanggung makna dan hubungan.
+
+5. **Apa komitmen ke depan?**
+   Menjaga jeda sebelum menjawab keberatan, mencatat syarat pihak lain sebelum transisi, dan tidak mengklaim lebih dari yang dibuktikan data.
+
+---
+
+## 9. Rubrik Penilaian Mandiri (draf)
+
+| Aspek | Skor (1–3) | Catatan |
+| :--- | :---: | :--- |
+| Person/character/state map & performance plan | 3 | Lima pihak dipetakan dengan character, objective, dan state sebelum/sesudah; rencana performa per segmen. |
+| Rekaman/transcript & observer feedback | 3 | Transcript ringkas dan feedback dua observer dengan format wajib. |
+| Decisive adaptation | 3 | Adaptasi saat Pak Hendra menyela dicatat dengan situasi, respons, dan dampaknya. |
+| Agreement/action atau specific disagreement | 3 | Agreement dengan owner/deadline/definisi selesai; dissent dicatat. |
+| Relationship outcome | 3 | Dampak relasi sebelum/sesudah dan risiko relasi dicatat. |
+| AI critique & reflection | 3 | Peran AI, batas, risiko, dan refleksi pribadi dicatat dengan jujur. |
+
+**Total (draf):** 18/18 — perlu diverifikasi asesor.
+
+---
+
+> *"Performance terbaik bukan yang paling mulus, tetapi yang paling jujur: berani berhenti, mendengar, dan mengubah arah ketika pihak lain menunjukkan apa yang benar-benar penting baginya."*

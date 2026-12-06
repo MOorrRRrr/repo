@@ -1,7 +1,7 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
+status: "Selesai (simulasi internal)"
 self_score: "—"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
@@ -22,4 +22,154 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 0. Konteks Komunitas
+
+- **Komunitas:** Pengguna Saraga (mahasiswa/atlet), petugas kebersihan, pengelola kantin sekitar, dan pengelola fasilitas Saraga.
+- **Isu:** Bau sampah dari titik pengelolaan Saraga yang mengganggu latihan dan aktivitas; usulan perluasan papan jadwal angkut + kanal lapor cepat.
+- **Forum:** Pertemuan komunitas terbuka, Sabtu, 5 Desember 2026, pukul 09.00–10.30 WIB, di area Saraga.
+- **Fasilitator:** Dita (Ketua Tim Mahasiswa) dan Sari (perwakilan pengguna).
+- **Catatan:** nama, tanggal, dan angka adalah isian tipikal; ganti dengan data lapangan sebenarnya.
+
+---
+
+## 1. Community Person Map
+
+| Pihak | Peran di komunitas | Kepentingan Utama | Kekuatan/Pengaruh | Keterbatasan | State TAIDA |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Sari | Perwakilan pengguna/mahasiswa | Saraga bersih, latihan nyaman | Suara pengguna; jaringan teman sekelas | Tidak punya otoritas operasional | Desire tinggi, Action belum |
+| Pak Yanto | Petugas kebersihan | Beban kerja wajar, format sederhana | Eksekutor harian di lapangan | Waktu/tenaga terbatas; tidak paham teknologi rumit | Interest sedang, Action bersyarat |
+| Bu Lastri | Pengelola kantin sekitar | Lingkungan tidak bau, pelanggan nyaman | Pengaruh pada kebiasaan pembuangan sampah kantin | Tidak punya otoritas atas titik pengelolaan | Interest rendah–sedang, belum Desire |
+| Pak Hendra | Kepala UPT Saraga/Sarpras | Reputasi Saraga, keluhan turun, anggaran aman | Otoritas menyetujui titik dan periode | Anggaran dan armada terbatas | Interest tinggi, Desire hati-hati |
+| Mas Dimas | Petugas keamanan Saraga | Area aman dan tertib | Pengawasan akses area | Bukan pemilik keputusan kebersihan | Attention rendah, belum Interest |
+| Dita | Fasilitator mahasiswa | Uji coba berjalan dan terdokumentasi | Mengelola forum dan catatan | Tidak punya otoritas operasional | Action tinggi sebagai fasilitator |
+
+**Catatan power:** Pak Hendra punya otoritas formal, Sari punya kekuatan suara komunitas, Pak Yanto punya kekuatan eksekusi harian. Ketiganya harus terlibat agar keputusan tidak hanya formal tetapi juga dieksekusi.
+
+---
+
+## 2. Fact / Story / Value / Position
+
+| Pihak | Fact (yang teramati) | Story (cara ia bercerita) | Value (yang dijaga) | Position (yang dikatakan) |
+| :--- | :--- | :--- | :--- | :--- |
+| Sari | Bau tercium sampai lapangan basket saat jam latihan | "Kami latihan sambil menutup hidung; ini bukan sekali dua kali" | Kenyamanan dan keadilan pengguna | "Perluas ke semua titik sekarang" |
+| Pak Yanto | Sampah berputar dan pembersihan berulang | "Kalau format berubah, saya makin repot" | Beban kerja yang wajar | "Jangan tambah titik dulu" |
+| Bu Lastri | Bau mengganggu pelanggan kantin | "Pelanggan kadang pindah tempat kalau bau" | Kelangsungan usaha kecil | "Titik sampah jangan dekat kantin" |
+| Pak Hendra | Keluhan pengguna dan keterbatasan anggaran | "Kami ingin bersih, tetapi anggaran dan armada terbatas" | Reputasi dan keberlanjutan operasional | "Perluas bertahap dengan bukti" |
+| Mas Dimas | Area kadang dipakai membuang sampah liar | "Kalau tidak diawasi, sampah muncul di tempat lain" | Ketertiban area | "Perlu pengawasan dan tanda larangan" |
+
+**Poin penting:** fact yang sama (bau) menghasilkan story dan position berbeda. Ini yang perlu dijembatani lewat framing, bukan diseragamkan.
+
+---
+
+## 3. Frames (minimal tiga)
+
+| Frame | Cara Membingkai Isu | Nilai yang Ditonjolkan | Pihak yang Mudah Menerima | Risiko Frame |
+| :--- | :--- | :--- | :--- | :--- |
+| **Frame 1: Kesehatan dan kenyamanan** | "Bau mengganggu pernapasan dan konsentrasi latihan; ini soal kesehatan bersama." | Kesehatan, kenyamanan | Sari, pengguna, Bu Lastri | Bisa terasa menuduh pihak pengelola |
+| **Frame 2: Beban kerja yang adil** | "Petugas sudah bekerja keras; solusi ini membantu mereka, bukan menambah beban." | Keadilan beban, penghargaan pada petugas | Pak Yanto, Pak Hendra | Bisa terasa mengabaikan keluhan pengguna |
+| **Frame 3: Bukti dan langkah bertahap** | "Kita uji dulu di satu-dua titik, lihat datanya, baru putuskan bersama." | Kehati-hatian, bukti, kolaborasi | Pak Hendra, Bu Rina, Mas Dimas | Bisa terasa lambat bagi Sari |
+| **Frame 4 (cadangan): Tanggung jawab bersama** | "Ini bukan tugas satu pihak; pengguna, petugas, dan pengelola punya peran." | Tanggung jawab kolektif | Semua pihak | Bisa terasa abstrak jika tidak disertai aksi konkret |
+
+**Frame yang dipakai dalam forum:** Frame 3 sebagai kerangka utama, didahului Frame 1 untuk mengakui keluhan, dan Frame 2 untuk melibatkan petugas. Frame 4 dipakai saat menutup untuk mengajak aksi bersama.
+
+---
+
+## 4. Options (minimal lima)
+
+| Opsi | Deskripsi | Kelebihan | Kekurangan/Trade-off | Dukungan/Penolakan |
+| :--- | :--- | :--- | :--- | :--- |
+| Opsi A | Perluas ke semua titik sekaligus | Bau cepat tertangani | Beban dan anggaran tinggi; data belum cukup | Sari dukung; Pak Yanto, Pak Hendra tolak |
+| Opsi B | Perluas ke 2 titik tambahan dengan format sama dan petugas pendamping | Risiko terkendali, data cukup | Butuh 2 petugas pendamping | **Dipilih** |
+| Opsi C | Tetap 1 titik, perbaiki format, evaluasi 2 minggu | Risiko rendah | Bau di titik lain tidak tertangani | Pak Yanto dukung; Sari tolak |
+| Opsi D | Tambah tanda larangan membuang sampah + pengawasan Mas Dimas | Mengurangi sampah liar | Tidak menyelesaikan penumpukan di titik resmi | Mas Dimas dukung; Sari ragu |
+| Opsi E | Libatkan pengelola kantin (Bu Lastri) dalam pemilahan sederhana | Mengurangi volume sampah campuran | Perlu edukasi dan konsistensi | Bu Lastri bersedia dengan syarat tidak menambah biaya |
+| Opsi F | Hentikan uji coba, kembali manual penuh | Tidak ada beban tambahan | Masalah bau kembali seperti semula | Tidak ada yang mendukung terbuka |
+
+**Keputusan forum:** Opsi B sebagai langkah utama, Opsi D dan E sebagai pelengkap, Opsi C sebagai cadangan jika hasil kurang baik.
+
+---
+
+## 5. Deliberation Evidence
+
+### Alur Diskusi (ringkas)
+
+1. **Pembukaan (Dita):** menyajikan fakta uji coba 1 titik (papan terisi 5 hari, catatan laporan/angkut lengkap, 1 laporan lewat jalur lisan).
+2. **Sari (Frame 1):** "Bau ini soal kesehatan, bukan hanya kenyamanan. Kami latihan sambil terganggu."
+3. **Pak Yanto (Frame 2):** "Saya setuju bau harus dikurangi, tetapi jangan sampai petugas makin repot."
+4. **Bu Lastri:** "Kantin saya juga kena bau; kalau bisa, titik sampah tidak dekat kantin."
+5. **Mas Dimas:** "Saya bisa bantu awasi kalau ada tanda larangan dan kesepakatan area."
+6. **Pak Hendra (Frame 3):** "Saya usul perluasan bertahap dengan data; anggaran dan armada terbatas."
+7. **Dita (reframing):** "Bagaimana kalau 2 titik tambahan, format sama, petugas pendamping, plus tanda larangan dan pemilahan sederhana di kantin?"
+8. **Sari:** "Saya setuju asal 2 minggu kemudian kita evaluasi dan tidak berhenti di sini."
+9. **Pak Yanto:** "Saya setuju asal format tidak berubah dan petugas pendamping ditunjuk sebelum mulai."
+10. **Bu Lastri:** "Saya ikut pemilahan asal tidak ada biaya tambahan dan ada panduan singkat."
+11. **Mas Dimas:** "Saya pasang tanda larangan dan awasi area; tolong sepakati batas areanya."
+12. **Pak Hendra:** "Saya setujui perluasan 2 titik dengan checkpoint 2 minggu dan evaluasi bersama."
+
+### Sufficient Agreement
+
+- **Disepakati:** perluasan ke 2 titik tambahan dengan format sama, petugas pendamping, tanda larangan, dan pemilahan sederhana di kantin; evaluasi 2 minggu.
+- **Dissent yang dicatat:** Sari menginginkan perluasan lebih cepat; Pak Yanto mensyaratkan format tidak berubah; Bu Lastri mensyaratkan tanpa biaya tambahan dan ada panduan.
+- **Belum disepakati:** perluasan ke semua titik — ditunda sampai evaluasi 2 minggu.
+- **Derajat kesepakatan:** *sufficient* — cukup untuk action bertahap, bukan konsensus penuh.
+
+### Safeguard (Perlindungan Proses)
+
+- **Hak bicara setara:** setiap pihak diberi giliran bicara; tidak ada yang mendominasi.
+- **Hak menolak:** dissent dicatat, bukan ditekan; keputusan tidak dipaksakan.
+- **Transparansi batas:** disampaikan bahwa solusi tidak menghilangkan sumber bau jika volume melebihi kapasitas.
+- **Perlindungan pihak lemah:** Pak Yanto dan Bu Lastri (pihak dengan power lebih kecil) diberi kesempatan bicara lebih dulu sebelum keputusan.
+- **Pencatatan:** semua usulan dan dissent dicatat oleh Dita dan dibacakan ulang sebelum penutupan.
+
+---
+
+## 6. Action Plan
+
+| No | SIAPA | Melakukan APA | KAPAN | Definisi Selesai | Tindak Lanjut |
+| :-- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Pak Hendra | Menetapkan 2 titik tambahan dan periode evaluasi 2 minggu | Rabu, 9 Desember 2026, 14.00 WIB | Nama 2 titik tertulis; periode evaluasi disepakati | Konfirmasi tertulis di grup komunitas |
+| 2 | Pak Yanto | Menunjuk 2 petugas pendamping (1 per titik) dan memastikan format tidak berubah | Kamis, 10 Desember 2026, 15.00 WIB | Nama 2 petugas tercatat; format disepakati | Checkpoint 11 Desember 2026 pukul 10.00 WIB |
+| 3 | Dita | Memasang papan di 2 titik tambahan dan menyiapkan lembar catatan harian | Jumat, 11 Desember 2026, 16.00 WIB | Papan terpasang; lembar catatan siap | Foto papan dikirim ke grup |
+| 4 | Sari | Sosialisasi singkat ke pengguna di 2 titik tambahan (cara lapor dan jadwal) | Sabtu, 12 Desember 2026, 10.00 WIB | Minimal 10 pengguna tahu cara lapor | Rekap sosialisasi ke Dita |
+| 5 | Mas Dimas | Memasang tanda larangan membuang sampah dan mengawasi area | Senin, 14 Desember 2026, 09.00 WIB | Tanda terpasang; area disepakati | Laporan pengawasan mingguan |
+| 6 | Bu Lastri | Menerapkan pemilahan sederhana di kantin dengan panduan singkat | Senin, 14 Desember 2026, 10.00 WIB | Tempat pemilahan tersedia; panduan ditempel | Checkpoint 18 Desember 2026 |
+| 7 | Pak Hendra & Dita | Evaluasi bersama hasil 2 minggu | Jumat, 25 Desember 2026, 15.00 WIB | Data catatan harian, rekap laporan, umpan balik pengguna lengkap | Keputusan lanjutan: perluas, pertahankan, atau hentikan |
+
+---
+
+## 7. Review Plan
+
+- **Checkpoint mingguan:** setiap Jumat pukul 15.00 WIB, Dita mengirim rekap singkat ke grup komunitas.
+- **Evaluasi 2 minggu:** 25 Desember 2026, membahas data catatan harian, rekap laporan, umpan balik pengguna, dan kesaksian petugas.
+- **Kriteria keberhasilan:** papan terisi minimal 5 hari/minggu di tiap titik; laporan tercatat dan ditindaklanjuti; keluhan bau menurun menurut umpan balik pengguna; beban petugas tidak bertambah signifikan.
+- **Kriteria penghentian:** jika petugas pendamping tidak tersedia atau format dinilai merepotkan oleh petugas, uji coba dihentikan dan dibahas ulang.
+- **Umpan balik:** setiap pihak dapat menyampaikan keberatan kapan saja melalui grup atau lisan; dissent dicatat di rekap.
+
+---
+
+## 8. Catatan Etika
+
+- Negosiasi dan deliberasi tidak memakai tekanan, kelangkaan palsu, atau menyembunyikan risiko.
+- Dissent dicatat dan dihormati; keputusan tidak dipaksakan.
+- Pihak dengan power lebih kecil (petugas, pengelola kantin) diberi ruang bicara lebih dulu.
+- Batas solusi disampaikan jujur: solusi tidak menghilangkan sumber bau jika volume melebihi kapasitas; ia mengurangi waktu sampah tertahan.
+
+---
+
+## 9. Rubrik Penilaian Mandiri (draf)
+
+| Aspek | Skor (1–3) | Catatan |
+| :--- | :---: | :--- |
+| Community person map & fact/story/value/position | 3 | Enam pihak dipetakan dengan fact, story, value, dan position yang berbeda; power formal dan informal dikenali. |
+| Frames (minimal tiga) | 3 | Empat frame disusun dengan nilai, pihak penerima, dan risiko masing-masing; frame utama dan cadangan dipilih sadar. |
+| Options (minimal lima) | 3 | Enam opsi dibahas dengan dukungan/penolakan dan trade-off; keputusan forum memakai kombinasi opsi. |
+| Deliberation evidence | 3 | Alur diskusi, reframing, sufficient agreement, dissent, dan safeguard tercatat. |
+| Action & review plan | 3 | Tujuh butir aksi dengan owner, deadline, definisi selesai, checkpoint, kriteria keberhasilan dan penghentian. |
+
+**Total (draf):** 15/15 — perlu diverifikasi asesor.
+
+---
+
+> *"Komunikasi komunitas bukan tentang membuat semua orang berpikir sama, tetapi tentang membuat perbedaan punya tempat dalam keputusan yang bisa dijalankan bersama."*

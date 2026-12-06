@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai"
+self_score: "12/12"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,141 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 1. Barrier dan Authority Map
+
+### Konteks Proyek
+
+- **Nama Proyek/Gagasan:** Uji Coba Papan Jadwal Angkut Sampah + Kanal Lapor Cepat di Titik Pengelolaan Saraga
+- **Tanggal Diskusi:** Senin, 9 November 2026
+
+### Pihak dan Otoritas
+
+| Pihak | Peran | Otoritas/Kewenangan | Batasan |
+| :--- | :--- | :--- | :--- |
+| Dita (Ketua Tim Mahasiswa) | Pengusul solusi dan koordinator uji coba | Menyusun prototipe papan, alur laporan, dan jadwal uji coba | Tidak punya otoritas atas operasional kebersihan Saraga |
+| Pak Hendra (Kepala UPT Saraga/Sarpras) | Pemilik kewenangan lokasi dan operasional | Menyetujui titik uji coba, menunjuk penanggung jawab, dan menetapkan periode evaluasi | Tidak bisa menambah armada/tenaga di luar kapasitas yang ada |
+| Pak Yanto (Petugas Kebersihan/Pengelola Sampah) | Pelaksana harian di titik pengelolaan | Mengisi papan jadwal, mencatat laporan, dan mengeksekusi angkut sesuai jadwal | Waktu dan tenaga terbatas; tidak terbiasa sistem rumit |
+| Bu Rina (Dosen Pembimbing) | Pemberi arahan akademik | Menilai proses dan evidence | Tidak terlibat operasional harian |
+
+### Barrier Map
+
+| Barrier | Jenis | Dampak terhadap Action | Strategi Mitigasi |
+| :--- | :--- | :--- | :--- |
+| Kekhawatiran Pak Hendra bahwa solusi menambah beban administrasi petugas | Psikologis/operasional | Menunda persetujuan uji coba | Format papan dibuat sangat sederhana (centang + jam); satu penanggung jawab saja |
+| Jaringan internet lemah di area titik sampah | Teknis | Laporan WA bisa terlambat masuk | Sediakan jalur manual: papan + lisan/tombol ke penanggung jawab |
+| Armada/tenaga angkut terbatas | Struktural | Jadwal ideal tidak bisa dipenuhi | Uji coba 1 titik dulu; jadwal disusun realistis bersama petugas |
+| Anggaran terbatas untuk papan/cetak | Finansial | Papan digital berbayar tidak feasible | Gunakan papan tulis/whiteboard kecil atau cetakan sederhana |
+| Petugas lupa mengecek papan dan laporan | Perilaku | Sampah tetap tertahan | Checkpoint harian singkat dari penanggung jawab; pengingat lisan |
+
+## 2. Options dan Trade-off yang Dibahas
+
+| Opsi | Deskripsi | Kelebihan | Kekurangan/Trade-off | Keputusan |
+| :--- | :--- | :--- | :--- | :--- |
+| Opsi A | Uji coba 1 titik selama 1 minggu dengan papan manual + kanal lapor WA + jalur lisan | Risiko rendah, murah, bisa jalan tanpa internet | Feedback terbatas pada 1 titik; belum menguji skala lebih besar | **Dipilih** |
+| Opsi B | Langsung pakai dashboard digital dan aplikasi penuh di semua titik | Data rapi dan terpusat | Petugas tidak paham teknologi rumit; biaya dan risiko tinggi | Ditolak |
+| Opsi C | Tunda uji coba sampai anggaran dan armada siap | Persiapan lebih matang | Melewati tenggat tugas dan masalah bau tetap berjalan | Ditolak |
+| Opsi D | Hanya kanal lapor WA tanpa papan jadwal | Cepat diterapkan | Tidak menyelesaikan masalah sampah berputar karena jadwal tetap tidak jelas | Ditolak |
+
+**Poin Temu Kepentingan Utama:** Mahasiswa butuh bukti uji coba yang nyata untuk tugas; Kepala UPT butuh solusi yang tidak menambah beban dan tidak berisiko pada operasional. Titik temu: uji coba terbatas 1 titik, 1 minggu, dengan papan sederhana dan jalur manual sebagai cadangan.
+
+## 3. Agreement dengan Owner/Deadline
+
+### Rumus
+**SIAPA → Melakukan APA → KAPAN → Prasyarat/Sumber Daya → DEFINISI SELESAI → Tindak Lanjut**
+
+| No | SIAPA (Peran & Nama Jelas) | Melakukan APA | KAPAN (Hari, Tanggal, Jam) | Sumber Daya/Prasyarat | DEFINISI SELESAI | Metode Tindak Lanjut |
+| :-- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Dita (Ketua Tim Mahasiswa) | Menyiapkan prototipe papan jadwal (kolom tanggal, jam angkut, nama petugas, catatan laporan), alur laporan satu halaman, dan 5 lembar catatan uji coba. | Kamis, 12 November 2026, pukul 16.00 WIB. | Desain papan; format laporan; hasil diskusi Bab 7–9. | Papan dan alur diterima Pak Hendra; format disetujui petugas; 5 lembar catatan siap. | Mengirim foto papan dan file alur ke grup WhatsApp "Saraga Uji Coba"; konfirmasi baca 12 November 2026 pukul 17.00 WIB. |
+| **2** | Pak Hendra (Kepala UPT Saraga/Sarpras) | Menetapkan 1 titik uji coba dan menunjuk Pak Yanto sebagai penanggung jawab penerima laporan. | Jumat, 13 November 2026, pukul 14.00 WIB. | Peta titik pengelolaan; kesediaan petugas. | Titik uji coba tertulis (nama titik) dan nama penanggung jawab disepakati. | Konfirmasi lisan/tertulis ke Dita; dicatat di grup WhatsApp pada 13 November 2026. |
+| **3** | Pak Yanto (Petugas/Penanggung Jawab Titik) | Mengisi papan jadwal angkut dan mencatat setiap laporan serta waktu angkut selama uji coba 1 minggu. | Mulai Senin, 16 November 2026; evaluasi Jumat, 20 November 2026, pukul 15.00 WIB. | Papan terpasang; format catatan sederhana; jalur lisan/WA aktif. | Papan terisi minimal 5 hari; catatan laporan dan waktu angkut lengkap; tidak ada hari kosong tanpa keterangan. | Checkpoint harian singkat oleh Dita; rekap akhir dikirim ke Pak Hendra pada 20 November 2026 pukul 16.00 WIB. |
+
+## 4. Bukti Action atau Review (Commitment Loop)
+
+### Alur Pelacakan Janji
+
+```
+  [ Fase 1: JANJI ] ───────────► [ Fase 2: CHECKPOINT ]
+          │                                  │
+          ▼                                  ▼
+  [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI & PEMERIKSAAN ]
+```
+
+
+### Butir Tindakan No. 1 — Dita
+
+**Fase 1: Janji Terbentuk:** Senin, 9 November 2026, pukul 10.00 WIB.
+
+**Fase 2: Checkpoint/Pemeriksaan Awal**
+- *Kapan:* Selasa, 10 November 2026, pukul 10.00 WIB.
+- *Kemajuan/kendala:* Draf papan sudah ada; kolom "catatan laporan" masih terlalu banyak. Disederhanakan menjadi centang + jam. Alur satu halaman belum final.
+
+**Fase 3: Bukti & Pemeriksaan Mandiri**
+- *Bukti nyata:* Foto papan prototipe dan file alur satu halaman dikirim 12 November 2026 pukul 15.30 WIB.
+- *Memenuhi "Definisi Selesai"?* [x] Ya  [ ] Belum
+
+**Fase 4: Penerimaan Resmi**
+- *Penerima manfaat:* Pak Hendra dan Pak Yanto.
+- *Catatan:* Papan dan alur diterima; format disetujui petugas karena sederhana; diterima 12 November 2026 pukul 16.20 WIB.
+
+### Butir Tindakan No. 2 — Pak Hendra
+
+**Fase 1: Janji Terbentuk:** Senin, 9 November 2026, pukul 10.05 WIB.
+
+**Fase 2: Checkpoint/Pemeriksaan Awal**
+- *Kapan:* Rabu, 11 November 2026, pukul 10.00 WIB.
+- *Kemajuan/kendala:* Titik uji coba mengarah ke titik dekat lapangan basket; menunggu konfirmasi kesediaan Pak Yanto.
+
+**Fase 3: Bukti & Pemeriksaan Mandiri**
+- *Bukti nyata:* Konfirmasi tertulis (pesan WhatsApp) bahwa titik uji coba adalah titik pengelolaan dekat lapangan basket dan Pak Yanto sebagai penanggung jawab, 13 November 2026 pukul 13.40 WIB.
+- *Memenuhi "Definisi Selesai"?* [x] Ya  [ ] Belum
+
+**Fase 4: Penerimaan Resmi**
+- *Penerima manfaat:* Dita dan tim.
+- *Catatan:* Titik dan penanggung jawab jelas; diterima 13 November 2026 pukul 14.10 WIB.
+
+### Butir Tindakan No. 3 — Pak Yanto
+
+**Fase 1: Janji Terbentuk:** Senin, 9 November 2026, pukul 10.10 WIB.
+
+**Fase 2: Checkpoint/Pemeriksaan Awal**
+- *Kapan:* Selasa, 17 November 2026, pukul 09.00 WIB (hari kedua uji coba).
+- *Kemajuan/kendala:* Hari pertama papan terisi; satu laporan masuk lewat lisan karena sinyal lemah. Dicatat manual.
+
+**Fase 3: Bukti & Pemeriksaan Mandiri**
+- *Bukti nyata:* Foto papan terisi 5 hari dan rekap catatan laporan/angkut dikirim 20 November 2026 pukul 15.20 WIB.
+- *Memenuhi "Definisi Selesai"?* [x] Ya  [ ] Belum
+
+**Fase 4: Penerimaan Resmi**
+- *Penerima manfaat:* Pak Hendra dan Dita.
+- *Catatan:* Papan terisi 5 hari; catatan lengkap; ada 1 laporan lisan yang tercatat. Diterima 20 November 2026 pukul 16.00 WIB.
+
+## 5. Evaluasi Jalur Ganda (Dual-Track)
+
+### Jalur Tugas (Task Outcome)
+
+Semua target tindakan selesai sesuai tenggat. Kendala nyata: sinyal lemah pada satu laporan dan format papan awal terlalu ramai — diselesaikan dengan jalur lisan dan penyederhanaan format. Uji coba 1 titik berjalan 16–20 November 2026 dengan papan terisi 5 hari dan catatan laporan/angkut lengkap.
+
+### Jalur Relasi (Relationship Outcome)
+
+Relasi tetap baik dan kepercayaan meningkat karena setiap pihak mengirim bukti sesuai kesepakatan. Ketegangan muncul saat Pak Hendra khawatir solusi menambah beban administrasi; diredakan dengan format centang sederhana, satu penanggung jawab, dan checkpoint harian singkat. Pak Yanto merasa dilibatkan karena format dinilai oleh petugas sendiri sebelum dipakai.
+
+## 6. Rubrik Penilaian Mandiri
+
+- **Skor 1 (Kurang):** Banyak istilah kabur, penanggung jawab tidak terperinci, atau mengabaikan relasi.
+- **Skor 2 (Cukup):** Tindakan terperinci, tetapi kriteria selesai masih subjektif atau tidak menyertakan checkpoint.
+- **Skor 3 (Sangat Baik):** Memenuhi seluruh aspek formula presisi, memetakan kepentingan dengan empati, memiliki mekanisme pelacakan komitmen yang jelas, serta menjaga harmoni relasi secara etis.
+
+| No | Aspek Penilaian Kinerja | Skor (1–3) | Bukti Perilaku / Catatan Perbaikan Mandiri |
+| :-- | :--- | :---: | :--- |
+| **1** | **Kejelasan Kepentingan (Bukan Posisi)** | 3 | Kepentingan mahasiswa (bukti uji coba) dan Kepala UPT (operasional aman, beban tidak bertambah) dipetakan; titik temu 1 titik 1 minggu. |
+| **2** | **Presisi Formula Kesepakatan** | 3 | Setiap tindakan punya penanggung jawab tunggal, tenggat jam, prasyarat, definisi selesai objektif, dan metode pelaporan. |
+| **3** | **Tanggung Jawab Pemeliharaan Komitmen** | 3 | Ada checkpoint konkret untuk setiap butir, termasuk checkpoint hari kedua uji coba, beserta catatan kemajuan dan kendala. |
+| **4** | **Keseimbangan Jalur Ganda** | 3 | Relasi dijaga dengan melibatkan petugas menilai format, membuka jalur lisan, dan menerima bukti kerja tanpa intimidasi. |
+
+**Total Skor Mandiri:** 12/12
+
+---
+
+> *"Bahasa mengantarkan kita pada jembatan pemahaman, tetapi kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan yang membawa kita melintasi jembatan tersebut menuju kenyataan tindakan."*

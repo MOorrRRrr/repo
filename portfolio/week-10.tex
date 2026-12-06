@@ -1,0 +1,656 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  indonesian,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off,provide=*]{babel}
+\else
+\usepackage[bidi=default,shorthands=off,provide=*]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\makeatletter
+\@ifpackageloaded{tcolorbox}{}{\usepackage[skins,breakable]{tcolorbox}}
+\@ifpackageloaded{fontawesome5}{}{\usepackage{fontawesome5}}
+\definecolor{quarto-callout-color}{HTML}{909090}
+\definecolor{quarto-callout-note-color}{HTML}{0758E5}
+\definecolor{quarto-callout-important-color}{HTML}{CC1914}
+\definecolor{quarto-callout-warning-color}{HTML}{EB9113}
+\definecolor{quarto-callout-tip-color}{HTML}{00A047}
+\definecolor{quarto-callout-caution-color}{HTML}{FC5300}
+\definecolor{quarto-callout-color-frame}{HTML}{acacac}
+\definecolor{quarto-callout-note-color-frame}{HTML}{4582ec}
+\definecolor{quarto-callout-important-color-frame}{HTML}{d9534f}
+\definecolor{quarto-callout-warning-color-frame}{HTML}{f0ad4e}
+\definecolor{quarto-callout-tip-color-frame}{HTML}{02b875}
+\definecolor{quarto-callout-caution-color-frame}{HTML}{fd7e14}
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Daftar Isi}
+\else
+  \newcommand\contentsname{Daftar Isi}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Daftar Gambar}
+\else
+  \newcommand\listfigurename{Daftar Gambar}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Daftar Tabel}
+\else
+  \newcommand\listtablename{Daftar Tabel}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Gambar}
+\else
+  \newcommand\figurename{Gambar}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Tabel}
+\else
+  \newcommand\tablename{Tabel}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Daftar}
+\newcommand*\listoflistings{\listof{codelisting}{Daftar Daftar}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Lembar Kerja Bab 10 --- Dokumen Kesepakatan \& Lingkar Komitmen},
+  pdfauthor={Rani Prameswari, Siti Rahayu, Aditya Pratama},
+  pdflang={id},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Lembar Kerja Bab 10 --- Dokumen Kesepakatan \& Lingkar Komitmen}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{TAIDA IV --- Kesepakatan dan Tindakan}
+\author{Rani Prameswari, Siti Rahayu, Aditya Pratama}
+\date{2026-11-09}
+\begin{document}
+\maketitle
+
+\renewcommand*\contentsname{Daftar Isi}
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+
+\section{1. Identitas Proyek \& Pihak yang
+Terlibat}\label{identitas-proyek-pihak-yang-terlibat}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Nama Proyek/Gagasan:} Uji Coba Aplikasi KantinGo untuk
+  Pemesanan Kantin Kampus
+\item
+  \textbf{Tanggal Diskusi:} Senin, 9 November 2026
+\item
+  \textbf{Pihak-Pihak yang Menyusun Kesepakatan:}
+
+  \begin{enumerate}
+  \def\labelenumi{\arabic{enumi}.}
+  \tightlist
+  \item
+    \textbf{Pihak A (Nama \& Peran):} Rani Prameswari --- Ketua Tim
+    Mahasiswa Pengembang KantinGo
+  \item
+    \textbf{Pihak B (Nama \& Peran):} Ibu Siti Rahayu --- Pemilik Kantin
+    Fakultas Ekonomi
+  \item
+    \textbf{Pihak Lain/Pengamat:} Pak Aditya Pratama --- Dosen
+    Pembimbing
+  \end{enumerate}
+\end{itemize}
+
+\section{2. Pengantar Konsep: Menjembatani Bahasa Menjadi
+Kenyataan}\label{pengantar-konsep-menjembatani-bahasa-menjadi-kenyataan}
+
+Dalam dunia komunikasi profesional, ketertarikan (\emph{Interest}) atau
+keinginan (\emph{Desire}) yang besar terhadap suatu solusi belumlah
+cukup. Komunikasi baru benar-benar menghasilkan nilai nyata ketika
+berhasil ditutup dengan \textbf{Kesepakatan} (\emph{Agreement}) yang
+menuntun pada \textbf{Tindakan} (\emph{Action}) yang terkoordinasi
+secara etis.
+
+Lembar kerja ini membantu Anda dan tim melewati transisi penting
+tersebut melalui tiga instrumen utama:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Pemisahan Posisi vs.~Kepentingan} --- agar negosiasi tidak
+  terjebak dalam ego masing-masing, melainkan berfokus pada kebutuhan
+  batin dan peran nyata.
+\item
+  \textbf{Formula Kesepakatan Presisi} --- membuang bahasa kabur
+  (seperti \emph{``nanti dibantu''} atau \emph{``secepatnya dikirim''})
+  dan menggantinya dengan komitmen operasional yang jelas tanggung jawab
+  serta ukuran selesainya.
+\item
+  \textbf{Kontrol Lingkar Komitmen} --- memantau janji secara berkala
+  melalui titik pemeriksaan (\emph{checkpoint}) sebelum hari pengumpulan
+  agar tanggung jawab tetap terpelihara bersama.
+\end{enumerate}
+
+\section{Bagian 1: Pemetaan Negosiasi Berbasis
+Kepentingan}\label{bagian-1-pemetaan-negosiasi-berbasis-kepentingan}
+
+Sebelum merumuskan tindakan, sepakati dahulu apa kebutuhan mendasar
+masing-masing pihak. Bedakan antara \textbf{Posisi} (apa tuntutan
+kaku/solusi tunggal yang diajukan) dengan \textbf{Kepentingan} (mengapa
+hal itu penting bagi peran dan situasi mereka).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Pihak
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Posisi (Tuntutan/Solusi Kaku yang Diajukan)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Kepentingan (Kebutuhan Dasar, Dampak, atau Alasan Batin)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Contoh: Pemilik Kantin} & \emph{``Aplikasi pemesanan harus sudah
+online dan dipakai semua pelanggan hari Senin depan tanpa kecuali.''} &
+\emph{Mencegah kerumunan antrean di depan kasir pada jam 12:00--13:00
+karena keterbatasan staf kasir.} \\
+\textbf{Contoh: Tim Mahasiswa} & \emph{``Kami butuh waktu tambahan 2
+minggu lagi untuk merilis fitur pembayaran nontunai secara sempurna.''}
+& \emph{Menjaga keamanan data transaksi serta reputasi tim agar tidak
+meluncurkan sistem yang rentan error.} \\
+\textbf{Pihak A: Rani (Ketua Tim Mahasiswa)} & ``Aplikasi KantinGo harus
+diuji coba pada 20 November 2026 dengan 30 pengguna dan fitur pemesanan
+online aktif.'' & Menyelesaikan tugas mata kuliah tepat waktu serta
+mendapatkan umpan balik nyata dari pengguna sebelum demo akhir. \\
+\textbf{Pihak B: Ibu Siti (Pemilik Kantin)} & ``Kantin tidak bisa
+menambah staf kasir; aplikasi harus mengurangi antrean jam 12.00--13.00
+dan tidak mengganggu transaksi tunai.'' & Mengurangi kepadatan antrean
+dan beban kasir tanpa biaya tambahan besar, sekaligus menjaga pelanggan
+tetap terlayani. \\
+\end{longtable}
+}
+
+\textbf{Poin Temu Kepentingan Utama:}
+
+Kedua pihak membutuhkan solusi pemesanan yang mengurangi antrean pada
+jam sibuk dengan risiko operasional rendah. Uji coba dibatasi 30
+pengguna dan jalur transaksi tunai manual tetap dibuka agar kantin tetap
+melayani pelanggan.
+
+\section{Bagian 2: Formula Kesepakatan Presisi (The Agreement
+Formula)}\label{bagian-2-formula-kesepakatan-presisi-the-agreement-formula}
+
+Gunakan rumus terstruktur ini untuk mengunci setiap rencana tindakan
+kelompok. \textbf{Hindari kata-kata kabur} (seperti: \emph{membantu},
+\emph{mengoordinasikan}, \emph{mencoba}, \emph{segera}, \emph{nanti}).
+Ganti dengan \textbf{kata kerja operasional} yang dapat diamati dan
+diverifikasi secara objektif.
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, colframe=quarto-callout-note-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Rumus}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\textbf{SIAPA \(\rightarrow\) Melakukan APA \(\rightarrow\) KAPAN
+\(\rightarrow\) Prasyarat/Sumber Daya \(\rightarrow\) DEFINISI SELESAI
+\(\rightarrow\) Tindak Lanjut}
+
+\end{tcolorbox}
+
+\subsection{Tabel Daftar Kesepakatan
+Tindakan}\label{tabel-daftar-kesepakatan-tindakan}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1481}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+No
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+SIAPA (Peran \& Nama Jelas)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Melakukan APA (Tindakan spesifik, operasional, \& terukur)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+KAPAN (Tenggat waktu: Hari, Tanggal, Jam)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Sumber Daya/Prasyarat
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+DEFINISI SELESAI (Kriteria konkret)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Metode Tindak Lanjut
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Ex} & \emph{Budi (Developer Database)} & \emph{Melakukan migrasi
+data menu kantin dari file Excel ke basis data server utama.} &
+\emph{Rabu, 16 Sept 2026, Pukul 15:00 WIB.} & \emph{Daftar menu final
+dalam format .xlsx dari Ibu Siti (Pemilik Kantin).} & \emph{Data menu
+sukses terbaca di halaman preview aplikasi tanpa karakter aneh/error.} &
+\emph{Mengirim tangkapan layar (screenshot) sukses ke grup WhatsApp Tim
+Teknis.} \\
+\textbf{1} & Rani Prameswari (Ketua Tim Mahasiswa) & Menyusun dan
+mengirim daftar 30 pengguna uji coba berisi nama, nomor HP, dan peran,
+serta jadwal sosialisasi 15 menit. & Kamis, 12 November 2026, pukul
+16.00 WIB. & Daftar mahasiswa dan staf kantin; format spreadsheet. &
+Spreadsheet berisi 30 baris lengkap, tanpa duplikasi, dan sudah dikirim
+ke Ibu Siti. & Mengirim file .xlsx ke grup WhatsApp ``KantinGo Uji
+Coba'' dan email Ibu Siti; konfirmasi baca pada 12 November 2026 pukul
+17.00 WIB. \\
+\textbf{2} & Ibu Siti Rahayu (Pemilik Kantin) & Menyediakan daftar final
+15 menu, harga, dan stok harian dalam format .xlsx serta menunjuk 1
+kasir pendamping. & Jumat, 13 November 2026, pukul 14.00 WIB. & Data
+menu dan harga kantin; persetujuan kasir pendamping. & File .xlsx
+diterima dengan 15 menu, harga, stok awal, dan nama kasir pendamping
+tercantum. & Mengirim file ke Rani melalui WhatsApp dan email; Rani
+mengonfirmasi kelengkapan dalam 1×24 jam. \\
+\textbf{3} & Budi Santoso (Developer Database) & Melakukan migrasi data
+menu dari .xlsx ke basis data server uji dan menjalankan uji baca
+halaman preview. & Senin, 16 November 2026, pukul 15.00 WIB. & File menu
+final dari Ibu Siti; akses server uji; skrip migrasi. & 15 menu tampil
+di halaman preview tanpa karakter aneh/error; log migrasi menunjukkan 0
+error; screenshot tersimpan. & Mengirim screenshot dan tautan log ke
+grup WhatsApp Tim Teknis pada 16 November 2026 pukul 15.30 WIB; Rani
+memverifikasi pada 17 November 2026 pukul 10.00 WIB. \\
+\end{longtable}
+}
+
+\section{\texorpdfstring{Bagian 3: Kontrol Lingkar Komitmen
+(\emph{Commitment Loop
+Checklist})}{Bagian 3: Kontrol Lingkar Komitmen (Commitment Loop Checklist)}}\label{bagian-3-kontrol-lingkar-komitmen-commitment-loop-checklist}
+
+Komunikasi lingkar tertutup (\emph{closed-loop communication}) menuntut
+kita memantau janji sejak pertama kali diucapkan hingga benar-benar
+diserahkan dan diterima secara memuaskan oleh penerima manfaat.
+
+\subsection{Alur Pelacakan Janji}\label{alur-pelacakan-janji}
+
+\begin{verbatim}
+  [ Fase 1: JANJI ] ───────────► [ Fase 2: CHECKPOINT ]
+          │                                  │
+          ▼                                  ▼
+  [ Fase 4: PENERIMAAN ] ◄──────── [ Fase 3: BUKTI & PEMERIKSAAN ]
+\end{verbatim}
+
+\subsection{Butir Tindakan No.~1 --- Rani
+Prameswari}\label{butir-tindakan-no.-1-rani-prameswari}
+
+\textbf{Fase 1: Janji Terbentuk (Hari/Tanggal):} Senin, 9 November 2026,
+pukul 10.00 WIB.
+
+\textbf{Fase 2: Checkpoint/Pemeriksaan Awal}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Kapan Checkpoint dilakukan?} Selasa, 10 November 2026, pukul
+  10.00 WIB.
+\item
+  \emph{Apa kemajuan/kendala yang ditemukan?} Draf spreadsheet baru
+  berisi 22 dari 30 pengguna; 8 nama belum lengkap nomor HP. Rani akan
+  melengkapi dari daftar kelas.
+\end{itemize}
+
+\textbf{Fase 3: Bukti \& Pemeriksaan Mandiri}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Bukti nyata:} File .xlsx final berisi 30 baris dikirim pada 12
+  November 2026 pukul 15.40 WIB.
+\item
+  \emph{Memenuhi ``Definisi Selesai''?} {[}x{]} Ya {[} {]} Belum
+\end{itemize}
+
+\textbf{Fase 4: Penerimaan Resmi}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Penerima manfaat:} Ibu Siti Rahayu.
+\item
+  \emph{Catatan penerimaan:} Data 30 pengguna lengkap, nomor HP valid,
+  dan jadwal sosialisasi disetujui; diterima 12 November 2026 pukul
+  16.10 WIB.
+\end{itemize}
+
+\subsection{Butir Tindakan No.~2 --- Ibu Siti
+Rahayu}\label{butir-tindakan-no.-2-ibu-siti-rahayu}
+
+\textbf{Fase 1: Janji Terbentuk (Hari/Tanggal):} Senin, 9 November 2026,
+pukul 10.05 WIB.
+
+\textbf{Fase 2: Checkpoint/Pemeriksaan Awal}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Kapan Checkpoint dilakukan?} Rabu, 11 November 2026, pukul 10.00
+  WIB.
+\item
+  \emph{Apa kemajuan/kendala yang ditemukan?} 12 dari 15 menu sudah
+  final; 3 menu menunggu konfirmasi harga. Kasir pendamping sudah
+  ditunjuk: Mbak Dewi.
+\end{itemize}
+
+\textbf{Fase 3: Bukti \& Pemeriksaan Mandiri}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Bukti nyata:} File .xlsx berisi 15 menu diterima 13 November
+  2026 pukul 13.30 WIB.
+\item
+  \emph{Memenuhi ``Definisi Selesai''?} {[}x{]} Ya {[} {]} Belum
+\end{itemize}
+
+\textbf{Fase 4: Penerimaan Resmi}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Penerima manfaat:} Rani Prameswari.
+\item
+  \emph{Catatan penerimaan:} 15 menu, harga, stok awal, dan nama kasir
+  pendamping lengkap; diterima 13 November 2026 pukul 14.15 WIB.
+\end{itemize}
+
+\subsection{Butir Tindakan No.~3 --- Budi
+Santoso}\label{butir-tindakan-no.-3-budi-santoso}
+
+\textbf{Fase 1: Janji Terbentuk (Hari/Tanggal):} Senin, 9 November 2026,
+pukul 10.10 WIB.
+
+\textbf{Fase 2: Checkpoint/Pemeriksaan Awal}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Kapan Checkpoint dilakukan?} Jumat, 13 November 2026, pukul
+  10.00 WIB.
+\item
+  \emph{Apa kemajuan/kendala yang ditemukan?} Skrip migrasi selesai
+  80\%; ada kendala format tanggal pada 2 menu. Budi akan melakukan
+  normalisasi sebelum uji baca.
+\end{itemize}
+
+\textbf{Fase 3: Bukti \& Pemeriksaan Mandiri}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Bukti nyata:} Screenshot halaman preview 15 menu dan log migrasi
+  0 error dikirim 16 November 2026 pukul 15.20 WIB.
+\item
+  \emph{Memenuhi ``Definisi Selesai''?} {[}x{]} Ya {[} {]} Belum
+\end{itemize}
+
+\textbf{Fase 4: Penerimaan Resmi}
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{Penerima manfaat:} Rani Prameswari dan Ibu Siti Rahayu.
+\item
+  \emph{Catatan penerimaan:} Preview bersih, 15 menu tampil, log 0
+  error; diterima 16 November 2026 pukul 16.00 WIB.
+\end{itemize}
+
+\section{\texorpdfstring{Bagian 4: Evaluasi Jalur Ganda
+(\emph{Dual-Track
+Evaluation})}{Bagian 4: Evaluasi Jalur Ganda (Dual-Track Evaluation)}}\label{bagian-4-evaluasi-jalur-ganda-dual-track-evaluation}
+
+Dalam komunikasi yang bertanggung jawab, keberhasilan tindakan tidak
+hanya dinilai dari tercapainya target pekerjaan, tetapi juga dari
+bagaimana relasi antar-pribadi dirawat di sepanjang proses kerja sama
+tersebut.
+
+\subsection{\texorpdfstring{1. Jalur Tugas (\emph{Task
+Outcome})}{1. Jalur Tugas (Task Outcome)}}\label{jalur-tugas-task-outcome}
+
+Semua target tindakan berhasil diselesaikan sesuai tenggat dan kriteria
+selesai. Kendala nyata yang sempat muncul adalah 8 data pengguna belum
+lengkap dan format tanggal pada 2 menu. Keduanya diselesaikan melalui
+verifikasi ulang daftar pengguna dan normalisasi format data sebelum uji
+baca. Uji coba pada 20 November 2026 berjalan dengan 30 pengguna.
+
+\subsection{\texorpdfstring{2. Jalur Relasi (\emph{Relationship
+Outcome})}{2. Jalur Relasi (Relationship Outcome)}}\label{jalur-relasi-relationship-outcome}
+
+Kualitas relasi tetap baik dan kepercayaan meningkat karena setiap pihak
+mengirim bukti kerja sesuai kesepakatan. Sempat ada ketegangan ketika
+Ibu Siti khawatir aplikasi mengganggu transaksi tunai. Ketegangan
+diredakan secara asertif dengan menyepakati bahwa jalur tunai manual
+tetap dibuka selama uji coba dan checkpoint dilakukan dua hari sebelum
+tenggat.
+
+\section{Rubrik Penilaian Mandiri \& Umpan Balik
+Sejawat}\label{rubrik-penilaian-mandiri-umpan-balik-sejawat}
+
+Evaluasilah kualitas Dokumen Kesepakatan yang Anda susun menggunakan
+skala nilai berikut:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Skor 1 (Kurang):} Banyak bagian menggunakan istilah kabur,
+  penanggung jawab tidak terperinci, atau mengabaikan relasi.
+\item
+  \textbf{Skor 2 (Cukup):} Tindakan sudah terperinci, tetapi kriteria
+  selesai masih subjektif atau tidak menyertakan checkpoint komitmen.
+\item
+  \textbf{Skor 3 (Sangat Baik):} Memenuhi seluruh aspek formula presisi,
+  memetakan kepentingan dengan empati, memiliki mekanisme pelacakan
+  komitmen yang jelas, serta menjaga harmoni relasi secara etis.
+\end{itemize}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1875}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.3125}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+No
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Aspek Penilaian Kinerja
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Skor (1--3)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Bukti Perilaku / Catatan Perbaikan Mandiri
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{1} & \textbf{Kejelasan Kepentingan (Bukan Posisi):} Mampu
+melampaui ego tuntutan permukaan dan merumuskan titik temu kepentingan
+yang saling melayani peran masing-masing. & 3 & Kepentingan pengembang
+dan pemilik kantin dipetakan: efisiensi antrean, penyelesaian tugas, dan
+operasional kantin tetap aman. \\
+\textbf{2} & \textbf{Presisi Formula Kesepakatan:} Semua rencana
+tindakan bebas dari istilah kabur, mencantumkan penanggung jawab tunggal
+(\emph{Who}), tenggat waktu yang pas (\emph{When}), dan definisi selesai
+yang objektif. & 3 & Semua tindakan memiliki penanggung jawab tunggal,
+tenggat jam, prasyarat, definisi selesai objektif, dan metode
+pelaporan. \\
+\textbf{3} & \textbf{Tanggung Jawab Pemeliharaan Komitmen:} Memiliki
+rencana titik pemeriksaan (\emph{checkpoint}) konkret sebagai mitigasi
+risiko kegagalan, bukan sekadar menunggu hari H tenggat waktu. & 3 & Ada
+checkpoint konkret untuk setiap butir, minimal dua hari sebelum tenggat,
+beserta catatan kemajuan dan kendala. \\
+\textbf{4} & \textbf{Keseimbangan Jalur Ganda:} Menunjukkan kepedulian
+yang tulus terhadap kenyamanan relasi, hak berpendapat, serta batas
+kemampuan etis tim (menyediakan ruang untuk berkata ``tidak'' tanpa
+intimidasi). & 3 & Relasi dijaga dengan membuka jalur tunai manual,
+konfirmasi bukti kerja, dan ruang menyampaikan kekhawatiran tanpa
+intimidasi. \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\begin{tcolorbox}[enhanced jigsaw, arc=.35mm, bottomrule=.15mm, bottomtitle=1mm, breakable, colback=white, colbacktitle=quarto-callout-tip-color!10!white, colframe=quarto-callout-tip-color-frame, coltitle=black, left=2mm, leftrule=.75mm, opacityback=0, opacitybacktitle=0.6, rightrule=.15mm, title=\textcolor{quarto-callout-tip-color}{\faLightbulb}\hspace{0.5em}{Tip}, titlerule=0mm, toprule=.15mm, toptitle=1mm]
+
+\begin{quote}
+\emph{``Bahasa mengantarkan kita pada jembatan pemahaman, tetapi
+kesepakatan yang berpusat pada tanggung jawab bersama adalah kendaraan
+yang membawa kita melintasi jembatan tersebut menuju kenyataan
+tindakan.''}
+\end{quote}
+
+\end{tcolorbox}
+
+
+
+
+\end{document}

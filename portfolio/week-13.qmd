@@ -1,7 +1,7 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
+status: "Selesai (simulasi internal)"
 self_score: "—"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
@@ -22,4 +22,180 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+<!-- ================= ISI EVIDENCE ================= -->
+
+## 0. Konteks Kontribusi Publik
+
+- **Isu publik:** Bau sampah dari titik pengelolaan Saraga yang mengganggu pengguna dan kegiatan latihan.
+- **Gagasan yang dikomunikasikan:** Papan jadwal angkut sampah + kanal lapor cepat + pengingat petugas, diuji coba bertahap di Saraga.
+- **Bentuk kontribusi publik:** Poster/infografis A3 (dipasang di papan pengumuman Saraga), unggahan ringkas di media sosial komunitas kampus, dan artikel pendek 500 kata di blog kelompok.
+- **Tanggal publikasi (rencana):** Senin, 5 Januari 2026.
+- **Catatan:** nama, tanggal, angka, dan kanal adalah isian tipikal; ganti dengan data dan kanal sebenarnya.
+
+---
+
+## 1. Public Character, Target, Objective, dan TAIDA Map
+
+### Public Character (Siapa yang berbicara di ruang publik)
+
+| Aspek | Isi |
+| :--- | :--- |
+| Identitas | Mahasiswa pengusul solusi, bukan pejabat atau juru bicara resmi Saraga |
+| Kredibilitas yang diklaim | Berdasarkan observasi lapangan, wawancara petugas, dan uji coba 1 titik selama 1 minggu |
+| Batas kredibilitas | Tidak mewakili UPT Saraga; tidak punya data volume sampah terukur; belum ada evaluasi jangka panjang |
+| Nada | Sederhana, jujur, tidak menuduh, mengajak berkolaborasi |
+| Komitmen etis | Tidak menyembunyikan risiko; tidak mengklaim solusi menyelesaikan semua masalah bau |
+
+### Target Publik
+
+| Target | Kebutuhan Informasi | Risiko Salah Paham |
+| :--- | :--- | :--- |
+| Pengguna Saraga (mahasiswa/atlet) | Cara lapor, jadwal angkut, siapa yang dihubungi | Mengira ini layanan resmi 24 jam |
+| Petugas kebersihan | Bahwa solusi tidak menambah beban berlebihan | Merasa dituduh lambat bekerja |
+| Pengelola fasilitas | Bahwa ini usulan uji coba, bukan kebijakan final | Mengira sudah disetujui penuh |
+| Publik kampus luas | Inti masalah dan solusi sederhana | Menganggap ini keluhan tanpa solusi |
+
+### Objective
+
+1. **Informasi:** publik tahu ada jadwal angkut dan kanal lapor cepat di Saraga.
+2. **Partisipasi:** pengguna tahu cara melapor dengan benar (foto + lokasi, bukan menyebar keluhan tanpa arah).
+3. **Kepercayaan:** publik memahami bahwa ini uji coba bertahap dengan batas yang diakui.
+4. **Reputasi:** menjaga nama baik petugas dan pengelola, bukan menjadikan mereka sasaran.
+
+### TAIDA Map (Publik)
+
+| Tahap | Kondisi Saat Ini (tipikal) | Yang Diharapkan dari Artifact |
+| :--- | :--- | :--- |
+| **Attention** | Publik sudah terganggu bau, tetapi belum tahu ada solusi | Poster dengan judul konkret: "Bau sampah di Saraga: apa yang sedang dicoba" |
+| **Interest** | Publik ingin tahu apakah ini benar-benar jalan | Infografis alur: papan jadwal → lapor → pengingat → angkut → catat |
+| **Desire** | Publik ingin hasil nyata (bau berkurang) | Bukti uji coba 1 titik: papan terisi 5 hari, laporan tercatat; batas diakui |
+| **Action** | Publik belum tahu perannya | Ajakan konkret: lapor lewat kanal resmi dengan foto + lokasi; jangan buang sampah di luar titik |
+| **Trust/Reputation** | Risiko curiga ini sekadar formalitas | Pernyataan jujur: "ini uji coba, belum solusi final; evaluasi 2 minggu" |
+
+---
+
+## 2. Public Artifact dan Sumber Evidence
+
+### Artifact 1: Poster/Infografis A3
+
+**Isi poster (ringkas):**
+- **Judul:** "Bau Sampah di Saraga: Apa yang Sedang Dicoba"
+- **Masalah (1 kalimat):** Sampah menumpuk dan berputar di titik pengelolaan, bau sampai lapangan basket.
+- **Solusi (1 kalimat):** Papan jadwal angkut + kanal lapor cepat + pengingat petugas.
+- **Alur (3 langkah):** Lihat jadwal → Lapor jika menumpuk sebelum jadwal → Petugas diingatkan dan angkut dicatat.
+- **Bukti singkat:** "Uji coba 1 titik, 1 minggu: papan terisi 5 hari, laporan tercatat."
+- **Batas jujur:** "Ini uji coba bertahap, bukan solusi final. Tidak menghilangkan sumber bau jika volume melebihi kapasitas."
+- **Ajakan:** "Lapor lewat kanal resmi dengan foto + lokasi. Jangan buang sampah di luar titik."
+- **Kontak/kanal:** [isi kanal resmi yang disepakati, mis. tombol lapor fisik/WA penanggung jawab]
+
+### Artifact 2: Unggahan Media Sosial Komunitas Kampus
+
+**Draf caption (maks. 120 kata):**
+"Bau sampah di Saraga bukan hal baru. Selama seminggu, kami mencoba hal sederhana: papan jadwal angkut di titik pengelolaan dan kanal lapor cepat. Hasilnya: papan terisi 5 hari, laporan tercatat, dan petugas tidak lagi menebak jadwal. Tapi ini belum solusi final — kalau volume sampah melebihi kapasitas, bau bisa tetap ada. Karena itu kami uji coba bertahap dan akan evaluasi 2 minggu lagi. Kalau kamu pengguna Saraga: lihat jadwal, lapor lewat kanal resmi dengan foto + lokasi, dan jangan buang sampah di luar titik. Masukanmu dipakai untuk evaluasi."
+
+### Artifact 3: Artikel Pendek 500 Kata di Blog Kelompok
+
+**Struktur:**
+1. **Pembuka:** potret bau saat jam latihan (observasi, bukan tuduhan).
+2. **Apa yang dicoba:** papan jadwal + kanal lapor + pengingat, dengan alur sederhana.
+3. **Apa yang sudah terbukti:** hasil uji coba 1 titik; apa yang belum terbukti.
+4. **Batas dan risiko:** jaringan, beban petugas, kapasitas armada.
+5. **Apa yang diminta dari publik:** lapor dengan benar, tidak menyebar keluhan tanpa arah.
+6. **Penutup:** evaluasi 2 minggu dan komitmen transparansi.
+
+### Sumber Evidence
+
+| Klaim di Artifact | Sumber Evidence | Tingkat Bukti |
+| :--- | :--- | :--- |
+| Sampah menumpuk dan berputar hingga membusuk | Catatan observasi dan wawancara petugas (Bab 6–7) | Cerita pengguna (Tingkat 3) |
+| Bau sampai lapangan basket | Observasi lapangan; kesaksian pengguna | Cerita pengguna (Tingkat 3) |
+| Papan terisi 5 hari | Foto papan dan catatan harian uji coba 16–20 November 2026 | Data uji coba terbatas (Tingkat 4, skala kecil) |
+| Laporan tercatat dan ditindaklanjuti | Rekap laporan dan waktu angkut | Data uji coba terbatas (Tingkat 4, skala kecil) |
+| Format sederhana disetujui petugas | Catatan penilaian format oleh petugas (Bab 10) | Kesepakatan dan review |
+| Perluasan bertahap disepakati | Agreement Bab 10–11 | Kesepakatan tertulis |
+
+**Catatan kejujuran:** artifact tidak boleh mengklaim "bau hilang total" atau "solusi berhasil penuh". Yang bisa diklaim: "uji coba terbatas menunjukkan papan terisi dan laporan tercatat; evaluasi lanjutan diperlukan."
+
+---
+
+## 3. Context-Collapse Check
+
+**Definisi kerja:** context collapse = artifact dibaca di luar konteks aslinya (oleh publik yang tidak tahu konteks uji coba, atau dibaca sebagai kebijakan resmi), sehingga maknanya bergeser.
+
+| Risiko Context Collapse | Skenario | Dampak | Mitigasi di Artifact |
+| :--- | :--- | :--- | :--- |
+| Dibaca sebagai kebijakan resmi UPT | Poster difoto dan disebar tanpa caption konteks | Publik mengira sudah final; kekecewaan jika belum berlaku di semua titik | Tulis jelas "usulan uji coba mahasiswa, bukan kebijakan resmi" |
+| Dibaca sebagai tuduhan ke petugas | Kalimat "sampah menumpuk" tanpa konteks | Petugas merasa disalahkan | Gunakan bahasa "kami mengamati", apresiasi kerja petugas, sebut solusi membantu petugas |
+| Dibaca sebagai klaim berhasil penuh | Angka "papan terisi 5 hari" tanpa batas | Publik kecewa jika bau belum hilang total | Sertakan batas: "uji coba 1 titik, belum solusi final" |
+| Dibaca di luar kampus | Unggahan media sosial dibagikan ke publik luar | Konteks Saraga hilang; solusi dianggap resep umum | Sebut lokasi dan skala; hindari generalisasi "solusi sampah kampus" |
+| Dibaca sebagai ajakan melapor tanpa tindak lanjut | Kanal lapor disebut tanpa penanggung jawab | Publik merasa laporan diabaikan | Sebut siapa penanggung jawab dan estimasi tindak lanjut |
+
+---
+
+## 4. Reputation Check
+
+| Pihak | Risiko Reputasi | Mitigasi |
+| :--- | :--- | :--- |
+| Mahasiswa pengusul | Dianggap overclaim atau sekadar tugas | Akui batas, tunjukkan data uji coba, sebut evaluasi lanjutan |
+| Petugas kebersihan | Dianggap lambat atau tidak peduli | Apresiasi kerja petugas; tekankan solusi membantu, bukan menuduh |
+| UPT Saraga/Sarpras | Dianggap tidak menangani masalah | Sebut solusi diuji bersama pengelola; hindari framing "pengelola abai" |
+| Pengelola kantin | Terlibat tanpa diminta | Sebut keterlibatan bersifat sukarela dan tanpa biaya tambahan |
+| Publik kampus | Dianggap sasaran keluhan | Ajak publik sebagai bagian solusi (lapor benar, tidak buang sembarangan) |
+
+**Prinsip reputasi:** artifact menjaga martabat semua pihak. Kritik diarahkan pada **sistem dan kebiasaan**, bukan pada orang.
+
+---
+
+## 5. Response Plan
+
+| Kemungkinan Respons Publik | Sifat | Rencana Respons |
+| :--- | :--- | :--- |
+| "Ini cuma formalitas, tidak akan jalan" | Skeptis | Tunjukkan data uji coba dan batasnya; ajak memantau evaluasi 2 minggu |
+| "Kenapa baru sekarang?" | Kritis | Akui keterbatasan; jelaskan ini usulan mahasiswa yang sedang diuji, bukan kebijakan yang tertunda |
+| "Saya lapor tapi tidak ada tindakan" | Kecewa | Arahkan ke penanggung jawab; minta waktu dan lokasi laporan; sampaikan ke forum evaluasi |
+| "Petugasnya yang tidak becus" | Menuduh | Reframing: beban petugas terbatas; solusi membantu mereka; hindari memperkuat narasi menyalahkan |
+| "Kenapa tidak semua titik sekaligus?" | Ingin cepat | Jelaskan uji coba bertahap dan alasan bukti; sebut evaluasi dan kemungkinan perluasan |
+| "Saya tidak punya WA/sinyal" | Terbatas akses | Sebut jalur manual: lisan ke penanggung jawab atau tombol lapor fisik |
+
+**Safeguard respons:** tidak menghapus komentar kritis; tidak berdebat emosional; tidak menjanjikan yang belum disepakati; setiap koreksi disampaikan terbuka.
+
+---
+
+## 6. Correction Plan (Bila Diperlukan)
+
+| Situasi | Tindakan Koreksi | Kanal | Tenggat |
+| :--- | :--- | :--- | :--- |
+| Ada klaim di artifact yang keliru atau berlebihan | Revisi artifact dan unggah catatan koreksi | Poster diganti; unggahan diberi catatan koreksi | 2×24 jam |
+| Data uji coba dikoreksi | Perbarui infografis dan artikel; sebut sumber koreksi | Blog dan media sosial | 3×24 jam |
+| Ada pihak yang merasa dirugikan oleh framing | Minta maaf secara proporsional; revisi bahasa | Komunikasi langsung + catatan publik bila perlu | 1×24 jam |
+| Evaluasi 2 minggu menunjukkan hasil kurang baik | Publikasikan hasil apa adanya; jelaskan keputusan lanjutan | Blog dan media sosial | Segera setelah evaluasi |
+
+**Prinsip koreksi:** koreksi disampaikan terbuka, tidak defensif, dan menyebut apa yang berubah serta mengapa.
+
+---
+
+## 7. Catatan Etika
+
+- Artifact tidak memakai foto pribadi tanpa izin; tidak menampilkan wajah petugas tanpa persetujuan.
+- Tidak memakai bahasa yang mempermalukan pihak mana pun.
+- Tidak mengklaim lebih dari yang dibuktikan data.
+- Tidak menyembunyikan risiko dan batas solusi.
+- Dissent dan kritik dicatat, bukan dihapus, selama tidak melanggar etika.
+
+---
+
+## 8. Rubrik Penilaian Mandiri (draf)
+
+| Aspek | Skor (1–3) | Catatan |
+| :--- | :---: | :--- |
+| Public character, target, objective, TAIDA map | 3 | Karakter publik, batas kredibilitas, target, dan TAIDA map dipetakan; risiko salah paham dikenali. |
+| Public artifact & sumber evidence | 3 | Tiga artifact (poster, media sosial, artikel) dengan klaim yang ditautkan ke sumber evidence dan batasnya. |
+| Context-collapse check | 3 | Lima risiko context collapse dan mitigasinya dicatat. |
+| Reputation check | 3 | Risiko reputasi semua pihak dipetakan; prinsip menjaga martabat diterapkan. |
+| Response & correction plan | 3 | Respons terhadap enam kemungkinan reaksi dan rencana koreksi dengan tenggat dicatat. |
+
+**Total (draf):** 15/15 — perlu diverifikasi asesor.
+
+---
+
+> *"Kontribusi publik yang bertanggung jawab bukan tentang berbicara paling lantang, tetapi tentang membuat makna sampai dengan benar, batas diakui jujur, dan semua pihak tetap terjaga martabatnya."*

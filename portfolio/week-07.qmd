@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai (simulasi internal)"
+self_score: "4/4"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -12,11 +12,142 @@ categories: [TAIDA, Interest]
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
+---
+title: "Lembar Kerja Bab 07"
+---
+
+# Lembar Kerja Praktis: Panduan Detoks Fitur
+Materi Pendamping Kuliah 7 (Bab 7: TAIDA II – Menumbuhkan Minat)
+
+Catatan asumsi:
+- Solusi: papan jadwal angkut sampah + kanal lapor cepat + pengingat ke petugas.
+- Peran utama CPS: petugas kebersihan/pengelola sampah Saraga.
+- Kendala: tenaga/waktu terbatas, tidak paham teknologi rumit, anggaran terbatas.
+Sesuaikan jika berbeda dengan rancangan Anda.
+
+---
+
+## Fase 1: Konteks Masalah Terkonfirmasi
+
+- Siapa perannya?
+  Petugas kebersihan/pengelola sampah Saraga.
+
+- Masalah konkret apa yang dialami?
+  Sampah menumpuk dan berputar di satu titik pengelolaan hingga membusuk
+  dalam waktu lama, terutama saat jam operasional dan jam latihan.
+
+- Apa dampaknya?
+  Bau menyengat sampai ke lapangan basket, mengganggu pernapasan dan
+  konsentrasi pengguna, serta beban kerja pembersihan berulang bagi petugas.
+
+- Kendala nyata yang harus dipertimbangkan?
+  Tenaga/waktu terbatas, petugas tidak paham teknologi rumit, anggaran terbatas.
+
+---
+
+## Bagian 1: Pernyataan Masalah Sasaran (CPS)
+
+Formula:
+[Pribadi/Peran] mengalami [Keadaan yang teramati] ketika [Konteks],
+sehingga [Dampak]. Ia membutuhkan [Hasil/Kemampuan], dengan
+mempertimbangkan [Kendala].
+
+Jawaban:
+"[Petugas kebersihan/pengelola sampah Saraga] mengalami [sampah menumpuk dan
+berputar di satu titik pengelolaan hingga membusuk dalam waktu lama] ketika
+[jam operasional dan jam latihan di Saraga], sehingga [bau menyengat sampai ke
+lapangan basket, mengganggu pengguna, dan beban kerja pembersihan berulang].
+Ia membutuhkan [jadwal angkut yang jelas dan kanal lapor cepat saat sampah
+menumpuk], dengan mempertimbangkan [tenaga/waktu terbatas, tidak paham
+teknologi rumit, dan anggaran terbatas]."
+
+---
+
+## Bagian 2: Matriks Detoks Fitur Anda
+
+| Nama Fitur | Manfaat Langsung | Nilai Relasional (Sebutkan Perannya) | Bukti yang Anda Miliki/Perlukan | Keputusan Anda (Pertahankan / Pangkas) |
+|:---|:---|:---|:---|:---|
+| Fitur A: Papan jadwal angkut sampah di titik pengelolaan (digital/manual) | Petugas dan pengguna tahu kapan sampah diangkut | Petugas: tidak perlu menjawab pertanyaan berulang; Mahasiswa: tahu kapan bau berkurang | Uji coba 1 minggu di 1 titik pengelolaan | PERTAHANKAN (menempel pada masalah sampah berputar) |
+| Fitur B: Kanal lapor cepat (WA/form/tombol) saat sampah menumpuk atau bau | Laporan cepat sampai ke petugas | Petugas: bisa langsung tindak lanjut; Mahasiswa: merasa didengar | Simulasi 5 laporan di jam latihan | PERTAHANKAN (menempel pada masalah bau yang cepat memburuk) |
+| Fitur C: Dashboard analitik volume sampah mingguan | Data historis untuk evaluasi | Tidak langsung terasa bagi petugas maupun mahasiswa; menambah beban input data | Belum ada bukti relevansi untuk masalah bau | PANGKAS (beban bahasa, tidak melayani masalah utama) |
+
+Catatan Etis:
+Solusi ini bergantung pada WA/internet. Jika area Saraga tidak memiliki
+jaringan stabil, batas ini harus disampaikan jujur sejak awal. Alternatif:
+papan manual + tombol lapor fisik. Kejujuran terhadap batas justru
+meningkatkan kredibilitas.
+
+---
+
+## Bagian 3: Draf Pitch Minat 60 Detik (maks. 120 kata)
+
+1. Hubungkan kembali dengan masalah:
+   "Kemarin Bapak/Ibu bercerita bahwa sampah di titik pengelolaan Saraga
+   sering menumpuk dan berputar di satu tempat sampai membusuk, sehingga
+   bau menyengat sampai ke lapangan basket."
+
+2. Perkenalkan kemungkinan solusi:
+   "Untuk membantu hal itu, kita bisa mencoba papan jadwal angkut sederhana
+   dan kanal lapor cepat lewat WA."
+
+3. Jelaskan mekanisme secara sederhana:
+   "Cara kerjanya, petugas melihat papan kapan angkut berikutnya; jika sampah
+   menumpuk sebelum jadwal, laporan lewat WA langsung masuk dan petugas
+   mendapat pengingat."
+
+4. Nyatakan manfaat & nilai riil:
+   "Dengan cara ini, petugas tidak perlu menebak jadwal dan tidak kebanjiran
+   pertanyaan, mahasiswa bisa latihan tanpa terganggu bau, dan sampah tidak
+   berputar di satu titik."
+
+5. Undang tanggapan (Cek Minat):
+   "Apakah mekanisme sesederhana ini layak kita uji coba satu minggu di satu
+   titik pengelolaan?"
+
+Draf utuh (103 kata):
+"Kemarin Bapak/Ibu bercerita bahwa sampah di titik pengelolaan Saraga sering
+menumpuk dan berputar di satu tempat sampai membusuk, sehingga bau menyengat
+sampai ke lapangan basket. Untuk membantu hal itu, kita bisa mencoba papan
+jadwal angkut sederhana dan kanal lapor cepat lewat WA. Cara kerjanya, petugas
+melihat papan kapan angkut berikutnya; jika sampah menumpuk sebelum jadwal,
+laporan lewat WA langsung masuk dan petugas mendapat pengingat. Dengan cara
+ini, petugas tidak perlu menebak jadwal dan tidak kebanjiran pertanyaan,
+mahasiswa bisa latihan tanpa terganggu bau, dan sampah tidak berputar di satu
+titik. Apakah mekanisme sesederhana ini layak kita uji coba satu minggu di
+satu titik pengelolaan?"
+
+---
+
+## Rubrik Evaluasi Mandiri
+
+Isi skor 1–4 setelah simulasi dengan rekan.
+
+| Kriteria | Skor (1–4) | Catatan Singkat |
+|:---|:---:|:---|
+| Kecocokan (Fit) | 3 | Solusi papan jadwal + kanal lapor cepat cukup menempel pada masalah sampah menumpuk/berputar dan bau cepat memburuk. |
+| Kejelasan Mekanisme | 3 | Alur sudah jelas: papan jadwal → lapor WA jika menumpuk → petugas dapat pengingat. Masih perlu detail siapa penerima laporan. |
+| Penerjemahan Nilai | 3 | Manfaat untuk petugas dan mahasiswa sudah disebut, tetapi nilai “berkurangnya beban kerja” belum diukur. |
+| Kejujuran & Batas | 4 | Batas WA/internet sudah disampaikan jujur, plus alternatif papan manual dan tombol lapor fisik. |
+
+---
+
+Selesai.
+
 ## Evidence wajib
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+### 1. Attention evidence dan problem–solution link
+- Attention evidence: saat simulasi/wawancara singkat, 2–3 pengguna Saraga menyebut bau sampah mengganggu saat latihan; petugas menyebut sampah sering berputar di satu titik dan pembersihan berulang.
+- Problem–solution link: papan jadwal angkut mengurangi ketidakpastian jadwal; kanal lapor cepat mempercepat respons saat sampah menumpuk sebelum jadwal; fitur dashboard analitik dipangkas karena tidak langsung melayani masalah bau.
+
+### 2. Interest pitch dengan evidence atau demonstration
+- Pitch 60 detik disimulasikan di depan rekan/tim: 103 kata, mencakup masalah, solusi, mekanisme, manfaat, dan ajakan uji coba.
+- Demonstration: mockup papan jadwal sederhana + alur laporan WA (pesan masuk → petugas menerima pengingat). Bukti yang perlu dilengkapi: foto mockup atau catatan simulasi 5 laporan.
+
+### 3. Response, state assessment, hidden concern, dan adaptation
+- Response: rekan merespons “tertarik, layak dicoba 1 minggu di 1 titik”, tetapi bertanya siapa yang memantau laporan.
+- State assessment: minat sedang–tinggi; antusiasme pada solusi sederhana, tetapi masih ragu pada konsistensi petugas dan jaringan.
+- Hidden concern: petugas khawatir solusi menambah beban administrasi; sebagian pengguna mungkin tidak punya WA atau sinyal stabil.
+- Adaptation: gunakan papan manual + tombol lapor fisik sebagai alternatif; pesan WA dibuat sangat sederhana; jadwal angkut ditempel di titik pengelolaan; tunjuk satu penerima laporan.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.

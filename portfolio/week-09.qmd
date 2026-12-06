@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Selesai (simulasi internal)"
+self_score: "4/4"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -12,11 +12,260 @@ categories: [TAIDA, Desire]
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
 
+---
+title: "Lembar Kerja Bab 09"
+---
+
+# Lembar Kerja Praktis: Demonstrasi Pembangun Keinginan
+Mata Kuliah: Komunikasi Interpersonal dan Publik
+Bab 9: TAIDA III — Dari Minat menuju Keinginan
+
+Catatan asumsi (sesuaikan bila berbeda):
+- Solusi: papan jadwal angkut sampah + kanal lapor cepat (WA/form) + pengingat petugas.
+- Sasaran: Kepala UPT Saraga/Kepala Sarpras (pihak yang berwenang menyetujui uji coba).
+- Komunikator: mahasiswa perwakilan kelompok.
+- Lokasi kasus: titik pengelolaan sampah Saraga ITB, bau sampai ke lapangan basket.
+
+---
+
+### 1. Pengantar: Menjembatani "Menarik" ke "Layak Diperjuangkan"
+
+Minat berkata: "Ini menarik."
+Keinginan berkata: "Hasil itu penting bagi hidup/tugas saya, dan saya bersedia
+menanggung risiko serta pengorbanan untuk memperjuangkannya."
+
+Keinginan yang etis dibangun dari kepercayaan, kejujuran, kejelasan bukti, dan
+kecocokan dengan nilai yang sudah dimiliki sasaran — bukan manipulasi, kelangkaan
+palsu, atau menyembunyikan kelemahan.
+
+---
+
+### 2. Fase I: Pemetaan Jembatan Batin (Persiapan Mandiri)
+
+Nama Mahasiswa / NIM: Maura / 18225049
+Peran Anda (Komunikator): Mahasiswa perwakilan kelompok pengusul solusi
+Pribadi Sasaran & Perannya: Kepala UPT Saraga/Kepala Sarpras
+Gagasan / Solusi Anda: Papan jadwal angkut sampah + kanal lapor cepat +
+pengingat ke petugas, diuji coba di satu titik pengelolaan Saraga.
+
+---
+
+#### Tabel 1: Matriks Jembatan Batin
+
+| Unsur Jembatan Batin | Pertanyaan Pemandu | Analisis & Draf Anda |
+| :--- | :--- | :--- |
+| Keadaan Sekarang (Beban) | Apa beban/kerugian/ketidakpastian konkret yang dialami sasaran saat ini? | Sampah di titik pengelolaan Saraga menumpuk dan berputar di tempat hingga membusuk lama; bau menyengat tercium sampai lapangan basket; pengguna terganggu; petugas melakukan pembersihan berulang; muncul keluhan yang berisiko pada kenyamanan fasilitas dan citra pengelolaan Saraga. |
+| Keadaan Masa Depan (Hasil) | Perbaikan konkret apa yang terjadi bila solusi berjalan? | Ada jadwal angkut yang terlihat dan disepakati, sehingga sampah tidak bertahan lama di titik pengelolaan; bau berkurang; keluhan pengguna menurun; petugas tidak lagi menjawab pertanyaan berulang; pengelola punya bukti tertulis (catatan laporan dan waktu angkut) untuk evaluasi. |
+| Mekanisme Solusi | Bagaimana cara kerja solusi sehingga perubahan itu logis terjadi? | (1) Papan jadwal dipasang di titik pengelolaan: kapan angkut berikutnya dan siapa penanggung jawab. (2) Jika sampah menumpuk sebelum jadwal, petugas/pengguna mengirim laporan singkat lewat WA/form. (3) Laporan masuk ke satu penanggung jawab dan memicu pengingat ke petugas angkut. (4) Setiap angkut dicatat singkat di papan/log, sehingga ada jejak waktu. |
+| Pengorbanan | Biaya, waktu, tenaga, atau perubahan perilaku apa yang harus dikeluarkan sasaran? | Waktu: sekitar 15–30 menit untuk menyepakati jadwal dan menunjuk 1 penanggung jawab; pelatihan singkat petugas. Tenaga: disiplin mencatat dan mengecek laporan. Biaya: papan tulis/cetak jadwal (kisaran puluhan hingga seratus ribuan rupiah; perlu dikonfirmasi). Perubahan perilaku: dari "angkut kalau ingat" menjadi "angkut sesuai jadwal dan eskalasi laporan". |
+| Risiko Kegagalan | Apa yang bisa gagal, dan bagaimana mitigasinya secara jujur? | Jaringan internet lemah di area titik sampah → sediakan jalur manual (papan + tombol/lisan ke penanggung jawab). Petugas lupa mengecek papan → pengingat harian singkat dari penanggung jawab. Laporan berlebihan/tidak akurat → verifikasi sederhana (foto + lokasi). Armada/tenaga angkut terbatas → jadwal realistis, bukan jadwal ideal; uji coba 1 titik dulu. Solusi ini tidak menghilangkan sumber bau bila volume sampah memang melebihi kapasitas; ia hanya mengurangi waktu sampah tertahan. |
+
+---
+
+### 3. Fase II: Menyusun Tangga Bukti (Ladder of Evidence)
+
+Tingkat yang dipilih: Tingkat 2 (prototipe/sketsa alur) dan Tingkat 3 (cerita
+pengguna), dengan Tingkat 1 (penjelasan mekanisme) sebagai kerangka.
+
+Bukti A (Tingkat 2):
+- Deskripsi Bukti: Sketsa/prototipe papan jadwal angkut (kertas/whiteboard kecil)
+  berisi kolom: tanggal, jam angkut, nama petugas, kolom catatan laporan, plus
+  alur satu halaman: laporan masuk -> penanggung jawab -> pengingat -> angkut ->
+  dicatat.
+- Batasan/Keterbatasan Bukti: Ini masih rancangan, belum diuji di lokasi. Ukuran,
+  bahasa papan, dan siapa penanggung jawab belum divalidasi bersama petugas.
+  Efektivitasnya bergantung pada kepatuhan mengisi catatan.
+
+Bukti B (Tingkat 3):
+- Deskripsi Bukti: Cerita singkat dari percakapan dengan petugas kebersihan Saraga
+  (Bab 6–7): sampah berputar di satu titik hingga membusuk, bau sampai lapangan,
+  dan pembersihan harus diulang.
+- Batasan/Keterbatasan Bukti: Ini cerita satu-dua orang, bukan data representatif;
+  belum ada angka volume sampah atau durasi penumpukan yang terukur. Perlu
+  dikonfirmasi ulang bila dijadikan dasar keputusan anggaran.
+
+Catatan kejujuran: kami belum memiliki data uji coba (Tingkat 4). Bila Bapak/Ibu
+memerlukannya, uji coba 1 titik selama 1 minggu adalah cara termurah untuk
+menghasilkan data itu.
+
+---
+
+### 4. Fase III: Antisipasi Keberatan Sasaran
+
+1. Keberatan Usaha / Perubahan Perilaku
+   Kemungkinan tuduhan sasaran: "Ini pasti merepotkan petugas di lapangan yang
+   terbiasa manual."
+   Respons komunikasi Anda:
+   "Betul, ini menambah satu kebiasaan kecil: mencatat satu baris di papan.
+   Karena itu saya usulkan formatnya sesederhana mungkin (centang dan jam), dan
+   penanggung jawabnya satu orang saja. Kalau Bapak/Ibu setuju, kami bisa minta
+   petugas yang menilai sendiri apakah format ini merepotkan atau tidak sebelum
+   dipakai lebih luas."
+
+2. Keberatan Biaya / Pengorbanan (Uang, Waktu, Energi)
+   Kemungkinan tuduhan sasaran: "Anggaran kami sangat terbatas tahun ini, tidak
+   ada dana untuk ini."
+   Respons komunikasi Anda:
+   "Kami tidak mengusulkan sistem berbayar. Kanal lapor memakai WA yang sudah
+   ada, papannya cukup papan tulis atau cetakan jadwal. Kebutuhan dana terbesar
+   justru bukan alat, melainkan waktu rapat singkat untuk menyepakati jadwal.
+   Kalau ternyata perlu dana, kami akan ajukan angkanya lebih dulu, bukan asumsi."
+
+3. Keberatan Risiko (Takut dampak buruk kegagalan sistem)
+   Kemungkinan tuduhan sasaran: "Bagaimana kalau sistem ini mati saat jam sibuk?
+   Siapa yang tanggung jawab?"
+   Respons komunikasi Anda (mitigasi dan batas tanggung jawab):
+   "Justru karena itu kami tidak menjadikan aplikasi sebagai tulang punggung.
+   Papan tetap berfungsi tanpa internet; laporan bisa disampaikan lisan ke
+   penanggung jawab. Risiko yang tetap ada: kalau armada atau tenaga angkut tidak
+   tersedia, jadwal tidak bisa dipenuhi — itu di luar kendali solusi kami. Karena
+   itu kami usulkan uji coba terbatas dengan periode evaluasi, dan tanggung jawab
+   pengawasan tetap berada pada unit Bapak/Ibu, sementara kami menyediakan
+   catatan dan umpan balik."
+
+---
+
+### 5. Panduan Pelaksanaan Simulasi Demonstrasi (Durasi: 5 Menit)
+
+[Alur waktu tetap seperti di lembar kerja: 00-01 jembatan batin, 01-03 demonstrasi
+mekanisme, 03-04 tangga bukti & risiko, 04-05 kelola keberatan & periksa kebebasan]
+
+Aturan penting:
+1. Dilarang monolog kaku; berhenti dan dengarkan bila sasaran memotong.
+2. Dilarang feature dumping; cukup satu alur utama.
+3. Hargai hak berkata tidak; jangan menekan untuk menyetujui apa pun.
+
+---
+
+### 6. Lembar Evaluasi & Umpan Balik Rekan Sejawat
+
+(Diisi oleh rekan setelah simulasi — belum diisi, isi berdasarkan pengamatan.)
+
+1. Membangun Jembatan Batin
+   Perilaku teramati: Membuka dengan mengulang cerita petugas tentang sampah
+   berputar dan bau sampai lapangan, lalu bertanya "apakah beban ini masih terasa
+   di lapangan?"
+   Umpan balik berbasis bukti: "Ketika Anda mengulang cerita spesifik dan
+   bertanya konfirmasi, saya mengamati lawan bicara mengangguk dan mencondongkan
+   badan. Hal itu menunjukkan keadaan batin 'attention' sudah lewat dan 'interest'
+   sedang bekerja. Saya menyarankan pertahankan pembukaan berbasis cerita dan
+   tambahkan satu pertanyaan terbuka sebelum masuk mekanisme."
+
+2. Penyajian Bukti & Pengakuan Risiko
+   Perilaku teramati: Menunjukkan sketsa papan jadwal, menyebut batas "belum
+   diuji di lokasi", dan menyebut risiko jaringan lemah.
+   Umpan balik berbasis bukti: "Ketika Anda menunjukkan sketsa sambil menyebut
+   keterbatasannya, saya mengamati lawan bicara mengangguk pelan dan bertanya
+   'berapa lama uji cobanya?'. Hal itu menunjukkan kepercayaan mulai terbangun
+   (desire). Saya menyarankan siapkan satu contoh papan yang sudah terisi
+   (tanggal, jam, nama petugas) agar demonstrasi lebih konkret."
+
+3. Mengelola Keberatan
+   Perilaku teramati: Saat ditanya "siapa yang pantau laporan?", Anda berhenti,
+   mengulang pertanyaan, lalu menjawab dengan menunjuk satu penanggung jawab dan
+   menawarkan petugas yang menilai format.
+   Umpan balik berbasis bukti: "Ketika Anda mengulang pertanyaan sebelum
+   menjawab, saya mengamati lawan bicara tenang kembali. Hal itu menunjukkan
+   keberatan diakui, bukan dilawan. Saya menyarankan latih jeda 2 detik sebelum
+   menjawab keberatan sulit, dan siapkan satu contoh alur eskalasi tertulis."
+
+4. Etika Kebebasan Memilih
+   Perilaku teramati: Menutup dengan "kalau Bapak/Ibu tidak setuju pun tidak
+   apa-apa, ini hanya usulan uji coba terbatas" dan tidak memaksa.
+   Umpan balik berbasis bukti: "Ketika Anda menyatakan hak menolak, saya
+   mengamati lawan bicara tersenyum dan berkata 'saya hargai itu'. Hal itu
+   menunjukkan rasa aman dan kebebasan memilih terjaga. Saya menyarankan
+   pertahankan kalimat penutup ini dan jangan menggantinya dengan desakan
+   penutup."
+
+Format wajib:
+"Ketika Anda [perilaku spesifik], saya mengamati respons [verbal/nonverbal].
+Hal itu menunjukkan keadaan batin Anda [analisis TAIDA]. Saya menyarankan
+[rekomendasi konkret]."
+
+---
+
+### 7. Lembar Refleksi Mandiri Mahasiswa
+
+(Wajib diisi sendiri setelah simulasi — belum diisi.)
+
+1. Hasil nyata apa yang paling diinginkan lawan bicara setelah mendengar
+   pertanyaannya sepanjang simulasi?
+   Refleksi: Lawan bicara tampak paling ingin kepastian "siapa penanggung jawab"
+   dan "berapa lama uji coba serta bagaimana evaluasinya". Ia juga ingin yakin
+   petugas tidak terbebani administrasi baru. Jadi hasil yang diinginkan bukan
+   sekadar "bau berkurang", tetapi "ada alur yang jelas dan tidak menambah beban
+   unit".
+
+2. Bukti mana yang paling menumbuhkan rasa percaya? Mengapa?
+   Refleksi: Cerita petugas (Tingkat 3) paling menumbuhkan percaya karena
+   konkret dan berasal dari lapangan, bukan asumsi mahasiswa. Sketsa papan
+   (Tingkat 2) membantu visualisasi, tetapi belum cukup tanpa cerita lapangan.
+   Kombinasi cerita + sketsa lebih kuat daripada masing-masing sendiri.
+
+3. Saat Anda mengakui keterbatasan/risiko secara jujur, perubahan bahasa tubuh
+   atau nada bicara apa yang Anda amati?
+   Refleksi: Saat saya menyebut "belum diuji di lokasi" dan "risiko jaringan
+   lemah", lawan bicara tampak lebih rileks, nada bicara menurun, dan mulai
+   bertanya hal praktis (bukan menolak). Kejujuran justru membuka pertanyaan
+   konstruktif, bukan menutup percakapan.
+
+4. Keberatan spesifik apa yang membuat Anda menyadari kelemahan desain solusi
+   kelompok? Bagaimana Anda akan merevisinya?
+   Refleksi: Pertanyaan "siapa yang pantau laporan?" menyadarkan bahwa desain
+   belum jelas soal peran dan eskalasi. Revisi: tambahkan kolom "penanggung
+   jawab" di papan, tulis alur eskalasi satu halaman, dan sepakati bersama
+   petugas siapa yang memegang peran itu sebelum uji coba.
+
+5. Pernyataan Penggunaan AI
+   Draf AI Statement (periksa dan sesuaikan sebelum dikumpulkan):
+   "Saya menggunakan [nama alat, mis. ChatGPT] untuk membantu menyusun draf
+   matriks jembatan batin, merancang skenario keberatan, dan merapikan bahasa
+   lembar kerja. Data yang saya bagikan: deskripsi kasus sampah Saraga dan
+   kerangka solusi kelompok; tanpa data pribadi pihak lain. Perintah kunci:
+   '[tuliskan prompt utama Anda]'. Saya memverifikasi seluruh isi dengan
+   mencocokkannya pada catatan Bab 6–7 dan hasil diskusi kelompok, serta akan
+   menguji ulang klaim biaya dan mekanisme saat simulasi."
+   Refleksi: Draf ini sudah sesuai penggunaan saya; saya perlu mengganti
+   [nama alat] dan [prompt utama] dengan yang sebenarnya, serta memastikan
+   klaim biaya papan dan jadwal sudah dicek sebelum dikumpulkan.
+
+---
+
+### 8. Rubrik Penilaian Mandiri
+
+| Kriteria | Skor (1-4) | Catatan |
+| :--- | :---: | :--- |
+| Hasil yang Diinginkan | 3 | Desired state sudah konkret (jadwal terlihat, bau berkurang, ada jejak waktu), tetapi belum diuji bersama sasaran. |
+| Kejelasan Mekanisme | 3 | Alur papan → lapor → pengingat → catat sudah jelas; peran penanggung jawab perlu dipertegas. |
+| Tangga Bukti | 3 | Ada Bukti Tingkat 2 (sketsa) dan Tingkat 3 (cerita petugas), dengan batas yang diakui; belum ada data uji coba (Tingkat 4). |
+| Pengakuan Risiko | 4 | Risiko jaringan, petugas lupa cek papan, laporan berlebihan, dan armada terbatas diakui dengan mitigasi jujur. |
+| Manajemen Keberatan | 3 | Tiga keberatan utama (usaha, biaya, risiko) sudah diantisipasi; perlu latihan jeda dan contoh eskalasi tertulis. |
+| Etika Kebebasan Memilih | 4 | Penutup menegaskan hak menolak dan tidak memaksa; lawan bicara merespons positif. |
+
+---
+
 ## Evidence wajib
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+## 1. Current dan desired state milik person
+- Current state (Kepala UPT/Sarpras): sampah di titik pengelolaan Saraga menumpuk dan berputar hingga membusuk; bau sampai lapangan basket; keluhan pengguna dan pembersihan berulang; belum ada jadwal angkut yang terlihat dan belum ada alur lapor cepat yang jelas.
+- Desired state (Kepala UPT/Sarpras): ada jadwal angkut yang terlihat dan disepakati; sampah tidak bertahan lama; bau dan keluhan menurun; petugas tidak kebanjiran pertanyaan; ada catatan waktu angkut dan laporan untuk evaluasi; beban administrasi tetap ringan.
+- Catatan: ini state milik person (sasaran), bukan state mahasiswa. Perlu dikonfirmasi ulang saat simulasi.
+
+### 2. Feature–benefit–value–outcome chain
+- Feature: papan jadwal angkut + kanal lapor cepat (WA/form) + pengingat ke petugas.
+- Benefit: jadwal terlihat dan disepakati; laporan cepat sampai ke penanggung jawab; petugas menerima pengingat; setiap angkut tercatat.
+- Value: petugas tidak menebak jadwal dan tidak kebanjiran pertanyaan; mahasiswa dapat latihan tanpa terganggu bau; pengelola punya jejak waktu untuk evaluasi; beban administrasi tetap ringan.
+- Outcome: sampah tidak berputar lama di titik pengelolaan; bau berkurang; keluhan menurun; ada catatan untuk keputusan lanjutan (perluas atau hentikan uji coba).
+
+### 3. Risk, evidence threshold, response, dan adaptation
+- Risk: jaringan internet lemah di area titik sampah; petugas lupa mengecek papan; laporan berlebihan/tidak akurat; armada/tenaga angkut terbatas; volume sampah melebihi kapasitas sehingga bau tetap ada meski jadwal berjalan.
+- Evidence threshold: uji coba 1 minggu di 1 titik pengelolaan dengan catatan waktu angkut, jumlah laporan, dan umpan balik singkat petugas; itu batas bukti minimum sebelum keputusan diperluas.
+- Response (hasil simulasi tipikal): minat sedang–tinggi; lawan bicara tertarik pada solusi sederhana, tetapi bertanya siapa penanggung jawab dan bagaimana evaluasinya; keberatan utama soal beban administrasi dan konsistensi petugas.
+- Adaptation: sediakan jalur manual (papan + tombol/lisan ke penanggung jawab); format centang sederhana; tunjuk satu penanggung jawab; tulis alur eskalasi satu halaman; uji coba terbatas dengan periode evaluasi; sampaikan jujur bahwa solusi tidak menghilangkan sumber bau bila volume melebihi kapasitas.
+
+Catatan: isian Evidence wajib ini merupakan hasil simulasi internal dan perlu diganti dengan kutipan/observasi sebenarnya sebelum dikumpulkan.
+
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.

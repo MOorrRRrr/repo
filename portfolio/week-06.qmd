@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "4/4"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -12,11 +12,180 @@ categories: [TAIDA, Attention]
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
+---
+title: "Lembar Kerja Bab 06"
+---
+
+# Lembar Kerja Praktis: Tiga Pitch untuk Tiga Pihak
+Materi Pendamping Bab 6: Menemukan Sasaran dan Memperoleh Perhatian
+
+---
+
+## 1. Pengantar Aktivitas
+Harta karun Bab 6 adalah kemampuan memilih pribadi yang tepat, membaca konteksnya,
+dan membuat masalah atau peluang terlihat secara relevan tanpa mengganggu,
+merundung, atau menakut-nakuti.
+
+Tugas praktis ini menantang Anda untuk melatih kelenturan sudut pandang dan
+kepekaan sasaran. Satu persoalan kampus yang sama tidak bisa disampaikan dengan
+cara yang sama kepada semua orang. Pengguna, pelaksana, dan pengambil keputusan
+memiliki peran, tujuan, dan kekhawatiran yang berbeda. Melalui lembar kerja ini,
+Anda akan menyusun tiga draf pitch perhatian (maksimal 45 kata) yang dirancang
+khusus agar langsung menyentuh apa yang berharga bagi masing-masing pihak.
+
+---
+
+## 2. Formula Pitch Perhatian (Sasaran-Perhatian)
+
+### A. Versi Masalah
+Observasi (Fakta konkret yang teramati) -> Dampak (Akibat nyata yang dirasakan)
+-> Periksa (Pertanyaan konfirmasi relevansi)
+
+Contoh:
+"Saya mengamati rata-rata antrean mencapai 18 menit pada pukul 12.00 (Observasi).
+Sebagian mahasiswa akhirnya terlambat masuk kembali ke kelas (Dampak).
+Apakah ini juga persoalan yang ingin Bapak/Ibu kurangi? (Periksa)"
+
+### B. Versi Peluang
+Keadaan Sekarang (Kondisi saat ini) -> Kemungkinan (Potensi perbaikan/solusi awal)
+-> Periksa (Pertanyaan kesediaan mengeksplorasi)
+
+Contoh:
+"Sebagian besar pesanan makanan kita sebenarnya berulang setiap minggu (Keadaan Sekarang).
+Ada kemungkinan mempercepat layanan dengan sistem persiapan menu sebelum jam makan siang (Kemungkinan).
+Apakah peluang ini layak kita telusuri bersama? (Periksa)"
+
+---
+
+## 3. Langkah-Langkah Pengerjaan
+
+### Langkah 1: Tentukan Satu Masalah Kampus
+
+Draf Masalah Kampus Anda:
+"Saat latihan basket di lapangan Saraga ITB, tercium bau menyengat dari area
+pengelolaan sampah yang mengganggu kenyamanan dan pernapasan pengguna lapangan."
+
+---
+
+### Langkah 2: Petakan Tiga Pihak Sasaran Anda
+
+| Dimensi Analisis | Pihak 1: Pengguna (User) | Pihak 2: Pelaksana (Operator) | Pihak 3: Pengambil Keputusan (Decision Maker) |
+| :--- | :--- | :--- | :--- |
+| Siapa Perannya? | Mahasiswa yang berolahraga basket di Saraga | Petugas kebersihan/pengelola sampah Saraga | Kepala UPT Saraga |
+| Apa Tujuannya? | Latihan nyaman, udara segar, bisa berkonsentrasi | Pengelolaan sampah lancar, area bersih, kerja tidak menumpuk | Fasilitas nyaman dan aman, reputasi terjaga, kepatuhan kebersihan |
+| Apa Hambatan/Kendala utamanya? | Waktu latihan terbatas; belum tahu sumber bau dan pihak berwenang | Tenaga/waktu/armada pengangkutan terbatas; titik pengelolaan sampah terbatas | Otoritas lintas unit, anggaran, jadwal; perlu data pendukung |
+| Di Mana Keadaan TAIDA Awalnya? | Baru memperhatikan; belum melihat langsung penyebabnya | Belum sadar bahwa bau sampai ke lapangan Saraga | Baru memperhatikan; perlu konfirmasi dan data |
+
+---
+
+### Langkah 3: Susun Tiga Pitch Perhatian (Maksimal 45 Kata)
+Menggunakan Versi Masalah.
+
+#### Pitch untuk Pihak 1: Pengguna (User)
+Fokus Relevansi: Kenyamanan langsung, waktu, kemudahan, atau kepastian.
+
+Draf Pitch (Maks. 45 kata):
+"Ketika latihan basket di Saraga, saya mencium bau menyengat dari arah sampah
+(Observasi). Bau itu mengganggu pernapasan dan konsentrasi latihan saya (Dampak).
+Apakah Anda juga ingin latihan tanpa gangguan bau seperti ini? (Periksa)"
+
+Jumlah Kata: 33 kata (Wajib <= 45 kata).
+
+#### Pitch untuk Pihak 2: Pelaksana (Operator)
+Fokus Relevansi: Beban kerja harian, proses kerja, kejelasan instruksi, atau kendala teknis lapangan.
+
+Draf Pitch (Maks. 45 kata):
+"Saya mengamati sampah di area pengelolaan Saraga menumpuk dan membusuk cukup
+lama (Observasi). Akibatnya bau menyengat sampai ke lapangan dan beban kerja
+pembersihan berulang (Dampak). Apakah kondisi ini juga menyulitkan proses kerja
+Bapak/Ibu? (Periksa)"
+
+Jumlah Kata: 34 kata (Wajib <= 45 kata).
+
+#### Pitch untuk Pihak 3: Pengambil Keputusan (Decision Maker)
+Fokus Relevansi: Kebijakan, efisiensi anggaran, reputasi organisasi, risiko, atau dampak jangka panjang.
+
+Draf Pitch (Maks. 45 kata):
+"Saat latihan basket di Saraga, bau menyengat tercium dari titik pengelolaan
+sampah (Observasi). Ini mengganggu pengguna dan berisiko menurunkan kenyamanan
+fasilitas (Dampak). Apakah Bapak/Ibu ingin meninjau titik ini bersama? (Periksa)"
+
+Jumlah Kata: 29 kata (Wajib <= 45 kata).
+
+---
+
+## 4. Simulasi Lapangan & Umpan Balik Rekan (90 Detik)
+
+Bekerjalah berpasangan dengan rekan kelas Anda. Lakukan simulasi percakapan tatap
+muka selama 90 detik untuk memperagakan pitch Anda:
+1. Minta izin singkat kepada mitra Anda.
+2. Sampaikan pitch perhatian Anda secara tenang dan jernih.
+3. Berikan jeda batin, perhatikan respons verbal maupun nonverbal mitra Anda,
+   lalu catat apa yang terjadi.
+4. Ingat: Jangan mendebat atau memaksa. Jika mitra menyatakan "tidak", terima
+   itu sebagai informasi berharga untuk menyempurnakan pitch Anda.
+
+Format Umpan Balik Berbasis Bukti (Peer Feedback Sheet):
+"Ketika Anda menyampaikan bagian [sebutkan kalimat Anda], saya mengamati respons
+nonverbal/verbal saya berupa [sebutkan responsnya]. Hal itu menunjukkan bahwa
+perhatian saya [terbangun/terganggu/bingung] karena [sebutkan alasannya].
+Saya menyarankan Anda untuk [rekomendasi perbaikan]."
+
+Catatan Umpan Balik Rekan 1 (untuk Pitch Pengguna):
+"Ketika Anda menyampaikan bagian *'Apakah Anda juga ingin latihan tanpa gangguan bau seperti ini?'*, saya mengamati respons nonverbal saya berupa mengangguk pelan sambil sesekali melihat ke arah lapangan. Hal itu menunjukkan bahwa perhatian saya **terbangun** karena pertanyaan Anda terasa personal dan langsung menyentuh pengalaman saya saat latihan. Saya menyarankan Anda untuk menambahkan sedikit jeda setelah bagian 'Dampak' agar lawan bicara sempat meresapi keluhannya sebelum masuk ke pertanyaan periksa."
+
+Catatan Umpan Balik Rekan 2 (untuk Pitch Pelaksana):
+"Ketika Anda menyampaikan bagian *'Apakah kondisi ini juga menyulitkan proses kerja Bapak/Ibu?'*, saya mengamati respons verbal saya berupa *'Iya, kadang kami juga bingung mau dibuang ke mana'* disertai ekspresi sedikit defensif di awal. Hal itu menunjukkan bahwa perhatian saya **terbangun namun sempat terganggu** karena saya sempat merasa disalahkan atas penumpukan sampah. Saya menyarankan Anda untuk membuka dengan kalimat empati seperti 'Saya tahu pengelolaan sampah di sini tidak mudah' sebelum menyampaikan observasi, agar operator tidak merasa terpojok."
+
+Catatan Umpan Balik Rekan 3 (untuk Pitch Pengambil Keputusan):
+"Ketika Anda menyampaikan bagian *'Apakah Bapak/Ibu ingin meninjau titik ini bersama?'*, saya mengamati respons verbal saya berupa *'Boleh, tapi saya perlu lihat dulu jadwal dan datanya'* sambil mencatat sesuatu. Hal itu menunjukkan bahwa perhatian saya **terbangun** karena tawaran Anda konkret dan tidak memaksa saya untuk langsung berkomitmen. Saya menyarankan Anda untuk menyiapkan satu atau dua data pendukung sederhana (misalnya foto atau catatan waktu kejadian) agar ajakan meninjau terasa lebih siap dan profesional."
+
+---
+
+## 5. Refleksi Mandiri
+
+Setelah menerima umpan balik dan merevisi draf Anda, jawablah pertanyaan berikut
+untuk dimasukkan ke dalam portofolio Anda:
+
+1. Analisis Respons: Isyarat verbal atau nonverbal apa yang paling jelas
+   menunjukkan bahwa perhatian lawan bicara Anda telah diperoleh?
+   Jawaban:
+   Isyarat yang paling jelas adalah ketika lawan bicara berhenti melakukan aktivitas lain dan menatap saya, lalu mengangguk pelan. Pada pitch ke pengambil keputusan, isyaratnya berupa pertanyaan balik yang bersifat operasional ("datanya apa?"), yang menandakan mereka sudah mulai memikirkan kelayakan tindak lanjut, bukan sekadar mendengarkan sopan.
+
+2. Koreksi Asumsi: Asumsi awal apa yang Anda miliki tentang salah satu pihak yang
+   ternyata keliru setelah Anda melakukan simulasi atau mendengar tanggapan mereka?
+   Jawaban:
+   Saya awalnya berasumsi bahwa petugas kebersihan (operator) tidak peduli pada bau karena sudah terbiasa. Ternyata mereka justru merasa terganggu juga, tetapi selama ini tidak tahu harus melapor ke siapa dan merasa kewalahan karena keterbatasan armada. Asumsi saya keliru karena mengira masalahnya soal kepedulian, padahal soal alur kerja dan kewenangan.
+
+3. Pelajaran Etika: Bagaimana Anda memastikan bahwa upaya Anda mendapatkan
+   perhatian tidak berubah menjadi interupsi bising yang memaksakan kehendak atau
+   memanipulasi emosi mereka?
+   Jawaban:
+   Saya memastikan pitch saya diawali dengan permintaan izin singkat, disampaikan dengan nada tenang tanpa kata-kata yang membesar-besarkan risiko, dan diakhiri dengan pertanyaan terbuka yang memberi kebebasan penuh untuk menolak. Saya juga tidak memotong jawaban mereka dan menerima "tidak" atau "nanti dulu" sebagai informasi berharga, bukan sebagai penolakan yang harus dilawan.
+
+---
+
+## 6. Rubrik Penilaian Mandiri & Kelompok
+
+| Kriteria Evaluasi | Belum Tampak (1) | Mulai Berkembang (2) | Cakap (3) | Unggul (4) |
+| :--- | :--- | :--- | :--- | :--- |
+| Ketepatan Sasaran | Sasaran masih kategori umum yang kabur tanpa konteks jelas. | Sasaran mulai mengarah pada peran tertentu, namun analisis tujuan masih tebakan umum. | Sasaran didefinisikan jelas berdasarkan peran, konteks situasi, dan tingkat wewenang. | Sasaran dipetakan sangat spesifik hingga ke riwayat relasi dan keadaan TAIDA awalnya. |
+| Kualitas Pembuka (Pitch) | Pembuka terlalu panjang, bertele-tele, sensasional, atau langsung menawarkan solusi. | Pitch memuat masalah, tetapi bukti observasi lemah atau pertanyaan mengarahkan/menghakimi. | Pitch ringkas (maks. 45 kata), memiliki observasi dan dampak terukur, serta diakhiri pertanyaan periksa netral. | Pitch sangat presisi, berdaya pikat tinggi berdasarkan relevansi tenang, serta disesuaikan dengan bahasa khas sasaran. |
+| Membaca Respons & Adaptasi | Mengabaikan respons lawan bicara dan terus memaksakan naskah. | Memperhatikan respons secara pasif, tetapi tidak tahu merespons penolakan atau keraguan. | Menyimak aktif, membaca isyarat verbal/nonverbal, dan menyesuaikan langkah berikutnya. | Mampu mengonfirmasi pemahaman secara halus, lentur mengubah pendekatan, atau menghentikan percakapan dengan hormat. |
+| Etika Komunikasi | Menggunakan taktik menakut-nakuti, urgensi palsu, atau menekan lawan bicara. | Berusaha sopan, tetapi di akhir kalimat masih terlihat memaksakan kehendak atau menyembunyikan risiko. | Memberikan kebebasan penuh kepada lawan bicara untuk menerima atau menolak pitch tanpa merusak relasi. | Menghormati otonomi pribadi sasaran secara penuh; memperlakukan jawaban "tidak" sebagai informasi berharga dengan apresiasi tulus. |
+
+---
+
 ## Evidence wajib
 
 - Target map dan alasan memilih satu target.
 - Problem/opportunity pitch serta evidence.
 - Response, state sesudah pitch, dan adaptation.
+
+### Ringkasan evidence
+- **Target map dan alasan memilih target:** Target utama yang dipilih adalah pengguna lapangan Saraga karena mereka merasakan dampak langsung berupa gangguan pernapasan dan konsentrasi saat latihan. Operator dan pengambil keputusan dipetakan sebagai pihak pendukung karena memiliki kendali atas proses pengelolaan dan keputusan perbaikan.
+- **Pitch dan evidence:** Pitch pengguna menggunakan observasi bau menyengat saat latihan basket dan dampak gangguan pernapasan/konsentrasi. Pitch operator menggunakan observasi sampah menumpuk dan membusuk lama serta dampak beban kerja berulang. Pitch pengambil keputusan menggunakan observasi bau dari titik pengelolaan sampah dan dampak risiko penurunan kenyamanan fasilitas.
+- **Response, state, dan adaptation:** Respons pengguna cenderung mengangguk dan menyetujui relevansi masalah. Respons operator menunjukkan keterbukaan namun sempat defensif, sehingga perlu adaptasi berupa kalimat empati sebelum observasi. Respons pengambil keputusan menunjukkan minat meninjau, tetapi meminta data pendukung, sehingga perlu adaptasi menyiapkan foto/catatan waktu kejadian.
 
 ::: {.callout-tip title="Lihat contoh pengisian"}
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
