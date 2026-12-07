@@ -34,5 +34,5 @@ Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Sem
 
 ### Promosi Artefak Akademik — TAIDA
 
-- [Paper Akademik](../examples/UAS/Paper.qmd)
-- [Slide Presentasi 5 Menit](../examples/UAS/Slide.qmd)
+- [Paper Akademik](UAS/Paper.qmd)
+- [Slide Presentasi 5 Menit](UAS/Slide.qmd)

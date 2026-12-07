@@ -23,8 +23,8 @@ project:
     - "lk/UAS/*.qmd"
     - "slides/*.qmd"
     - "slides-pdf/*.qmd"
-    - "examples/UAS/Paper.qmd"
-    - "examples/UAS/Slide.qmd"
+    - "portfolio/Paper.qmd"
+    - "portfolio/Slide.qmd"
 
 website:
   title: "Portfolio KIPP-2"

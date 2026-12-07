@@ -8633,5 +8633,110 @@
     "title": "Minggu 14 — AI-Mediated Communication",
     "section": "Pegangan satu menit",
     "text": "Pegangan satu menit\n\nUse AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html",
+    "href": "portfolio/UAS/Slide.html",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "01 / TARGET\n\nUntuk mahasiswa yang ingin benar-benar memahami materi.\n\n\n\nMahasiswa\nBelajar mandiri dari materi kuliah dan sumber terbuka.\n\n\n\nPengajar\nMengadaptasi latihan formatif berisiko rendah.\n\n\n\n\nTiga artefak Tim 02 untuk memeriksa pemahaman dan memperbaiki strategi belajar.\n\n\nDurasi: sekitar 60 detik. Kami dari Tim 02 mengembangkan tiga artefak untuk mahasiswa yang belajar mandiri dan ingin mengetahui apakah mereka benar-benar memahami materi. Sasaran utama kami adalah mahasiswa yang belajar dari slide dan sumber terbuka. Dalam contoh Teorema Bayes, pengguna perlu mengenal peluang dasar dan peluang bersyarat. Pengajar juga dapat mengadaptasi artefak untuk latihan formatif. Alat yang diperlukan sederhana, yaitu materi, kertas, kalkulator, dan AI opsional. Fokus kami bukan mempercepat pencarian jawaban, tetapi membantu mahasiswa memeriksa alasan dan menentukan strategi belajar berikutnya."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html#dari-hafalan-menuju-pemahaman",
+    "href": "portfolio/UAS/Slide.html#dari-hafalan-menuju-pemahaman",
+    "title": "Portfolio KIPP-2",
+    "section": "",
+    "text": "01 / TARGET\n\nUntuk mahasiswa yang ingin benar-benar memahami materi.\n\n\n\nMahasiswa\nBelajar mandiri dari materi kuliah dan sumber terbuka.\n\n\n\nPengajar\nMengadaptasi latihan formatif berisiko rendah.\n\n\n\n\nTiga artefak Tim 02 untuk memeriksa pemahaman dan memperbaiki strategi belajar.\n\n\nDurasi: sekitar 60 detik. Kami dari Tim 02 mengembangkan tiga artefak untuk mahasiswa yang belajar mandiri dan ingin mengetahui apakah mereka benar-benar memahami materi. Sasaran utama kami adalah mahasiswa yang belajar dari slide dan sumber terbuka. Dalam contoh Teorema Bayes, pengguna perlu mengenal peluang dasar dan peluang bersyarat. Pengajar juga dapat mengadaptasi artefak untuk latihan formatif. Alat yang diperlukan sederhana, yaitu materi, kertas, kalkulator, dan AI opsional. Fokus kami bukan mempercepat pencarian jawaban, tetapi membantu mahasiswa memeriksa alasan dan menentukan strategi belajar berikutnya."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html#sensitivitas-90.-peluang-sakit-juga-90",
+    "href": "portfolio/UAS/Slide.html#sensitivitas-90.-peluang-sakit-juga-90",
+    "title": "Portfolio KIPP-2",
+    "section": "Sensitivitas 90%. Peluang sakit juga 90%?",
+    "text": "Sensitivitas 90%. Peluang sakit juga 90%?\n\n02 / ATTENTION\n\n\n\n\n\n90%\n\nSensitivitas tes\n\n\n\n\n15,4%\n\nPeluang sakit setelah hasil positif\n\n\n\nContoh sintetis: prevalensi 1%, positif palsu 5%.\n\nHafal rumus belum tentu memahami kelompok pembanding.\n\n\nDurasi: sekitar 60 detik. Ajak audiens menebak jawaban sebelum menjelaskan. Dalam contoh sintetis dari S-L02, terdapat 10.000 orang, dengan 100 orang sakit. Sebanyak 90 orang sakit mendapat hasil positif, tetapi ada pula 495 orang sehat yang mendapat hasil positif. Jadi peluang sakit setelah hasil positif adalah 90 dibagi 585, sekitar 15,4 persen. Sensitivitas 90 persen menjawab pertanyaan yang berbeda. Contoh ini menunjukkan bagaimana seseorang dapat mengenali angka dan rumus, tetapi masih salah menentukan kelompok pembanding. Kuis yang hanya menguji hafalan berisiko tidak menemukan kesalahan tersebut."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html#tiga-artefak-satu-siklus-belajar",
+    "href": "portfolio/UAS/Slide.html#tiga-artefak-satu-siklus-belajar",
+    "title": "Portfolio KIPP-2",
+    "section": "Tiga artefak, satu siklus belajar",
+    "text": "Tiga artefak, satu siklus belajar\n\n03 / INTEREST\n\n\n\n\nK-L02 | Knowledge\nMetakognisi, belajar aktif, refleksi keyakinan.\n\n\n\nS-L02 | Skills\nEnam miskonsepsi, kuis paralel, umpan balik formatif.\n\n\n\nP-L02 | Prompts\nPertanyaan bertahap dan pemeriksaan rujukan.\n\n\n\n\nPre-test → Umpan balik → Belajar ulang → Post-test\n\n\nDurasi: sekitar 60 detik. Knowledge memberikan dasar untuk mencatat jawaban, alasan, dan keyakinan, kemudian memperbaiki strategi. Skills menyediakan prosedur untuk memetakan enam miskonsepsi Bayes serta dua set soal paralel, masing-masing enam soal, dalam konteks tes penyakit dan filter phishing. Prompts membantu mahasiswa berdialog dengan AI melalui satu pertanyaan setiap giliran, pemeriksaan terhadap rujukan, klarifikasi, dan petunjuk bertahap. Ketiga artefak dapat digunakan bersama dalam satu siklus belajar. AI tidak memberikan kunci sebelum pengguna mencoba, dan hasilnya tetap perlu diperiksa manusia."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html#ketahui-apa-yang-perlu-dipelajari-ulang",
+    "href": "portfolio/UAS/Slide.html#ketahui-apa-yang-perlu-dipelajari-ulang",
+    "title": "Portfolio KIPP-2",
+    "section": "Ketahui apa yang perlu dipelajari ulang",
+    "text": "Ketahui apa yang perlu dipelajari ulang\n\n04 / DESIRE\n\n\n\n\nLebih terarah\nFokus pada kesalahan dan alasan jawaban.\n\n\n\nLebih reflektif\nBandingkan ketepatan dengan tingkat keyakinan.\n\n\n\nLebih bertanggung jawab\nVerifikasi AI dan lindungi data pribadi.\n\n\n\n\nNilai yang ditawarkan rancangan — efektivitas belum diuji secara empiris.\n\n\nDurasi: sekitar 60 detik. Mengapa mahasiswa perlu mencoba pendekatan ini? Pertama, umpan balik membantu menentukan bagian yang perlu dipelajari ulang. Kedua, pencatatan keyakinan membantu refleksi ketika jawaban salah tetapi pengguna merasa yakin. Ketiga, soal paralel memberikan kesempatan menerapkan konsep dalam konteks berbeda. Prosedurnya juga dapat diadaptasi untuk topik lain. AI membantu proses ini, tetapi tidak menggantikan pengajar atau menjadi satu-satunya dasar penilaian. Dugaan miskonsepsi perlu diklarifikasi, dan data pribadi tidak boleh dibagikan. Semua manfaat ini merupakan nilai yang ditawarkan rancangan, bukan klaim efektivitas yang telah terbukti."
+  },
+  {
+    "objectID": "portfolio/UAS/Slide.html#uji-pemahamanmu-mulai-hari-ini",
+    "href": "portfolio/UAS/Slide.html#uji-pemahamanmu-mulai-hari-ini",
+    "title": "Portfolio KIPP-2",
+    "section": "Uji pemahamanmu mulai hari ini",
+    "text": "Uji pemahamanmu mulai hari ini\n\n05 / ACTION\n\n\n\n\n01 | Akses\nK-L02 · S-L02 · P-L02\n\n\n\n02 | Praktik\nPre-test, refleksi, belajar ulang, post-test.\n\n\n\n03 | Evaluasi\nBandingkan hasil dan berikan masukan.\n\n\n\n\nCoba sebagai latihan formatif. Bantu validasi melalui peer review dan uji pengguna.\n\n\nDurasi: sekitar 60 detik. Kami mengajak mahasiswa mengakses ketiga artefak melalui tautan yang tersedia. Mulailah dengan satu topik, pelajari konsep, kerjakan pre-test tanpa kunci, dan catat alasan serta keyakinan. Gunakan umpan balik dan prompt untuk memperbaiki pemahaman. Setelah jeda sekitar dua hari, kerjakan post-test paralel dan bandingkan skor serta pola kesalahan. Ketiga artefak masih berstatus draf dan belum memiliki bukti uji pengguna. Karena itu, kami juga mengundang rekan mahasiswa dan pengajar untuk memberikan masukan, melakukan peer review, dan berkontribusi melalui pull request. Mari menguji pemahaman, bukan sekadar hafalan."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html",
+    "href": "portfolio/UAS/Paper.html",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "",
+    "text": "Pembelajaran mandiri memerlukan kemampuan memantau pemahaman, mengenali kesalahan konsep, dan menentukan strategi perbaikan. Tim 02 mengembangkan tiga artefak yang mengintegrasikan metakognisi, penyusunan evaluasi formatif, dan pemanfaatan AI sebagai pendamping belajar. Paper ini mempromosikan ketiganya melalui kerangka TAIDA (Target, Attention, Interest, Desire, Action), dengan Teorema Bayes sebagai konteks praktik. Artefak menawarkan alur belajar reflektif yang dapat diadaptasi untuk berbagai topik. Ketiganya masih berstatus draf dan belum memiliki bukti efektivitas empiris.\nKata kunci: metakognisi, miskonsepsi, belajar aktif, evaluasi formatif, AI."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#abstrak",
+    "href": "portfolio/UAS/Paper.html#abstrak",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "",
+    "text": "Pembelajaran mandiri memerlukan kemampuan memantau pemahaman, mengenali kesalahan konsep, dan menentukan strategi perbaikan. Tim 02 mengembangkan tiga artefak yang mengintegrasikan metakognisi, penyusunan evaluasi formatif, dan pemanfaatan AI sebagai pendamping belajar. Paper ini mempromosikan ketiganya melalui kerangka TAIDA (Target, Attention, Interest, Desire, Action), dengan Teorema Bayes sebagai konteks praktik. Artefak menawarkan alur belajar reflektif yang dapat diadaptasi untuk berbagai topik. Ketiganya masih berstatus draf dan belum memiliki bukti efektivitas empiris.\nKata kunci: metakognisi, miskonsepsi, belajar aktif, evaluasi formatif, AI."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#target-mahasiswa-pembelajar-mandiri",
+    "href": "portfolio/UAS/Paper.html#target-mahasiswa-pembelajar-mandiri",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "1. Target — Mahasiswa pembelajar mandiri",
+    "text": "1. Target — Mahasiswa pembelajar mandiri\nSasaran utama ketiga artefak adalah mahasiswa yang belajar melalui materi perkuliahan dan sumber terbuka, terutama mereka yang ingin memeriksa pemahaman secara mandiri. Untuk praktik Teorema Bayes, pengguna perlu mengenal probabilitas dasar dan peluang bersyarat. Pengajar juga dapat mengadaptasi prosedur dan prompt untuk latihan formatif berisiko rendah. Dengan alat sederhana berupa materi rujukan, kertas, kalkulator, dan chatbot opsional, pendekatan ini dirancang agar mudah dicoba tanpa perangkat khusus."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#attention-hafal-rumus-belum-tentu-paham",
+    "href": "portfolio/UAS/Paper.html#attention-hafal-rumus-belum-tentu-paham",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "2. Attention — Hafal rumus belum tentu paham",
+    "text": "2. Attention — Hafal rumus belum tentu paham\nJika sensitivitas suatu tes adalah 90%, apakah peluang seseorang sakit setelah menerima hasil positif juga 90%? Dalam contoh sintetis S-L02, prevalensi penyakit sebesar 1% dan peluang positif palsu sebesar 5% menghasilkan peluang sakit setelah hasil positif sekitar 15,4%. Dari 10.000 orang, terdapat 90 hasil positif benar dan 495 hasil positif palsu. Perbedaan tersebut menunjukkan pentingnya menentukan kelompok pembanding yang tepat. Kuis yang hanya meminta rumus atau angka akhir berisiko melewatkan miskonsepsi semacam ini. Karena itu, mahasiswa membutuhkan latihan yang meminta alasan, bukan sekadar jawaban."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#interest-tiga-artefak-satu-siklus-belajar",
+    "href": "portfolio/UAS/Paper.html#interest-tiga-artefak-satu-siklus-belajar",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "3. Interest — Tiga artefak, satu siklus belajar",
+    "text": "3. Interest — Tiga artefak, satu siklus belajar\nK-L02 (Knowledge) memperkenalkan metakognisi, belajar aktif, dan uji pemahaman melalui siklus penetapan sasaran, pencatatan jawaban dan keyakinan, pemeriksaan alasan, perbaikan strategi, serta percobaan soal baru. Pendekatan ini mengacu pada pemantauan kognitif (Flavell, 1979) dan latihan mengingat aktif (Roediger & Karpicke, 2006).\nS-L02 (Skills) menerjemahkan konsep tersebut menjadi prosedur penyusunan kuis. Artefak memetakan enam miskonsepsi Bayes dan menyediakan dua set soal paralel, masing-masing enam soal, dengan konteks tes penyakit dan filter email phishing. Umpan balik mencakup aspek yang sudah tepat, letak kesalahan, dan langkah perbaikan.\nP-L02 (Prompts) menyediakan instruksi bagi AI untuk mengajukan pertanyaan satu per satu, memeriksa jawaban terhadap rujukan, meminta klarifikasi, dan memberikan petunjuk bertahap setelah pengguna mencoba. Dugaan miskonsepsi diperlakukan sebagai hipotesis yang perlu diperiksa, bukan label tetap."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#desire-belajar-lebih-terarah-dan-bertanggung-jawab",
+    "href": "portfolio/UAS/Paper.html#desire-belajar-lebih-terarah-dan-bertanggung-jawab",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "4. Desire — Belajar lebih terarah dan bertanggung jawab",
+    "text": "4. Desire — Belajar lebih terarah dan bertanggung jawab\nIntegrasi ketiga artefak menawarkan cara untuk menentukan bagian materi yang perlu dipelajari ulang berdasarkan alasan dan tingkat keyakinan, bukan hanya skor. Mahasiswa dapat menggunakan soal paralel untuk mencoba menerapkan konsep pada konteks berbeda. Prosedur S-L02 juga dapat diadaptasi untuk topik seperti turunan, standar deviasi, dan hukum Newton.\nAI berperan sebagai pendamping refleksi, bukan pengganti penalaran atau pengajar. Kunci dan umpan balik perlu diperiksa terhadap rujukan, sedangkan data pribadi dan materi tanpa izin tidak boleh dibagikan. Perubahan skor dan jumlah dugaan miskonsepsi dapat digunakan sebagai indikator evaluasi awal, tetapi tidak membuktikan penguasaan menyeluruh. Manfaat tersebut merupakan nilai yang ditawarkan oleh rancangan artefak, bukan hasil pengujian pengguna yang telah terbukti."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#action-mulai-uji-pemahamanmu",
+    "href": "portfolio/UAS/Paper.html#action-mulai-uji-pemahamanmu",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "5. Action — Mulai uji pemahamanmu",
+    "text": "5. Action — Mulai uji pemahamanmu\nMahasiswa diajak mengakses K-L02, S-L02, dan P-L02. Mulailah dengan mempelajari konsep, mengerjakan pre-test tanpa melihat kunci, mencatat alasan dan keyakinan, lalu menggunakan umpan balik dan prompt untuk belajar ulang. Setelah jeda sekitar dua hari, kerjakan post-test paralel dan bandingkan hasilnya. Pengguna dapat memberikan masukan melalui peer review dan pull request. Karena artefak masih draf, penggunaan awal diarahkan pada latihan formatif, disertai verifikasi manusia dan uji pengguna dengan persetujuan peserta."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#kesimpulan",
+    "href": "portfolio/UAS/Paper.html#kesimpulan",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "Kesimpulan",
+    "text": "Kesimpulan\nKetiga artefak menawarkan pendekatan pembelajaran yang mengutamakan pemahaman, refleksi, dan perbaikan terarah. Penggunaan awal serta evaluasi kolaboratif diperlukan untuk menyempurnakan rancangan dan menilai manfaatnya secara empiris."
+  },
+  {
+    "objectID": "portfolio/UAS/Paper.html#daftar-pustaka",
+    "href": "portfolio/UAS/Paper.html#daftar-pustaka",
+    "title": "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri",
+    "section": "Daftar pustaka",
+    "text": "Daftar pustaka\nFlavell, J. H. (1979). Metacognition and cognitive monitoring: A new area of cognitive–developmental inquiry. American Psychologist, 34(10), 906–911. https://doi.org/10.1037/0003-066X.34.10.906\nRoediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255.\nTim 02. (2026). K-L02, S-L02, dan P-L02 [Draf artefak]. KIPP Triune Academic Commons. https://github.com/ambreluee/kipp-triune-academic-commons"
   }
 ]
