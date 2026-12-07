@@ -30,3 +30,9 @@ Lihat [contoh portfolio lengkap untuk Minggu 1–15](../examples/index.qmd). Sem
 
 [Buka portfolio UAS Triune](UAS/index.qmd) untuk menautkan kontribusi, review, uji pengguna, showcase, dan refleksi individual. [Lihat contoh UAS](../examples/UAS/index.qmd). UAS dicatat terpisah dari capstone Minggu 15.
 
+## Ujian Akhir Semester (UAS)
+
+### Promosi Artefak Akademik — TAIDA
+
+- [Paper Akademik](../examples/UAS/Paper.qmd)
+- [Slide Presentasi 5 Menit](../examples/UAS/Slide.qmd)
