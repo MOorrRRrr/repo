@@ -1,0 +1,309 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  indonesian,
+  10pt,
+  a4paper,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1.65cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off,provide=*]{babel}
+\else
+\usepackage[bidi=default,shorthands=off,provide=*]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Daftar Isi}
+\else
+  \newcommand\contentsname{Daftar Isi}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Daftar Gambar}
+\else
+  \newcommand\listfigurename{Daftar Gambar}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Daftar Tabel}
+\else
+  \newcommand\listtablename{Daftar Tabel}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Gambar}
+\else
+  \newcommand\figurename{Gambar}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Tabel}
+\else
+  \newcommand\tablename{Tabel}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Daftar}
+\newcommand*\listoflistings{\listof{codelisting}{Daftar Daftar}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri},
+  pdfauthor={Tim 02},
+  pdflang={id},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam
+Pembelajaran Mandiri}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{II2100 Komunikasi Interpersonal dan Publik \textbar{} KIPP
+Triune Academic Commons}
+\author{Tim 02}
+\date{}
+\begin{document}
+\maketitle
+
+<aside class="callout callout-style-default callout-note"><div class="callout-body"><strong>Contoh fiktif untuk pembelajaran.</strong> Semua nama, dialog, data, transaksi, dan hasil paket ini ilustratif, bukan bukti lapangan atau nilai resmi. Gunakan pengalaman dan bukti sendiri dalam portfolio.</div></aside>
+
+
+\textbf{Kata kunci:} metakognisi, belajar aktif, miskonsepsi, evaluasi
+formatif, kecerdasan artifisial.
+
+\subsection{1. Target --- Mendorong pemahaman
+konseptual}\label{target-mendorong-pemahaman-konseptual}
+
+Pembelajaran mandiri sering menghasilkan rasa familier terhadap materi
+tanpa kemampuan menjelaskan alasan di balik suatu jawaban. Pada Teorema
+Bayes, mahasiswa dapat menghafal rumus tetapi tetap membalik arah
+peluang bersyarat atau menggunakan penyebut yang keliru. Kuis yang hanya
+menilai angka akhir berisiko tidak mengungkap kesalahan tersebut. Ketiga
+artefak dikembangkan untuk menggeser orientasi belajar dari sekadar
+memperoleh jawaban benar menuju kemampuan menjelaskan, mengevaluasi, dan
+menerapkan konsep pada konteks baru. Pendekatan ini berlandaskan
+pemantauan kognitif (Flavell, 1979) dan latihan mengingat secara aktif
+(Roediger \& Karpicke, 2006).
+
+\subsection{2. Audience --- Mahasiswa dan
+pengajar}\label{audience-mahasiswa-dan-pengajar}
+
+Sasaran utama artefak adalah mahasiswa yang belajar mandiri melalui
+materi perkuliahan dan sumber terbuka, khususnya mereka yang telah
+mengenal probabilitas dasar dan peluang bersyarat. Pengajar juga dapat
+mengadaptasi prosedur serta prompt untuk evaluasi formatif berisiko
+rendah. Penggunaan kertas, kalkulator, dan chatbot opsional memungkinkan
+pendekatan ini diterapkan tanpa perangkat khusus. Meskipun Teorema Bayes
+menjadi contoh utama, prosedur penyusunan latihan dapat diadaptasi untuk
+topik lain, seperti turunan, standar deviasi, dan hukum Newton.
+
+\subsection{3. Intent --- Menempatkan AI sebagai pendamping
+belajar}\label{intent-menempatkan-ai-sebagai-pendamping-belajar}
+
+Pesan utama yang ditawarkan adalah bahwa AI seharusnya membantu
+mahasiswa berpikir, bukan menggantikan proses berpikir. Mahasiswa
+didorong menjawab secara mandiri sebelum menerima petunjuk, menjelaskan
+alasan, serta mencatat tingkat keyakinan. Umpan balik kemudian digunakan
+untuk menentukan materi yang perlu dipelajari ulang. Dengan demikian,
+nilai ketiga artefak terletak pada proses refleksi dan perbaikan yang
+terarah, bukan sekadar kecepatan memperoleh jawaban.
+
+\subsection{4. Design --- Integrasi Knowledge, Skills, dan
+Prompts}\label{design-integrasi-knowledge-skills-dan-prompts}
+
+K-L02 menyediakan landasan metakognisi melalui siklus penetapan sasaran,
+pencatatan jawaban dan keyakinan, pemeriksaan alasan, perbaikan
+strategi, serta percobaan soal baru. Contoh inspeksi komponen
+memperlihatkan bahwa dari 26 komponen yang ditandai, hanya delapan yang
+cacat. Peluang cacat setelah ditandai adalah 30,77\%, bukan 80\%
+sebagaimana peluang ditandai jika cacat. Representasi frekuensi membantu
+mahasiswa memahami kelompok pembanding (Tim 02, 2026a).
+
+S-L02 menerjemahkan konsep tersebut menjadi prosedur praktis. Enam
+kategori miskonsepsi digunakan untuk merancang distraktor, soal
+interpretasi, frekuensi alami, analisis kesalahan, perubahan parameter,
+dan uraian. Dua set soal paralel, masing-masing enam soal, menggunakan
+konteks tes penyakit dan filter email phishing. Umpan balik terdiri atas
+aspek yang sudah tepat, letak kesalahan, dan langkah perbaikan.
+Perubahan skor serta jumlah miskonsepsi aktif menjadi indikator
+evaluasi. Ilustrasi dalam artefak menunjukkan cara mencatat perubahan
+skor dari 1/6 menjadi 5/6 dan miskonsepsi dari empat menjadi satu; angka
+tersebut bukan hasil pengujian nyata (Tim 02, 2026b).
+
+P-L02 melengkapi proses tersebut melalui prompt yang mengarahkan AI
+untuk mengajukan satu pertanyaan pada setiap giliran, memeriksa jawaban
+terhadap rujukan, meminta klarifikasi, dan memberikan petunjuk bertahap.
+Dugaan miskonsepsi diperlakukan sebagai hipotesis, bukan diagnosis
+tetap. Pengguna tetap perlu memverifikasi keluaran AI, menjaga privasi,
+dan menghindari penggunaan prompt sebagai satu-satunya dasar penilaian
+akademik (Tim 02, 2026c). Integrasi ketiganya menawarkan alur belajar
+yang dapat digunakan secara mandiri maupun dengan pendampingan pengajar.
+
+\subsection{5. Action --- Adopsi, evaluasi, dan
+pengembangan}\label{action-adopsi-evaluasi-dan-pengembangan}
+
+Mahasiswa diajak mengakses artefak melalui repositori KIPP Triune
+Academic Commons, mempelajari K-L02, menjalankan pre-test S-L02,
+menggunakan P-L02 untuk mengeksplorasi kesalahan, kemudian belajar ulang
+dan menjalankan post-test setelah jeda sekitar dua hari. Pengajar dan
+rekan mahasiswa dapat berkontribusi melalui peer review, uji pengguna
+dengan persetujuan peserta, serta revisi melalui pull request. Evaluasi
+perlu mencakup ketepatan jawaban, alasan, perubahan miskonsepsi, dan
+keselarasan keyakinan dengan ketepatan. Karena belum tersedia bukti uji
+pengguna, adopsi awal disarankan sebagai latihan formatif, bukan
+penilaian sumatif.
+
+\subsection{6. Kesimpulan}\label{kesimpulan}
+
+Integrasi K-L02, S-L02, dan P-L02 menawarkan pendekatan pembelajaran
+mandiri yang reflektif, terstruktur, dan berorientasi pada pemahaman.
+Ketiganya layak dieksplorasi sebagai perangkat belajar formatif dengan
+pengawasan manusia. Validasi dan pengembangan kolaboratif diperlukan
+sebelum manfaatnya dapat dinyatakan secara empiris.
+
+\subsection{Daftar pustaka}\label{daftar-pustaka}
+
+Flavell, J. H. (1979). Metacognition and cognitive monitoring. American
+Psychologist, 34(10), 906--911.
+https://doi.org/10.1037/0003-066X.34.10.906
+
+Roediger, H. L., III, \& Karpicke, J. D. (2006). Test-enhanced learning.
+Psychological Science, 17(3), 249--255.
+
+Tim 02. (2026a--c). K-L02: Metakognisi, belajar aktif, dan uji
+pemahaman; S-L02: Membuat latihan, kuis, dan umpan balik formatif;
+P-L02: Penguji pemahaman dan miskonsepsi {[}Draf artefak{]}. KIPP Triune
+Academic Commons.
+https://github.com/ambreluee/kipp-triune-academic-commons
+
+
+
+
+\end{document}

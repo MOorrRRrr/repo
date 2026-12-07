@@ -1,0 +1,204 @@
+---
+lang: id
+format:
+  revealjs:
+    theme: simple
+    width: 1280
+    height: 720
+    slide-level: 2
+    slide-number: true
+    transition: fade
+    center: false
+    footer: "Tim 02 | KIPP Triune Academic Commons"
+---
+
+<style>
+.reveal { color: #142b40; font-size: 32px; }
+.reveal h2 { color: #142b40; font-size: 1.65em; text-transform: none; }
+.reveal .tag { color: #087e83; font-weight: bold; font-size: .7em; letter-spacing: .12em; }
+.reveal .tile { background: #edf5f5; border-top: 5px solid #087e83; padding: 18px; margin: 8px; min-height: 155px; font-size: .85em; }
+.reveal .takeaway { background: #142b40; color: white; padding: 18px; margin-top: 24px; font-size: .85em; }
+.reveal .number { font-size: 2.3em; color: #087e83; font-weight: bold; }
+</style>
+
+## Dari hafalan menuju pemahaman
+
+::: {.tag}
+01 / TARGET
+:::
+
+**Untuk mahasiswa yang ingin benar-benar memahami materi.**
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.tile}
+**Mahasiswa**
+
+Belajar mandiri dari materi kuliah dan sumber terbuka.
+:::
+:::
+::: {.column width="50%"}
+::: {.tile}
+**Pengajar**
+
+Mengadaptasi latihan formatif berisiko rendah.
+:::
+:::
+::::
+
+::: {.takeaway}
+Tiga artefak Tim 02 untuk memeriksa pemahaman dan memperbaiki strategi belajar.
+:::
+
+::: {.notes}
+Durasi: sekitar 60 detik. Kami dari Tim 02 mengembangkan tiga artefak untuk mahasiswa yang belajar mandiri dan ingin mengetahui apakah mereka benar-benar memahami materi. Sasaran utama kami adalah mahasiswa yang belajar dari slide dan sumber terbuka. Dalam contoh Teorema Bayes, pengguna perlu mengenal peluang dasar dan peluang bersyarat. Pengajar juga dapat mengadaptasi artefak untuk latihan formatif. Alat yang diperlukan sederhana, yaitu materi, kertas, kalkulator, dan AI opsional. Fokus kami bukan mempercepat pencarian jawaban, tetapi membantu mahasiswa memeriksa alasan dan menentukan strategi belajar berikutnya.
+:::
+
+## Sensitivitas 90%. Peluang sakit juga 90%?
+
+::: {.tag}
+02 / ATTENTION
+:::
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.tile}
+::: {.number}
+90%
+:::
+Sensitivitas tes
+:::
+:::
+::: {.column width="50%"}
+::: {.tile}
+::: {.number}
+15,4%
+:::
+Peluang sakit setelah hasil positif
+:::
+:::
+::::
+
+Contoh sintetis: prevalensi 1%, positif palsu 5%.
+
+::: {.takeaway}
+Hafal rumus belum tentu memahami kelompok pembanding.
+:::
+
+::: {.notes}
+Durasi: sekitar 60 detik. Ajak audiens menebak jawaban sebelum menjelaskan. Dalam contoh sintetis dari S-L02, terdapat 10.000 orang, dengan 100 orang sakit. Sebanyak 90 orang sakit mendapat hasil positif, tetapi ada pula 495 orang sehat yang mendapat hasil positif. Jadi peluang sakit setelah hasil positif adalah 90 dibagi 585, sekitar 15,4 persen. Sensitivitas 90 persen menjawab pertanyaan yang berbeda. Contoh ini menunjukkan bagaimana seseorang dapat mengenali angka dan rumus, tetapi masih salah menentukan kelompok pembanding. Kuis yang hanya menguji hafalan berisiko tidak menemukan kesalahan tersebut.
+:::
+
+## Tiga artefak, satu siklus belajar
+
+::: {.tag}
+03 / INTEREST
+:::
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.tile}
+**K-L02 | Knowledge**
+
+Metakognisi, belajar aktif, refleksi keyakinan.
+:::
+:::
+::: {.column width="34%"}
+::: {.tile}
+**S-L02 | Skills**
+
+Enam miskonsepsi, kuis paralel, umpan balik formatif.
+:::
+:::
+::: {.column width="33%"}
+::: {.tile}
+**P-L02 | Prompts**
+
+Pertanyaan bertahap dan pemeriksaan rujukan.
+:::
+:::
+::::
+
+::: {.takeaway}
+Pre-test → Umpan balik → Belajar ulang → Post-test
+:::
+
+::: {.notes}
+Durasi: sekitar 60 detik. Knowledge memberikan dasar untuk mencatat jawaban, alasan, dan keyakinan, kemudian memperbaiki strategi. Skills menyediakan prosedur untuk memetakan enam miskonsepsi Bayes serta dua set soal paralel, masing-masing enam soal, dalam konteks tes penyakit dan filter phishing. Prompts membantu mahasiswa berdialog dengan AI melalui satu pertanyaan setiap giliran, pemeriksaan terhadap rujukan, klarifikasi, dan petunjuk bertahap. Ketiga artefak dapat digunakan bersama dalam satu siklus belajar. AI tidak memberikan kunci sebelum pengguna mencoba, dan hasilnya tetap perlu diperiksa manusia.
+:::
+
+## Ketahui apa yang perlu dipelajari ulang
+
+::: {.tag}
+04 / DESIRE
+:::
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.tile}
+**Lebih terarah**
+
+Fokus pada kesalahan dan alasan jawaban.
+:::
+:::
+::: {.column width="34%"}
+::: {.tile}
+**Lebih reflektif**
+
+Bandingkan ketepatan dengan tingkat keyakinan.
+:::
+:::
+::: {.column width="33%"}
+::: {.tile}
+**Lebih bertanggung jawab**
+
+Verifikasi AI dan lindungi data pribadi.
+:::
+:::
+::::
+
+::: {.takeaway}
+Nilai yang ditawarkan rancangan — efektivitas belum diuji secara empiris.
+:::
+
+::: {.notes}
+Durasi: sekitar 60 detik. Mengapa mahasiswa perlu mencoba pendekatan ini? Pertama, umpan balik membantu menentukan bagian yang perlu dipelajari ulang. Kedua, pencatatan keyakinan membantu refleksi ketika jawaban salah tetapi pengguna merasa yakin. Ketiga, soal paralel memberikan kesempatan menerapkan konsep dalam konteks berbeda. Prosedurnya juga dapat diadaptasi untuk topik lain. AI membantu proses ini, tetapi tidak menggantikan pengajar atau menjadi satu-satunya dasar penilaian. Dugaan miskonsepsi perlu diklarifikasi, dan data pribadi tidak boleh dibagikan. Semua manfaat ini merupakan nilai yang ditawarkan rancangan, bukan klaim efektivitas yang telah terbukti.
+:::
+
+## Uji pemahamanmu mulai hari ini
+
+::: {.tag}
+05 / ACTION
+:::
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.tile}
+**01 | Akses**
+
+[K-L02](https://github.com/ambreluee/kipp-triune-academic-commons/tree/tim-02/K-L02-metakognisi) · [S-L02](https://github.com/ambreluee/kipp-triune-academic-commons/tree/S-L02) · [P-L02](https://github.com/ambreluee/kipp-triune-academic-commons/tree/docs/p-l02)
+:::
+:::
+::: {.column width="34%"}
+::: {.tile}
+**02 | Praktik**
+
+Pre-test, refleksi, belajar ulang, post-test.
+:::
+:::
+::: {.column width="33%"}
+::: {.tile}
+**03 | Evaluasi**
+
+Bandingkan hasil dan berikan masukan.
+:::
+:::
+::::
+
+::: {.takeaway}
+Coba sebagai latihan formatif. Bantu validasi melalui peer review dan uji pengguna.
+:::
+
+::: {.notes}
+Durasi: sekitar 60 detik. Kami mengajak mahasiswa mengakses ketiga artefak melalui tautan yang tersedia. Mulailah dengan satu topik, pelajari konsep, kerjakan pre-test tanpa kunci, dan catat alasan serta keyakinan. Gunakan umpan balik dan prompt untuk memperbaiki pemahaman. Setelah jeda sekitar dua hari, kerjakan post-test paralel dan bandingkan skor serta pola kesalahan. Ketiga artefak masih berstatus draf dan belum memiliki bukti uji pengguna. Karena itu, kami juga mengundang rekan mahasiswa dan pengajar untuk memberikan masukan, melakukan peer review, dan berkontribusi melalui pull request. Mari menguji pemahaman, bukan sekadar hafalan.
+:::
