@@ -1,130 +1,54 @@
 ---
 title: "Lembar Kerja Week 12"
+week: 12
+status: "Draft"
+self_score: "Belum diverifikasi"
+assessor_score: "—"
 ---
 
-# LEMBAR KERJA PRAKTIS: DELIBERASI KOMUNITAS
-## Bab 12: Tetangga dan Komunitas: Bertindak Bersama di Tengah Perbedaan
+> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
 
-Mata Kuliah: Komunikasi Interpersonal dan Publik: Membangun Relasi di Era AI
+## Kompetensi target
 
----
+Memfasilitasi tindakan bersama di tengah perbedaan dengan menjaga hasil tugas dan relasi.
 
-## PENGANTAR: ILUSI KESERAGAMAN VS. MODAL SOSIAL
+## Evidence wajib
 
-Dalam kehidupan komunitas, kita sering kali terjebak dalam ilusi bahwa untuk bekerja sama, semua orang harus memiliki keyakinan batin, nilai, atau pendapat yang sama. Ketika perbedaan tajam muncul, rapat warga atau komunitas sering kali berubah menjadi arena **Debat** (saling menyerang posisi untuk mencari pemenang) yang merusak **Modal Sosial**—yaitu jaringan kepercayaan, rasa hormat, dan norma timbal balik yang menjadi perekat utama komunitas.
+Community map; Tiga frames dan lima options; Deliberation dan safeguard; Collective action dan review plan.
 
-Lembar kerja ini dirancang untuk melatih peran Anda sebagai **Fasilitator** atau **Penggerak Komunitas** yang mampu memandu proses **Deliberasi**—sebuah proses komunikasi yang berpusat pada manusia untuk memahami perspektif batin yang berbeda, memindahkan fokus dari konflik posisi ke penyelarasan kepentingan, dan menyepakati tindakan bersama yang konkret serta adil.
+## Community map
 
----
+Pengguna mengutamakan kenyamanan, operator beban kerja, pedagang akses, pengelola kelayakan fasilitas. Keluhan merupakan premis skenario.
 
-## IDENTITAS KELOMPOK
+## Tiga frames dan lima options
 
-- **Kasus/Isu Komunitas:** Bau sampah dari titik pengelolaan Saraga yang mengganggu warga sekitar, pengguna lapangan, dan pedagang kecil; perlu kesepakatan pilot penataan jadwal angkut dan kanal lapor cepat.
-- **Nama Anggota Kelompok (Peran):**
-  1. Dita (Fasilitator)
-  2. Bagas (Peran Pemangku Kepentingan A: Warga Sekitar / Lansia)
-  3. Rani (Peran Pemangku Kepentingan B: Mahasiswa Pengguna Lapangan)
-  4. Bu Sari (Peran Pemangku Kepentingan C: Pedagang Kecil Sekitar Saraga)
-  5. Pak Hendra (Peran Pemangku Kepentingan D: Pengelola Saraga / UPT Sarpras)
+Fakta skenario: keluhan bau; interpretasi: kemungkinan jadwal tidak sesuai; nilai: kesehatan, akses, keadilan. Bingkai bersama: bagaimana mengurangi gangguan tanpa memindahkan beban?
 
----
+Opsi: papan jadwal, kanal laporan, penyesuaian waktu, pemindahan titik dengan izin, atau pilot kombinasi.
 
-## FASE 1: MEMBEDAKAN LAPISAN PERBEDAAN (FAKTA, INTERPRETASI, NILAI)
+## Deliberation dan safeguard
 
-| Pemangku Kepentingan | Posisi Kaku (Tuntutan Eksplisit) | Fakta Objektif (Apa yang benar-benar terjadi/terlihat) | Interpretasi Subjektif (Apa narasi/asumsi batin mereka) | Nilai Hidup / Kebutuhan Dasar (Mengapa hal ini penting bagi mereka) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Pihak A:** Warga Sekitar (Lansia) | *"Titik sampah harus dipindah jauh dari pemukiman, kalau perlu ditutup total!"* | Bau paling menyengat tercium sore hingga malam, terutama 2–3 hari sebelum jadwal angkut. | *"Pengelola Saraga tidak peduli pada kesehatan warga; mereka hanya mementingkan fasilitas olahraga."* | Kesehatan pernapasan, ketenangan rumah, rasa dihargai sebagai warga yang lebih dulu tinggal di sana. |
-| **Pihak B:** Mahasiswa Pengguna Lapangan | *"Sampah harus diangkut sebelum jam latihan sore; jangan ganggu jadwal latihan kami."* | Latihan basket berlangsung sore hari; bau mengganggu pernapasan dan konsentrasi saat latihan. | *"Petugas lambat dan tidak disiplin; kalau perlu kami laporkan ke pihak kampus."* | Kesehatan, performa latihan, rasa keadilan dalam penggunaan fasilitas kampus. |
-| **Pihak C:** Pedagang Kecil Sekitar Saraga | *"Jangan tutup akses jalan dan jangan pindahkan lapak kami."* | Lapak dagang berjarak 10–15 meter dari titik sampah; pembeli kadang mengeluh bau dan pergi. | *"Kalau ada perubahan, kami rakyat kecil yang jadi korban; suara kami tidak pernah didengar."* | Kelangsungan usaha keluarga, rasa aman atas lapak, kesehatan lingkungan dagang. |
-| **Pihak D:** Pengelola Saraga / UPT Sarpras | *"Kami sudah mengangkut sesuai jadwal; tidak ada anggaran tambahan untuk armada baru."* | Armada hanya 1 truk kecil; jadwal angkut 2 kali seminggu; tidak ada petugas khusus pemantau bau. | *"Warga banyak menuntut tapi tidak menawarkan solusi; anggaran kami terbatas."* | Efisiensi operasional, kepatuhan pada anggaran, stabilitas layanan dan reputasi unit. |
+Berikan giliran bicara, rangkum keberatan, cek pemahaman, dan catat dissent. Warga dan pedagang boleh menolak tanpa kehilangan hak menyampaikan keluhan.
 
----
+## Collective action dan review plan
 
-## FASE 2: DETOKS BINGKAI MASALAH (REFRAMING)
+Pilot satu titik tujuh hari setelah izin; baseline tujuh hari. Dita mencatat log, operator memeriksa beban, pengelola memutuskan H8. Hentikan jika dampak berpindah. Evaluasi tugas dan relasi dipisahkan.
 
-### **Latihan Reframing Mandiri:**
+## Refleksi dan next practice
 
-1. **Bingkai Serangan Awal:** *"Pedagang kaki lima liar itu mengotori lingkungan taman dan membuat lansia tidak nyaman!"*
-   - **Reframing Kolaboratif:** *"Bagaimana kita bisa menjaga kebersihan dan ketenangan lingkungan taman untuk warga, sekaligus memastikan pedagang memiliki ruang yang layak untuk mencari nafkah?"*
+Fokus pembelajaran: memisahkan fakta, interpretasi dan nilai. Rencana latihan berikutnya: Bandingkan baseline dan pilot serta evaluasi relasi. Hasil latihan belum tersedia.
 
-2. **Bingkai Serangan Awal:** *"Anak-anak muda berisik itu merusak fasilitas taman dan mengganggu jam tidur malam!"*
-   - **Reframing Kolaboratif:** *"Bagaimana kita bisa menyediakan ruang ekspresi malam yang aman bagi anak muda, tanpa mengorbankan hak istirahat dan ketenangan malam warga sekitar?"*
+## Self-assessment
 
-### **Draf Bingkai Masalah Bersama Kelompok Anda:**
+| Dimensi | Skor usulan | Evidence dan batas penilaian |
+|---|---:|---|
+| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
+| Objective & State | — | Tujuan: Memisahkan fakta, interpretasi dan nilai. |
+| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
+| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
+| Agreement, Action & Relationship | — | Bandingkan baseline dan pilot serta evaluasi relasi. Belum ada bukti hasil tambahan. |
 
-> *"Bagaimana kita bisa mengurangi bau sampah di area Saraga agar warga sekitar dan pengguna lapangan nyaman, tanpa mengorbankan kelangsungan usaha pedagang kecil dan tetap dalam batas armada serta anggaran yang tersedia?"*
+**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
 
----
 
-## FASE 3: PANDUAN DELIBERASI FASILITATOR (MENGELOLA PROSES SECARA ETIS)
-
-1. **Ingat Aturan Emas:** Kehadiran fisik tidak sama dengan partisipasi, dan keheningan seseorang sama sekali bukan tanda persetujuan.
-2. **Intervensi Suara Sunyi:** Jika ada pihak yang mendominasi dan pihak lain terdiam, ajukan pertanyaan penyelidikan yang aman:
-   - *"Pak/Ibu [Nama Pihak yang Diam], kami ingin mendengar pandangan Anda dari sudut pandang peran Anda. Apa yang paling Anda khawatirkan jika opsi ini dijalankan?"*
-3. **Parafrasa Netral:** Ketika perdebatan mulai memanas, terjemahkan kalimat emosional menjadi kebutuhan dasar:
-   - *"Saya mendengar bahwa yang Anda butuhkan sebenarnya adalah rasa aman terhadap pendapatan keluarga Anda, benarkah demikian?"*
-
-### **Catatan Observasi Jalannya Deliberasi (Diisi oleh Fasilitator):**
-
-- *Siapa pemangku kepentingan yang paling dominan di awal?* Pak Hendra (Pengelola) dan Bagas (Mahasiswa) — keduanya sama-sama bersemangat membela posisi masing-masing; Pak Hendra defensif soal anggaran, Bagas menuntut jadwal angkut diubah.
-- *Siapa pemangku kepentingan yang paling pasif/diam?* Bu Sari (Pedagang Kecil). Ia lebih banyak menunduk dan hanya mengangguk; baru bicara setelah ditanya langsung.
-- *Bagaimana cara Anda memunculkan suara yang sunyi tersebut?*
-  Fasilitator menghentikan perdebatan dua pihak dominan, lalu bertanya langsung dan aman kepada Bu Sari: *"Bu, kami ingin mendengar dari sudut pandang pedagang. Apa yang paling Ibu khawatirkan jika jadwal angkut diubah?"* Setelah Bu Sari bicara, fasilitator memparafrasa netral: *"Jadi yang Ibu butuhkan sebenarnya bukan menolak perubahan, tetapi jaminan bahwa lapak dan akses pembeli tetap aman, benarkah?"* Bu Sari mengangguk dan mulai terbuka; ia menyebut kekhawatiran takut dipindahkan lapaknya jika protes.
-
----
-
-## FASE 4: MERANCANG KESEPAKATAN PILOT (PILOT AGREEMENT) UNTUK BELAJAR
-
-### **Formulir Desain Kesepakatan Pilot Komunitas:**
-
-1. **Nama Program Uji Coba (Pilot):**
-   Pilot Penataan Jadwal Angkut dan Kanal Lapor Cepat Titik Sampah Saraga.
-
-2. **Durasi Eksperimen (Maksimal 2-4 minggu):**
-   - Tanggal Mulai: **Senin, 16 November 2026** s/d Tanggal Selesai: **Jumat, 27 November 2026** (2 minggu).
-
-3. **Tindakan Nyata dan Pembagian Tanggung Jawab (Formula Presisi):**
-
-| Peran/Pihak | Tindakan Nyata yang Disepakati | Tenggat Waktu | Definisi Selesai & Indikator Keberhasilan |
-| :--- | :--- | :--- | :--- |
-| **Pihak A: Warga Sekitar (Lansia)** | Mencatat waktu bau tercium (pagi/siang/sore/malam) di buku catatan sederhana atau via WA grup "Saraga Bersih" setiap hari selama pilot. | Setiap hari, 16–27 November 2026, pukul 19.00 WIB. | Minimal 10 dari 12 hari ada catatan; data waktu bau terkumpul dan bisa direkap fasilitator. |
-| **Pihak B: Mahasiswa Pengguna Lapangan** | Mengisi form singkat 3 pertanyaan (bau: ya/tidak, mengganggu latihan: ya/tidak, catatan) setiap selesai latihan selama pilot. | Setiap hari latihan, 16–27 November 2026. | Minimal 8 dari 10 sesi latihan ada form terisi; rekap dikirim ke fasilitator. |
-| **Pihak C: Pedagang Kecil** | Memberi tanda stiker di lapak (hijau = tidak bau, kuning = agak bau, merah = sangat bau) setiap hari, dan melapor via WA jika merah. | Setiap hari, 16–27 November 2026, pukul 17.00 WIB. | Stiker terpasang dan terisi minimal 10 hari; laporan "merah" tercatat jika ada. |
-| **Pihak D: Pengelola Saraga** | Menyesuaikan jadwal angkut menjadi 3 kali seminggu selama pilot, memasang papan jadwal di titik sampah, dan menunjuk Pak Yanto sebagai penanggung jawab penerima laporan. | Mulai Senin, 16 November 2026; evaluasi Jumat, 27 November 2026. | Jadwal angkut 3x/minggu berjalan; papan terpasang; nama penanggung jawab tertulis dan diumumkan di grup WA. |
-
-4. **Perlindungan Risiko (Batas Toleransi Dampak Buruk):**
-   - *Apa risiko terbesar yang dikhawatirkan warga selama uji coba ini?*
-     Warga khawatir bau justru makin parah jika jadwal 3x/minggu tidak konsisten, dan pedagang khawatir akses jalan ke lapak ditutup selama penataan.
-   - *Apa tindakan darurat (tombol darurat) jika batas toleransi risiko tersebut terlewati di tengah jalan?*
-     Jika laporan "merah" muncul 2 hari berturut-turut, pengelola wajib melakukan angkut tambahan dalam 1x24 jam di luar jadwal. Jika akses pedagang terganggu, pilot dihentikan sementara dan dievaluasi darurat dalam 2 hari.
-
-5. **Jadwal Evaluasi Bersama (Kapan semua pihak akan duduk kembali untuk meninjau data hasil uji coba?):**
-   - Hari/Tanggal: **Jumat, 27 November 2026** — Waktu & Tempat: **pukul 15.00 WIB, Aula Saraga**.
-
----
-
-## FASE 5: EVALUASI JALUR GANDA (DUAL-TRACK EVALUATION)
-
-### **1. JALUR TUGAS (Task Outcome): Skor Mandiri (1 - 5)**
-
-Apakah kesepakatan pilot yang dirancang realistis, terukur, adil, dan mampu mengatasi akar masalah bersama?
-
-- [x] **Skor: 4 / 5**
-- *Justifikasi Bukti:* Pilot 2 minggu dengan jadwal angkut 3x/minggu dan kanal lapor cepat cukup realistis karena masih dalam batas 1 truk yang tersedia. Indikator keberhasilan terukur (jumlah hari catatan, form terisi, stiker terpasang). Skor belum 5 karena pilot hanya menguji frekuensi angkut, belum menguji solusi struktural seperti penambahan armada atau relokasi titik — yang memang di luar kewenangan kelompok.
-
-### **2. JALUR RELASI (Relationship Outcome): Skor Mandiri (1 - 5)**
-
-Apakah selama proses negosiasi, rasa hormat, kenyamanan emosional, kebebasan memilih, dan martabat batin masing-masing pihak tetap terjaga dengan utuh? Apakah mereka siap bekerja sama kembali di masa depan?
-
-- [x] **Skor: 4 / 5**
-- *Justifikasi Bukti:* Semua pihak diberi ruang bicara, termasuk Bu Sari yang awalnya diam. Pak Hendra tidak dipojokkan soal anggaran; ia justru diminta menetapkan batas yang realistis. Namun skor belum 5 karena sempat ada ketegangan awal antara Bagas dan Pak Hendra yang membuat suasana memanas sekitar 2–3 menit; fasilitator berhasil meredakan dengan parafrasa netral, tetapi ketegangan itu tetap meninggalkan sedikit rasa hati-hati di antara keduanya.
-
----
-
-### **Pernyataan Penggunaan AI secara Bertanggung Jawab (AI Transparency Statement)**
-
-- *Apakah kelompok Anda menggunakan AI dalam persiapan lembar kerja ini?* **[Ya]**
-- *Jika Ya, apa peran AI dalam membantu kelompok Anda? (Contoh: Menyarankan alternatif kalimat reframing kolaboratif)*
-  AI digunakan untuk membantu menyusun alternatif kalimat reframing kolaboratif dari dua bingkai serangan awal, merapikan struktur tabel pemetaan pemangku kepentingan, dan menyarankan format kanal lapor cepat yang sederhana (stiker warna + WA grup) agar mudah dijalankan tanpa biaya.
-- *Bagian mana dari saran AI yang akhirnya Anda tolak atau sunting karena tidak sesuai dengan konteks kemanusiaan riil kelompok Anda?*
-  AI sempat menyarankan solusi "pemindahan permanen titik sampah ke lokasi lain" dan "pembuatan aplikasi pelaporan digital". Keduanya kami tolak karena tidak realistis dengan anggaran UPT dan justru berisiko menimbulkan konflik baru dengan warga di lokasi tujuan. Kami sunting menjadi pilot jadwal angkut dan kanal lapor manual/WA yang sesuai dengan kapasitas nyata Pak Yanto dan kebiasaan warga.
+**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.

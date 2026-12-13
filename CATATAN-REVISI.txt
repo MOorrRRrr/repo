@@ -1,0 +1,1 @@
+Benchmark: kipp-students-main/portfolio. Week 06–15 yang direvisi diringkas mengikuti heading benchmark; Week 02, UTS dan slide mempertahankan isi revisi sebelumnya; paper diselaraskan heading. Tidak ada hasil uji atau skor baru. Quarto render belum diuji. Empat template UAS tidak diubah.

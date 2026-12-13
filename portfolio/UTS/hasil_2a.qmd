@@ -129,3 +129,16 @@ Tujuan menjaga hubungan persahabatan dan menyepakati redistribusi beban kerja te
 | Refleksi dan lesson learned | 4 | U005 | Refleksi sangat matang mengenai kepemimpinan empatik dalam kerja tim. |
 
 *Catatan penilaian:* Total skor = 24 / 24 × 100 = 100. Skor usulan AI untuk moderasi dosen.
+
+
+# Replay perbaikan (rancangan pasca-asesmen)
+
+Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
+
+Cecilia: “Elsa, bagian mana yang paling berat? Aku usul kamu menyelesaikan isi bagianmu H-30, aku menangani format H-24. Apakah pembagian ini realistis?” Elsa (respons hipotetis): “Aku perlu contoh format.” Cecilia: “Aku kirim contoh dalam satu jam; kita cek satu paragraf H-36. Kalau masih berat, kita sepakati ulang bersama tim, bukan diam-diam memindahkan tugas.” Bukti penyelesaian yang diperlukan: persetujuan tertulis dan tautan dokumen pada H-24.
+
+**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
+
+## Verifikasi replay
+
+Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.

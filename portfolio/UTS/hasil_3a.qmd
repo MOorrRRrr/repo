@@ -190,3 +190,16 @@ Tujuan menawarkan solusi TI/AI dan mencapai kesepakatan uji coba konkret tercapa
 2. **Waktu & Dukungan:** Pendampingan intensif selama masa transisi uji coba.
 3. **Indikator:** Staf mahir melakukan *takeover* percakapan dan tidak ada pesanan tercecer.
 4. **Batas bukti:** Simulasi berbasis teks interaktif.
+
+
+# Replay perbaikan (rancangan pasca-asesmen)
+
+Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
+
+Cecilia: “Elsa, apakah menjaga sentuhan personal lebih penting daripada kecepatan? Kita batasi pilot tujuh hari pada FAQ yang disetujui; keluhan dan pesanan dialihkan ke manusia. Sebelum pilot, catat waktu respons dan kesalahan selama tujuh hari. Kita sepakati target bersama: tidak ada pesanan hilang, seluruh keluhan dialihkan, dan waktu respons tidak lebih buruk.” Elsa (hipotetis): “Saya ingin bisa menghentikan sistem.” Cecilia: “Tentu, staf berwenang menghentikan dan kembali manual; review hari kedelapan sebelum perluasan.”
+
+**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
+
+## Verifikasi replay
+
+Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.

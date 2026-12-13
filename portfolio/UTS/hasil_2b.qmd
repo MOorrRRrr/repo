@@ -191,3 +191,16 @@ Tujuan menjaga hubungan persahabatan sekaligus menyepakati tanggung jawab penger
 2. **Waktu & Dukungan:** Dijalankan secara intensif pada H-24 melalui pendampingan langsung/daring.
 3. **Indikator:** Subtugas Budi selesai sesuai standar tertulis dan tepat waktu.
 4. **Batas bukti:** Simulasi berbasis teks.
+
+
+# Replay perbaikan (rancangan pasca-asesmen)
+
+Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
+
+Cecilia: “Budi, mari tulis subtugas, estimasi dan PIC. Kamu menyusun analisis H-30, aku menyiapkan contoh dan memeriksa format H-24. Kita uji satu bagian bersama H-36 memakai checklist isi, sumber dan format.” Budi (hipotetis): “Kalau contoh tidak sesuai?” Cecilia: “Kita koreksi contoh, ulangi satu bagian, lalu kamu konfirmasi bisa mengerjakan mandiri. Jika belum, redistribusi dengan persetujuan tim.” Penyelesaian baru dinyatakan setelah dokumen dan checklist diperiksa.
+
+**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
+
+## Verifikasi replay
+
+Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.

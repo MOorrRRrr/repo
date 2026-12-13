@@ -34,7 +34,7 @@ format:
 ::: {.tile}
 **Mahasiswa**
 
-Belajar mandiri dari materi kuliah dan sumber terbuka.
+Sudah belajar peluang bersyarat, tetapi belum yakin membedakan sensitivitas dan posterior.
 :::
 :::
 ::: {.column width="50%"}
@@ -47,7 +47,7 @@ Mengadaptasi latihan formatif berisiko rendah.
 ::::
 
 ::: {.takeaway}
-Tiga artefak Tim 02 untuk memeriksa pemahaman dan memperbaiki strategi belajar.
+Target: mulai pre-test dan jelaskan satu kesalahan kelompok pembanding.
 :::
 
 ::: {.notes}
@@ -120,7 +120,7 @@ Pertanyaan bertahap dan pemeriksaan rujukan.
 ::::
 
 ::: {.takeaway}
-Pre-test → Umpan balik → Belajar ulang → Post-test
+Jawab 90%? → Cek penyebut 585 → Belajar ulang → Coba konteks phishing
 :::
 
 ::: {.notes}
@@ -138,14 +138,14 @@ Durasi: sekitar 60 detik. Knowledge memberikan dasar untuk mencatat jawaban, ala
 ::: {.tile}
 **Lebih terarah**
 
-Fokus pada kesalahan dan alasan jawaban.
+Dari jawaban 90% ke alasan 90/585.
 :::
 :::
 ::: {.column width="34%"}
 ::: {.tile}
 **Lebih reflektif**
 
-Bandingkan ketepatan dengan tingkat keyakinan.
+Temukan jawaban salah dengan keyakinan tinggi.
 :::
 :::
 ::: {.column width="33%"}
@@ -183,14 +183,14 @@ Durasi: sekitar 60 detik. Mengapa mahasiswa perlu mencoba pendekatan ini? Pertam
 ::: {.tile}
 **02 | Praktik**
 
-Pre-test, refleksi, belajar ulang, post-test.
+Hari 1: 6 soal, alasan, keyakinan. Hari 3: 6 soal paralel.
 :::
 :::
 ::: {.column width="33%"}
 ::: {.tile}
 **03 | Evaluasi**
 
-Bandingkan hasil dan berikan masukan.
+Catat skor /6, pola kesalahan, dan satu masukan via PR.
 :::
 :::
 ::::
@@ -202,3 +202,6 @@ Coba sebagai latihan formatif. Bantu validasi melalui peer review dan uji penggu
 ::: {.notes}
 Durasi: sekitar 60 detik. Kami mengajak mahasiswa mengakses ketiga artefak melalui tautan yang tersedia. Mulailah dengan satu topik, pelajari konsep, kerjakan pre-test tanpa kunci, dan catat alasan serta keyakinan. Gunakan umpan balik dan prompt untuk memperbaiki pemahaman. Setelah jeda sekitar dua hari, kerjakan post-test paralel dan bandingkan skor serta pola kesalahan. Ketiga artefak masih berstatus draf dan belum memiliki bukti uji pengguna. Karena itu, kami juga mengundang rekan mahasiswa dan pengajar untuk memberikan masukan, melakukan peer review, dan berkontribusi melalui pull request. Mari menguji pemahaman, bukan sekadar hafalan.
 :::
+
+
+<!-- Revisi berbantuan AI; hasil uji belum tersedia. -->

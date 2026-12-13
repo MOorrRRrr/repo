@@ -2,11 +2,16 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "—"
+self_score: "Belum diverifikasi"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
+
+::: {.callout-note title="Konteks dan batas evidence"}
+Kasus IBCC mengikuti pengalaman yang ditulis pada tugas asli. Rencana latihan tambahan belum dilaksanakan.
+:::
+
 
 ## Kompetensi target
 
@@ -131,4 +136,25 @@ Ternyata saat saya menyuarakan evaluasi secara jujur dan asertif, rekan tim mere
 [Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+
+## Analisis komunikasi dan adaptasi
+
+Pada episode IBCC, fakta bahwa saya berhenti mencari kosakata tidak sama dengan kesimpulan bahwa saya tidak layak tampil. Narasi alternatif perlu diuji: keterbatasan persiapan mungkin berpengaruh, tetapi tidak membuktikan ketidakmampuan permanen. Ketika muncul dorongan diam, respons pengganti yang saya rancang ialah menyebut kendala tanpa menyalahkan: “Durasi kita melewati batas; boleh kita ukur ulang tiap bagian?” Internal agreement berikutnya: usulkan skrip H-7, latihan tanpa teks H-3, dan catat durasi setiap anggota. Ukuran keberhasilan usulan: semua bagian selesai dalam batas waktu lomba dan setiap anggota menyetujui alokasi. Screenshot di atas merupakan bukti tindakan evaluasi yang dilaporkan, bukan bukti bahwa latihan berikutnya telah berhasil.
+
+**Deklarasi revisi:** AI membantu menyusun analisis dan rancangan respons; mahasiswa perlu memeriksa dan menyetujui isi sebelum pengumpulan.
+
+## Refleksi dan next practice
+
+Fokus pembelajaran: membedakan fakta dari penilaian diri. Rencana latihan berikutnya: Catat durasi dan jeda latihan; minta masukan rekan. Hasil latihan belum tersedia.
+
+## Self-assessment
+
+| Dimensi | Skor usulan | Evidence dan batas penilaian |
+|---|---:|---|
+| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
+| Objective & State | — | Tujuan: Membedakan fakta dari penilaian diri. |
+| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
+| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
+| Agreement, Action & Relationship | — | Catat durasi dan jeda latihan; minta masukan rekan. Belum ada bukti hasil tambahan. |
+
+**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
