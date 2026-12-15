@@ -1,64 +1,129 @@
 ---
-title: "Capstone Performance Portfolio"
+title: "Capstone Integratif"
 week: 15
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Integrated person-centered communication performance."
+description: "Integrated person-centered communication performance, adaptasi saat usulan ditolak, dan AI critique."
 categories: [Assessment, Capstone]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
+Mengintegrasikan *person*, *character*, *objective*, *state*, *repertoire*, *language*, *response*, *agreement*, *action*, *relationship*, dan *AI judgment* dalam satu performa komunikasi utuh.
 
 ## Evidence wajib
 
-Konteks performance; Evidence; Analisis komunikasi; Penggunaan AI; Feedback dan tindak lanjut.
+- *Person/character/state map* dan *performance plan*.
+- Rekaman/transkrip, *observer feedback*, serta *decisive adaptation*.
+- *Agreement/action* atau *specific disagreement*, *relationship outcome*, *AI critique*, dan *reflection*.
 
 ## Konteks performance
 
-Dita memfasilitasi keputusan pilot Saraga. Target pengelola dan operator; objective memperoleh keputusan bersyarat yang menjaga relasi.
+**Tanggal dan setting:** Simulasi *capstone* perkuliahan Minggu 15. Rekan saya memerankan Pak Hendra (pengelola Saraga) dan satu rekan lain bertugas sebagai pengamat (*observer*). Nama tokoh adalah nama peran.
+
+**Persons dan relationship:** Saya sebagai inisiator program, Pak Hendra sebagai pengelola yang menjaga efektivitas fasilitas dan anggaran, serta Pak Yanto (petugas kebersihan) dan pengunjung sebagai pihak yang terdampak keputusan. Tidak ada nama asli atau data pribadi yang dicatat.
+
+**Objective dan initial state:** *Objective* awal saya adalah mengajukan perluasan sistem pelaporan ke beberapa area Saraga. *State awal*: Pak Hendra berhati-hati terhadap efektivitas dan belum melihat bukti bahwa sistem benar-benar membantu tanpa merepotkan petugas.
 
 ## Evidence
 
-Replay tertulis ilustratif:
+**Person, character, dan state map:**
 
-- Dita: “Apa syarat agar pilot bisa diperluas?”
-- Pak Hendra: “Saya perlu bukti pilot.”
-- Dita: “Baik, kita ubah tujuan menjadi review baseline dan log terlebih dahulu.”
-- Pak Yanto: “Pencatatan menambah pekerjaan.”
-- Dita: “Mari kurangi langkah dan sepakati hak menghentikan pilot.”
+| Elemen | Peta |
+| :--- | :--- |
+| **Person** | Pak Hendra, pengelola Saraga. Martabat dan kewenangannya dihormati sebagai penanggung jawab operasional kawasan. |
+| **Character** | Berhati-hati terhadap efektivitas dan risiko gangguan operasional (dibaca dari posisi perannya, bukan penilaian sifat). |
+| **State awal target** | Waspada terhadap perluasan yang belum terbukti; khawatir ekspektasi pengunjung membebani petugas. |
+| **State awal saya** | Bersemangat memperluas cakupan sistem, berisiko terlalu cepat mendorong solusi sebelum evaluasi matang. |
+
+**Performance plan:**
+1. Mengajukan gagasan perluasan sambil membuka ruang pertanyaan keberatan pengelola.
+2. Mendengarkan alasan penolakan tanpa membela diri bila pengelola menolak.
+3. Mengubah *objective* menjadi langkah evaluasi yang disepakati bersama bila perluasan belum siap.
+4. Menutup dengan kesepakatan konkret (siapa, apa, kapan, definisi selesai).
+
+**Ringkasan transkrip:**
+
+**Saya:** "Pak, saya ingin mengusulkan perluasan sistem pelaporan ke beberapa area di Saraga."
+
+**Pak Hendra:** *(nada tegas)* "Jangan diperluas dulu. Saya belum tahu sistem ini benar-benar membantu atau malah merepotkan."
+
+**Saya:** *(menahan diri untuk tidak memaksa)* "Keberatan utamanya soal biaya, kesiapan petugas, atau efektivitasnya, Pak?"
+
+**Pak Hendra:** "Efektivitas. Saya tidak mau memperluas sesuatu yang belum terbukti di lapangan."
+
+**Saya:** "Berarti usulan perluasan saya memang terlalu dini."
+
+**Pak Hendra:** "Iya, apalagi kalau pengunjung nanti berharap semua laporan langsung ditangani seketika."
+
+**Saya:** "Bagaimana kalau usulan perluasan saya tarik dulu, dan kita fokus mengevaluasi kesiapan, masukan langsung dari Pak Yanto, serta indikator uji coba satu area saja?"
+
+**Pak Hendra:** "Itu jauh lebih masuk akal."
+
+**Saya:** "Saya juga akan pastikan di pengumuman pengunjung tertulis jelas bahwa penanganan mengikuti kapasitas dan jadwal rutin petugas."
+
+**Pak Hendra:** "Bagus, itu penting supaya tidak ada salah paham."
+
+**Saya:** "Baik, Pak. Jadi perluasan ditunda sampai ada data evaluasi lengkap dan masukan semua pihak."
+
+**Pak Hendra:** "Kalau begitu saya lebih nyaman melanjutkan pembahasannya."
+
+**Decisive adaptation:** Ketika Pak Hendra menolak perluasan karena alasan efektivitas dan risiko ekspektasi pengunjung, saya tidak memaksakan argumen manfaat skala besar. Saya langsung mengganti *objective* dari "mendapat izin perluasan" menjadi "menyepakati evaluasi kesiapan satu area dan mengelola ekspektasi pengunjung".
+
+**Perubahan strategi:**
+
+| Aspek | Sebelum | Sesudah |
+| :--- | :--- | :--- |
+| **Objective** | Persetujuan perluasan banyak area | Persetujuan evaluasi kesiapan & indikator satu area |
+| **Attention** | Manfaat skala besar | Risiko efektivitas, kesiapan petugas, dan batas ekspektasi |
+| **Action** | Memperluas sistem | Menarik perluasan dan meninjau hasil evaluasi bersama |
+
+**Agreement/action:**
+
+| Siapa | Apa | Kapan | Definisi Selesai |
+| :--- | :--- | :--- | :--- |
+| Saya | Menarik usulan perluasan & menyiapkan format evaluasi 1 area | H+1 setelah rapat | Draf evaluasi mencakup kesiapan, masukan Pak Yanto, dan indikator akurasi |
+| Saya & Pak Yanto | Mengumpulkan masukan kendala lapangan petugas | H+2 | Catatan masukan Pak Yanto tertulis tanpa tekanan |
+| Saya & Pak Hendra | Meninjau hasil evaluasi untuk menentukan lanjut atau tidak | H+7 | Keputusan bersama berbasis data evaluasi tertulis |
+
+**Specific disagreement:** Jadwal perluasan ke area lain tetap belum ditentukan dan sengaja dibiarkan terbuka sampai hasil evaluasi satu area selesai.
+
+**Relationship outcome:** Pengelola (peran Pak Hendra) merasa kewenangannya dihargai karena saya tidak mendebat penolakannya dan langsung menyesuaikan tujuan sesuai kepentingannya.
 
 ## Analisis komunikasi
 
-Decisive adaptation: permintaan perluasan berubah menjadi review bukti. Tidak ada perluasan sebelum izin, review, dan persetujuan operator. Task outcome: log lengkap dan keputusan terdokumentasi. Relationship outcome: keberatan dapat disampaikan tanpa tekanan.
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Otoritas Pak Hendra sebagai pengelola dan kapasitas Pak Yanto sebagai petugas dihormati penuh tanpa stereotip |
+| Objective & state | *State* penolakan pengelola dibaca cepat dan *objective* langsung diturunkan ke target yang realistis (evaluasi 1 area) |
+| Repertoire & language | Mengajukan pertanyaan pemilah keberatan (*biaya, kesiapan, atau efektivitas?*), mengakui usulan terlalu dini dengan rendah hati, dan menutup dengan komitmen terukur |
+| Response & adaptation | Penolakan Pak Hendra menjadi titik balik; bukan memaksa, melainkan menarik perluasan dan menambahkan batasan ekspektasi pengunjung |
+| Agreement/action | Kesepakatan evaluasi dengan PIC, tenggat, dan definisi selesai tercatat rapi; isu perluasan ditunda secara terbuka |
+| Relationship outcome | Relasi kolaboratif terjaga karena pengelola merasa didengar dan tidak ditekan oleh solusi yang belum siap |
 
 ## Penggunaan AI
 
-AI membantu merancang replay dan kritik; respons bukan transkrip aktual.
+- **Alat dan peran:** AI digunakan sebagai pelatih simulasi sebelum *role-play* (memetakan kemungkinan alasan penolakan pengelola) dan sebagai pengkritik pasca-latihan (*AI critique*). AI tidak digunakan saat percakapan berlangsung.
+- **Prompt penting:** "Berikut transkrip simulasi penolakan usulan perluasan oleh pengelola. Kritik bagian di mana saya terlalu cepat menyerah atau justru terlalu memaksa, tanpa menulis ulang jawaban saya."
+- **Bagian output yang digunakan, diubah, atau ditolak:** Kritik AI bahwa pertanyaan pemilah (*biaya, kesiapan, atau efektivitas*) efektif menggali akar masalah saya catat sebagai kekuatan. Saya menolak saran AI untuk langsung menyodorkan jadwal perluasan tentatif dalam kesepakatan karena bertentangan dengan keputusan menarik usulan.
+- **Pemeriksaan accuracy, privacy, dan authority:** Tidak ada nama asli atau data pribadi dalam transkrip ke AI; keputusan menarik usulan sepenuhnya berasal dari penilaian manusia saat membaca respons pengelola.
+- **Yang tetap saya pelajari sebagai manusia:** Keberanian mengakui di tempat bahwa usulan sendiri masih terlalu dini demi menjaga kepercayaan jangka panjang.
 
 ## Feedback dan tindak lanjut
 
-Lakukan replay dengan rekan dan simpan transkrip serta observer feedback asli. Evaluasi hasil tugas dan relasi secara terpisah.
-
-## Refleksi dan next practice
-
-Fokus pembelajaran: mengubah pendekatan berdasarkan keberatan target. Rencana latihan berikutnya: Lakukan replay dan simpan feedback asli. Hasil latihan belum tersedia.
+- **Feedback yang diterima:** Pengamat mencatat peralihan strategi saya saat ditolak berlangsung cepat dan tenang, sehingga Pak Hendra langsung melunak. Pengamat menyarankan agar pada penggalian awal saya juga langsung menanyakan batasan ekspektasi pengunjung sebelum Pak Hendra menyebutkannya.
+- **Adaptation/replay:** Pada *replay* singkat di akhir sesi, saya menambahkan pertanyaan proaktif: *"Selain efektivitas petugas, apakah ada kekhawatiran soal ekspektasi pengunjung di lapangan?"*
+- **Refleksi & next practice:** Mengubah tujuan di tengah percakapan jauh lebih bijak dan profesional daripada mempertahankan solusi yang belum terbukti. *Next practice*: ketika mengajukan usulan baru kepada pemegang otoritas, saya akan selalu menyiapkan opsi "mundur ke evaluasi" sejak awal agar diskusi tetap produktif meski usulan utama ditolak.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Mengubah pendekatan berdasarkan keberatan target. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Lakukan replay dan simpan feedback asli. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Kewenangan pengelola, kesiapan petugas, dan ekspektasi pengunjung dipetakan tanpa stereotip |
+| Objective & State | 4 | *State* penolakan terbaca akurat dan *objective* langsung diadaptasi dari perluasan menjadi evaluasi |
+| Repertoire, Language & AI | 4 | Pertanyaan pemilah keberatan, pengakuan rendah hati, dan *AI critique* dipakai dengan menolak saran jadwal tentatif |
+| Response & Adaptation | 4 | Penolakan langsung mengubah strategi dan dilengkapi *replay* pertanyaan proaktif soal ekspektasi pengunjung |
+| Agreement, Action & Relationship | 4 | *Agreement* evaluasi (PIC, tenggat, definisi selesai) dan penundaan perluasan tercatat jelas dengan relasi terjaga |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

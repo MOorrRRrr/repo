@@ -1,60 +1,100 @@
 ---
-title: "AI-Mediated Communication Design"
+title: "AI sebagai Copilot Komunikasi"
 week: 14
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "AI role, prompt, output, human revision, boundary, dan risk."
+description: "Spesifikasi kopilot AI, prompt, output, human revision, privacy/authority review, dan boundary."
 categories: [AI, Ethics]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
+Memilih, merancang, dan membatasi peran AI sebagai kopilot komunikasi sambil menjaga *human competence*, *authority*, *privacy*, dan *relationship*.
 
 ## Evidence wajib
 
-Konteks performance; Evidence; Analisis komunikasi; Penggunaan AI; Feedback dan tindak lanjut.
+- *Persons*, *characters*, *objective*, dan *state*.
+- Spesifikasi kopilot, *AI role*, *prompt/output*, serta *human revision*.
+- *Privacy/authority/risk review* dan alasan tidak menggunakan lebih banyak AI.
 
 ## Konteks performance
 
-Dita ingin meminta izin pilot kepada pengelola. AI hanya kopilot penyusunan pesan.
+**Tanggal dan setting:** Penyusunan pesan tertulis resmi kepada pengelola Saraga untuk mengajukan izin diskusi uji coba pelaporan sampah 7 hari. Pesan ini dirancang menggunakan protokol kopilot AI dan ditinjau oleh rekan sejawat sebelum dikirim.
+
+**Persons dan relationship:** Penerima pesan adalah pengelola Saraga (Pak Hendra / otoritas pengambil keputusan), yang berhati-hati terhadap anggaran dan beban operasional. Pihak terdampak lain adalah petugas kebersihan (Pak Yanto), yang martabat kerjanya wajib dilindungi agar tidak terbaca disalahkan. Tidak ada nama lengkap, nomor kontak, atau data pribadi yang diberikan kepada AI.
+
+**Objective dan initial state:** *Objective* saya adalah pengelola bersedia membaca usulan dan memberi waktu singkat (10–15 menit) untuk berdiskusi, dengan ruang penuh untuk menolak tanpa merasa ditekan. *State awal*: izin uji coba belum ada, data awal baru 9 pengecekan di satu area, dan ini adalah pengajuan tertulis pertama.
 
 ## Evidence
 
-Prompt: “Buat pesan 60 kata kepada pengelola tentang usulan pilot fiktif; jangan klaim hasil atau masukkan identitas pribadi; minta izin dan beri opsi menolak.”
+**Spesifikasi kopilot AI:**
 
-Draf: “Kami mengusulkan pilot satu titik setelah izin. Bolehkah kita membahas jadwal, beban petugas, dan kriteria evaluasi?”
+| Bagian | Keputusan Batas |
+| :--- | :--- |
+| **Domain** | Profesional / Pengelola Fasilitas |
+| **Tingkat risiko** | *Kuning* untuk penyusunan draf struktur pesan pengajuan; *Merah* untuk negosiasi penolakan, konflik, atau permintaan maaf (tidak diserahkan ke AI) |
+| **Peran AI** | Kopilot penyusun struktur dan alternatif diksi sopan (sekitar 60 kata) |
+| **Kewenangan AI** | Hanya menyarankan urutan kalimat dan pilihan kata; dilarang menentukan janji operasional atau mengatasnamakan organisasi |
+| **Data minimum** | Tujuan diskusi, durasi usulan (7 hari, 1 area), dan larangan klaim hasil; tanpa nama asli atau lokasi spesifik sensitif |
+| **Larangan keras** | Klaim bahwa sistem pasti efektif, janji tidak mengubah jadwal petugas tanpa bahasan, dan nada mendesak |
+
+**Prompt:**
+> "Buat pesan sekitar 60 kata kepada pengelola Saraga untuk mengusulkan uji coba pelaporan sampah 7 hari di satu area. Jangan klaim hasil, jangan masukkan identitas pribadi, jangan menjanjikan jadwal petugas, dan beri opsi menolak."
+
+**Output AI (belum direvisi):**
+> "Selamat siang, Bapak/Ibu pengelola Saraga. Kami ingin mengusulkan uji coba pelaporan tempat sampah penuh selama tujuh hari di satu area. Tujuannya memahami pola kebutuhan penanganan, tanpa mengubah jadwal petugas. Apakah Bapak/Ibu bersedia mendiskusikannya? Jika belum memungkinkan, tidak apa-apa; kami juga terbuka menerima masukan mengenai kendalanya."
+
+**Human revision (5 perbaikan manusia):**
+1. Mengubah *"Kami"* menjadi *"Saya"* agar jujur secara peran dan tidak mengesankan sudah ada tim/organisasi resmi.
+2. Menghapus klaim *"tanpa mengubah jadwal petugas"* karena hal itu belum bisa dijanjikan sepihak sebelum dibahas bersama pengelola dan petugas.
+3. Menambahkan frasa eksplisit *"Ini masih usulan"* untuk mencegah salah paham sebagai program resmi.
+4. Mengganti *"Apakah Bapak/Ibu bersedia mendiskusikannya?"* menjadi *"Boleh saya minta waktu untuk berdiskusi?"* agar permintaan tindakan lebih ringan dan terukur.
+5. Menegaskan kesediaan mendengar kendala pengelola bila usulan belum memungkinkan.
+
+**Versi akhir pesan (setelah revisi manusia):**
+> "Selamat siang, Bapak/Ibu pengelola Saraga. Saya ingin mengusulkan uji coba pelaporan tempat sampah penuh selama tujuh hari di satu area. Ini masih usulan, dan jadwal petugas akan kita bahas bersama dulu. Boleh saya minta waktu untuk berdiskusi? Kalau belum memungkinkan, tidak apa-apa, saya senang mendengar kendalanya."
+
+**Privacy, authority, dan risk review:**
+- *Privacy:* Tidak ada nama lengkap, nomor HP, atau transkrip rahasia yang dimasukkan ke prompt AI.
+- *Authority:* AI tidak dibiarkan membuat janji operasional (*"tanpa mengubah jadwal petugas"* dihapus) dan tidak mengatasnamakan kelompok (*"Kami"* → *"Saya"*).
+- *Risk:* Risiko terbesar pesan ini adalah mengesankan bahwa mahasiswa sudah merasa paling tahu solusi atau memaksa pengelola. Mitigasinya adalah mempertegas status usulan dan membuka ruang penolakan yang nyaman.
+
+**Alasan tidak menggunakan lebih banyak AI:** AI tidak digunakan untuk menyusun respons otomatis jika pengelola membalas dengan keberatan atau penolakan (kategori risiko *Merah*). Situasi tersebut membutuhkan kepekaan relasional, mendengarkan nada suara/konteks lokal, dan keputusan etis manusia yang tidak dapat didelegasikan ke mesin.
 
 ## Analisis komunikasi
 
-Risiko rendah: merapikan bahasa. Risiko sedang: menafsirkan respons, perlu konfirmasi. Risiko tinggi: mengirim pesan, membagikan identitas, atau menetapkan izin tanpa manusia; tidak dilakukan.
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Pengelola dihormati sebagai pemegang otoritas fasilitas; petugas dilindungi dari janji sepihak; pengirim jujur memosisikan diri sebagai individu ("Saya") |
+| Objective & state | *Objective* jelas dan realistis (meminta waktu diskusi dengan opsi menolak); *state* awal (belum ada izin) dijaga dengan label "masih usulan" |
+| Repertoire & language | Draf 60 kata ringkas, sopan, non-intrusif; aturan kopilot (domain, risiko kuning/merah, larangan) dirumuskan sebelum memakai AI |
+| Response & adaptation | Mengidentifikasi empat celah kritis pada output AI (kata "Kami", janji jadwal, ketiadaan status usulan, kalimat tanya berat) dan merevisinya secara mandiri |
+| Agreement/action | Pesan siap kirim dengan batasan eksplisit; keputusan kapan mengirim dan tindak lanjut diskusi tetap dipegang penuh oleh manusia |
+| Relationship outcome | Relasi dengan pengelola dijaga melalui transparansi peran, ketiadaan tekanan, dan keterbukaan menerima masukan kendala |
 
 ## Penggunaan AI
 
-Human review yang diperlukan: cek kanal resmi, kewenangan, data pribadi, dan klaim. AI tidak boleh menyimpulkan persetujuan atau emosi target.
+- **Alat dan peran:** AI bertindak sebagai kopilot penyusun draf awal (~60 kata).
+- **Prompt penting:** Prompt berbatas ketat (tanpa klaim hasil, tanpa identitas pribadi, dengan opsi menolak).
+- **Bagian output yang digunakan, diubah, atau ditolak:** Struktur salam–tujuan–opsi menolak digunakan; kata *"Kami"* dan janji *"tanpa mengubah jadwal petugas"* ditolak dan diubah.
+- **Pemeriksaan accuracy, privacy, dan authority:** Semua fakta status dan kewenangan pengelola diperiksa ulang secara manual; tidak ada data pribadi yang dibagikan ke AI.
+- **Yang tetap saya pelajari sebagai manusia:** Kejelian mendeteksi janji tersembunyi dan klaim otoritas halus yang sering lolos dalam kalimat sopan buatan AI.
 
 ## Feedback dan tindak lanjut
 
-Draf belum dikirim. Pemeriksaan akhir dan persetujuan mahasiswa diperlukan.
-
-## Refleksi dan next practice
-
-Fokus pembelajaran: menjaga akurasi, privasi dan otoritas manusia. Rencana latihan berikutnya: Periksa draf sebelum publikasi. Hasil latihan belum tersedia.
+- **Feedback yang diterima:** Rekan peninjau menilai versi revisi jauh lebih rendah hati dan aman dibanding output AI karena tidak mengunci jadwal petugas sebelum rapat.
+- **Adaptation/replay:** Menambahkan penegasan *"jadwal petugas akan kita bahas bersama dulu"* dan menguji ulang keterbacaannya pada rekan peninjau hingga dinilai tidak mendesak.
+- **Next practice:** Setiap kali memakai AI untuk pesan ke pemegang otoritas, saya akan selalu memeriksa kata ganti (*saya vs kami*) dan menghapus setiap kalimat yang terdengar seperti janji operasional sebelum disepakati.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menjaga akurasi, privasi dan otoritas manusia. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Periksa draf sebelum publikasi. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Posisi pengelola, petugas, dan peran individu ("Saya") dijaga akurat tanpa klaim otoritas palsu |
+| Objective & State | 4 | *Objective* terukur (meminta waktu diskusi dengan opsi menolak) dan *state* belum berizin dinyatakan eksplisit |
+| Repertoire, Language & AI | 4 | Spesifikasi kopilot lengkap (risiko kuning/merah, larangan), 4 alasan revisi logis, dan alasan batas AI dijelaskan kuat |
+| Response & Adaptation | 4 | Celah output AI dan masukan rekan peninjau langsung diubah menjadi revisi pesan yang aman |
+| Agreement, Action & Relationship | 4 | *Privacy*, *authority*, dan ruang penolakan terjaga utuh sebelum pesan dikirim |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

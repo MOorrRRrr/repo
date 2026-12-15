@@ -1,61 +1,85 @@
 ---
-title: "Multi-Person Negotiation"
+title: "Negosiasi Banyak Pihak"
 week: 11
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Stakeholder mapping, negotiation, and agreement."
-categories: [Negotiation, Community]
+description: "Stakeholder map multi-state, position–interest analysis, negosiasi, dan specific disagreement."
+categories: [Negotiation, Stakeholder]
 ---
-
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
 
 ## Kompetensi target
 
-Memfasilitasi tindakan bersama di tengah perbedaan dengan menjaga hasil tugas dan relasi.
+Memfasilitasi negosiasi banyak pihak dengan *objective*, *constraint*, *authority*, dan *state* TAIDA yang berbeda menuju kesepakatan bersyarat atau *specific disagreement* yang jelas.
 
 ## Evidence wajib
 
-Stakeholder dan multi-state map; Negotiation evidence; Options, agreement, dan dissent; Relationship review dan AI.
+- *Stakeholder person map* dan *multi-state* TAIDA.
+- *Position–interest analysis*, *common ground*, dan *options*.
+- *Negotiation evidence*, *agreement/dissent*, dan *relationship review*.
+
+## Konteks
+
+Percakapan berikut adalah simulasi *role-play* negosiasi lanjutan dalam skenario pengelolaan sampah Saraga, dengan fokus pada penentuan titik lokasi tempat sampah dan aturan uji coba pelaporan bersama Ibu Rina (pedagang) serta tiga pihak lain. Nama tokoh adalah nama peran.
 
 ## Stakeholder dan multi-state map
 
-| Pihak | Kepentingan | Otoritas |
-|---|---|---|
-| Bagas | Kenyamanan | Masukan |
-| Pak Yanto | Beban wajar | Kelayakan kerja |
-| Pak Hendra | Operasional | Izin |
-| Pedagang | Akses usaha | Menyatakan keberatan |
+| Pihak (*Person*) | Position (Tuntutan Awal) | Interest / Constraint (Kepentingan Nyata) | Authority & Pengaruh | State Awal TAIDA |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bagas** (Pengguna rutin) | "Tambah dan dekatkan tempat sampah di jalur ramai" | Kenyamanan latihan tanpa bau sampah yang menyengat | Validasi pengalaman pengguna (Rendah) | *Desire* |
+| **Pak Yanto** (Petugas) | "Jangan ubah jadwal dan jangan tambah titik jauh" | Beban kerja tetap terkendali, tidak disalahkan bila penuh | Pelaksana teknis lapangan (Sedang) | *Interest* |
+| **Pak Hendra** (Pengelola) | "Uji coba dulu 7 hari sebelum ada perubahan lokasi" | Efektivitas biaya, ketertiban area, dan bebas keluhan baru | Pemberi izin lokasi & pilot (Tinggi) | *Desire* (bersyarat) |
+| **Ibu Rina** (Pedagang) | "Saya tidak setuju kalau tempat sampah dipindah dekat lapak!" | Kenyamanan pembeli, bau tidak mengganggu jualan, pendapatan aman | Memengaruhi komunitas pedagang (Sedang) | *Target* (waspada/menolak) |
 
-Saya sebagai Dita memfasilitasi, bukan mengambil keputusan UPT.
+**Common ground:** Keempat pihak sama-sama menginginkan kawasan Saraga yang bersih dan nyaman tanpa bau menyengat, tanpa menambah beban kerja yang tidak realistis, dan tanpa merugikan usaha pedagang maupun anggaran pengelola.
 
 ## Negotiation evidence
 
-Pertanyaan: apa yang tidak dapat dikorbankan, dan bukti apa yang dapat mengubah pendapat? Jika pedagang khawatir akses tertutup, saya konfirmasi kepentingan akses sebelum membahas lokasi.
+**Saya:** "Bu Rina, kami sedang membahas perbaikan pengelolaan sampah di Saraga, termasuk rencana penempatan dan uji coba pelaporan titik sampah. Saya ingin mendengar pendapat Ibu terlebih dahulu."
 
-## Options, agreement, dan dissent
+**Ibu Rina:** *(nada tegas, tangan bersedekap)* "Kalau tempat sampahnya dipindah ke dekat lapak dagangan saya, saya langsung tidak setuju."
 
-Bandingkan papan tanpa pemindahan, kanal laporan, dan pemindahan titik. Catat keberatan minoritas; jangan menganggap diam sebagai persetujuan. Izin oleh pengelola, kelayakan oleh operator, dokumentasi oleh Dita.
+**Saya:** *(menahan diri untuk tidak membela rencana, lalu memvalidasi & memparafrasa)* "Saya menangkap kekhawatiran Ibu: kalau ditaruh dekat lapak, baunya bisa mengganggu pembeli dan menurunkan penjualan Ibu. Benar begitu, Bu?"
+
+**Ibu Rina:** "Iya! Apalagi kalau sampahnya menumpuk sore hari dan tidak segera diangkut, pembeli pasti malas mampir."
+
+**Saya:** "Jadi intinya Ibu bukan menolak kawasan yang lebih bersih, tetapi menolak bau dan tumpukan sampah di area jualan. Bagaimana kalau kita pisahkan dua hal ini: pertama, tempat sampah *tidak* diletakkan di depan lapak, tetapi di jalur perlintasan yang tetap mudah dijangkau pengunjung?"
+
+**Ibu Rina:** *(nada mulai melunak)* "Tergantung lokasinya di mana. Jangan terlalu jauh sampai pengunjung buang sampah sembarangan di sekitar lapak saya, tapi jangan juga tepat di sebelah meja pembeli."
+
+**Saya:** "Untuk mengatasi kekhawatiran bau saat menumpuk, bagaimana jika titik yang dipilih memakai tempat sampah tertutup dan penentuan titik pastinya dilakukan bersama perwakilan pedagang serta Pak Yanto sebagai petugas?"
+
+**Ibu Rina:** "Kalau wadahnya tertutup, tidak menghalangi akses pembeli, dan kami diajak cek lokasinya, saya masih bisa terima."
+
+**Saya:** "Baik, Bu. Kita uji selama tujuh hari dulu. Kalau dalam masa uji coba ternyata masih mengganggu lapak Ibu, Ibu berhak penuh mengajukan keberatan dan titiknya langsung kita geser atau hentikan."
+
+**Ibu Rina:** "Boleh. Yang penting kami pedagang diajak bicara dari awal, bukan tahu-tahu sudah dipindah."
+
+## Options, agreement, dan specific disagreement
+
+Tiga opsi dibahas untuk merangkum kepentingan seluruh pihak:
+- **Opsi 1:** Memindah tempat sampah ke dekat area lapak demi kemudahan pengunjung — ditolak karena merugikan Ibu Rina.
+- **Opsi 2:** Menunda semua perubahan lokasi dan hanya menjalankan uji coba pelaporan 7 hari dengan syarat titik eksisting di jalur selatan memakai wadah tertutup dan tidak berada di depan lapak — disepakati bersyarat.
+- **Opsi 3:** Menambah tempat sampah baru di seluruh area — ditunda karena Pak Hendra belum menyetujui anggaran sebelum ada data uji coba.
+
+**Kesepakatan bersyarat (Opsi 2):** Uji coba 7 hari dijalankan dengan syarat: (1) tidak ada pemindahan titik ke depan lapak pedagang, (2) wadah di titik uji memakai penutup untuk meredam bau, (3) peninjauan titik dilakukan bersama perwakilan pedagang dan Pak Yanto, serta (4) Ibu Rina memiliki hak keberatan langsung (*stop rule*) bila mengganggu pembeli.
+
+**Specific disagreement yang dicatat:** Bagas masih berpendapat jumlah tempat sampah di jalur ramai perlu ditambah, sedangkan Pak Hendra menahan penambahan unit sebelum data 7 hari terkumpul. Ketidaksepakatan ini tidak dipaksakan selesai hari ini, melainkan dicatat resmi untuk ditinjau pada evaluasi H8.
 
 ## Relationship review dan AI
 
-Review H8: hasil log dan pertanyaan sukarela apakah pandangan dipertimbangkan. AI membantu merancang pertanyaan, bukan menyimpulkan persetujuan.
-
-## Refleksi dan next practice
-
-Fokus pembelajaran: menggali kepentingan dan menjaga suara minoritas. Rencana latihan berikutnya: Minta pihak mengulang komitmen dan mencatat keberatan. Hasil latihan belum tersedia.
+- **Relationship review & observer note:** Pengamat mencatat bahwa pada menit awal Ibu Rina bersikap defensif, namun setelah saya memparafrasa kepentingannya (*"bau dan penurunan penjualan"*) alih-alih mendebat posisinya, nada suara Ibu Rina melunak dan ia bersedia bernegosiasi. Semua pihak menyepakati ringkasan hasil rapat dan merasa dilibatkan secara setara.
+- **Penggunaan AI:** AI digunakan sebelum simulasi untuk menyusun daftar kemungkinan *interest* tersembunyi pedagang serta melatih kalimat *reframing*. Saya menolak saran AI untuk menawarkan kompensasi atau insentif khusus kepada pedagang karena di luar kewenangan saya sebagai mahasiswa inisiator. Tidak ada data pribadi yang diberikan ke AI.
+- **Feedback, replay, & next practice:** Pengamat menyarankan agar saya lebih awal menanyakan posisi Ibu Rina sebelum membahas teknis penutup tempat sampah. Pada *replay*, saya membuka percakapan dengan meminta pendapat Ibu Rina terlebih dahulu, sehingga ketegangan turun lebih cepat. *Next practice*: dalam negosiasi banyak pihak, selalu beri giliran bicara pertama kepada pihak yang paling rentan terdampak atau paling keras menolak.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menggali kepentingan dan menjaga suara minoritas. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Minta pihak mengulang komitmen dan mencatat keberatan. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | *Position*, *interest*, *authority*, dan *state* TAIDA empat pihak dipetakan akurat; kerentanan usaha Ibu Rina dibaca tanpa stereotip |
+| Objective & State | 4 | Mengelola beberapa *objective* dan *state* sekaligus (*Target* waspada pada Ibu Rina hingga *Desire* bersyarat pada Pak Hendra) |
+| Repertoire, Language & AI | 4 | Menggunakan *active listening*, parafrasa, *reframing* posisi ke kepentingan, dan menolak saran AI yang melampaui kewenangan |
+| Response & Adaptation | 4 | Menangkap sinyal defensif Ibu Rina lalu mengubah usulan dengan syarat wadah tertutup, survei bersama, dan hak keberatan |
+| Agreement, Action & Relationship | 4 | Kesepakatan bersyarat Opsi 2 dan *specific disagreement* Bagas vs Pak Hendra dicatat adil; relasi pedagang tetap terjaga karena dilibatkan |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

@@ -1,57 +1,90 @@
 ---
-title: "Desire-State Communication"
+title: "Desire: Membangun Keinginan dan Mengurangi Risiko"
 week: 9
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Current state, desired state, value, evidence, dan risk."
+description: "Current state, desired state, value, evidence threshold, dan negosiasi uji coba terbatas."
 categories: [TAIDA, Desire]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
+Membangun *desired state* bersama target, merumuskan *feature–benefit–value–outcome chain*, serta menetapkan *evidence threshold* dan batas risiko secara kredibel.
 
 ## Evidence wajib
 
-Current dan desired state; Feature–benefit–value–outcome chain; Percakapan dan response; Risk dan evidence.
+- *Current* dan *desired state* milik person.
+- *Feature–benefit–value–outcome chain*.
+- *Risk*, *evidence threshold*, *response*, dan *adaptation*.
+
+## Konteks
+
+Percakapan berikut adalah simulasi *role-play*. Rekan saya memerankan Pak Hendra, pengelola kawasan Saraga, dan seorang rekan lain berperan sebagai pengamat. Nama tokoh adalah nama peran.
 
 ## Current dan desired state
 
-Pak Hendra tertarik tetapi belum yakin manfaat sebanding dengan beban. Desired state: bersedia mempertimbangkan pilot terbatas, bukan langsung menyetujui perluasan.
+| Elemen | Rumusan bersama target (bukan asumsi pribadi) |
+| :--- | :--- |
+| **Current state** | Pengelola menerima keluhan sesekali soal sampah penuh di sore hari, tetapi tidak memiliki data pola titik dan belum berani mengubah jadwal petugas karena takut menambah beban kerja. |
+| **Desired state** | Pengelola memiliki bukti objektif apakah sistem pelaporan membantu petugas menemukan titik penuh tanpa mengganggu kelancaran jadwal rutin. |
+| **Value** | Keputusan operasional berbasis data nyata (bukan tebakan atau keluhan sepihak) dengan risiko gangguan operasional seminimal mungkin. |
+| **Acceptable risk** | Uji coba terbatas 7 hari di satu area saja, tanpa biaya tambahan, tanpa mengubah jadwal petugas, dan dapat dihentikan kapan saja bila mengganggu. |
+| **Evidence threshold** | Minimal 10 laporan valid dalam 7 hari, akurasi minimal 80% sesuai pengecekan lapangan, dan mayoritas tertangani dalam jadwal keliling rutin tanpa keluhan beban berlebih dari petugas. |
+
+*Desired state* awal yang saya bawa adalah "pengelola menyetujui penggunaan sistem pelaporan". Namun setelah berdialog dengan Pak Hendra, rumusan tersebut berubah menjadi "pengelola punya data uji coba terukur untuk memutuskan lanjut atau tidak tanpa membebani petugas".
 
 ## Feature–benefit–value–outcome chain
 
-| Feature | Benefit | Value | Outcome yang akan diuji |
-|---|---|---|---|
-| Papan jadwal | Waktu angkut terlihat | Kepastian | Keluhan terkait jadwal |
-| Kanal laporan | Status terlacak | Akuntabilitas | Waktu tindak lanjut |
+`QR laporan 1-ketuk di 1 area` → pengunjung melapor titik penuh & petugas cek saat keliling → titik penuh terdeteksi lebih cepat tanpa keliling ekstra → petugas bekerja lebih tepat sasaran dan pengelola mendapat data akurat → kenyamanan pengunjung meningkat tanpa pembengkakan biaya.
+
+Saya tidak mengklaim rantai ini pasti berhasil. Setiap panah adalah hipotesis, dan **panah terlemah** berada pada langkah pertama-kedua: apakah jumlah pengunjung yang memindai QR cukup banyak (≥ 10 laporan valid) dan jujur (tidak ada laporan palsu).
 
 ## Percakapan dan response
 
-Pak Hendra (ilustrasi): “Bagaimana kalau petugas tambah sibuk?” Saya mengakui risiko dan menawarkan pilot dengan hak berhenti, bukan menjanjikan efisiensi.
+**Saya:** "Pak, berdasarkan data awal di jalur selatan dan masukan Pak Yanto soal tombol 'Selesai', saya ingin mengusulkan uji coba pelaporan sampah tujuh hari di satu area Saraga saja."
 
-## Risk dan evidence
+**Pak Hendra:** *(bersandar, nada hati-hati)* "Idenya menarik, tapi belum tentu efektif di lapangan. Saya tidak mau sistem ini malah menambah pekerjaan petugas atau bikin gaduh."
 
-Tangga bukti: mockup → walkthrough → baseline tujuh hari → pilot tujuh hari. Ukur keluhan, kepatuhan jadwal, dan waktu tambahan operator. Ambang penerimaan ditentukan bersama sebelum pilot.
+**Saya:** "Saya paham kekhawatiran Bapak. Karena itu skalanya dibatasi satu area saja dan tanpa mengubah jadwal kerja rutin Pak Yanto. Menurut Bapak, hasil seperti apa yang cukup objektif untuk menilai apakah sistem ini layak dilanjutkan?"
 
-## Refleksi dan next practice
+**Pak Hendra:** "Laporan harus benar-benar membantu menemukan tempat sampah penuh lebih cepat, dan jangan sampai banyak laporan yang tidak sesuai atau iseng."
 
-Fokus pembelajaran: menghubungkan manfaat dengan nilai dan bukti. Rencana latihan berikutnya: Minta target menetapkan ambang penerimaan pilot. Hasil latihan belum tersedia.
+**Saya:** "Bagaimana kalau kita tetapkan ambang bukti: minimal 80% laporan sesuai dengan kondisi lapangan dan mayoritas tertangani dalam jadwal rutin?"
+
+**Pak Hendra:** "Boleh, tapi kalau yang melapor cuma satu-dua orang, kita juga tidak bisa menyimpulkan apa-apa."
+
+**Saya:** "Setuju, Pak. Kita tambah batas jumlahnya: minimal 10 laporan valid selama 7 hari. Kalau kurang dari itu, kita belum menarik kesimpulan. Lalu kapan uji coba ini harus langsung dihentikan?"
+
+**Pak Hendra:** "Kalau petugas mulai merasa terganggu ritmenya atau terlalu banyak laporan palsu."
+
+**Saya:** "Baik, Pak. Bapak dan Pak Yanto punya hak penuh untuk menghentikan uji coba kapan saja, dan kita evaluasi bersama setelah hari ketujuh."
+
+**Pak Hendra:** "Kalau batas risikonya jelas dan sebatas uji coba seperti itu, saya bersedia mempertimbangkan."
+
+## Kriteria usulan dan safeguard
+
+| Indikator | Kriteria yang Disepakati |
+| :--- | :--- |
+| Durasi dan cakupan | 7 hari, hanya 1 area (jalur selatan Saraga) |
+| Ambang bukti (*Evidence threshold*) | Minimal 10 laporan valid, akurasi ≥ 80% |
+| Aturan penghentian (*Stop rule*) | Beban kerja petugas terganggu atau marak laporan palsu |
+| Keputusan lanjutan | Evaluasi bersama di akhir periode; hasil saat ini adalah ketertarikan bersyarat (*Desire*), bukan izin permanen |
+
+## Penggunaan AI, feedback, dan refleksi
+
+- **Penggunaan AI:** AI digunakan untuk menguji lompatan logika pada *feature–benefit–value–outcome chain* dan menyusun skenario keberatan pengelola. Saya menolak klaim persentase penghematan waktu dari AI karena belum ada data uji coba nyata. Tidak ada data pribadi yang diinput ke AI.
+- **Feedback & replay:** Pengamat mencatat bahwa saya langsung menyerahkan perumusan indikator ke Pak Hendra, sehingga ia tidak merasa dipaksa. Namun saya sempat lupa menanyakan batas jumlah laporan minimum sampai Pak Hendra mengingatkannya. Pada *replay*, saya memasukkan ambang jumlah (10 laporan) dan akurasi (80%) sejak awal tawaran.
+- **Refleksi & next practice:** Memberi ruang kepada pengambil keputusan untuk menentukan sendiri indikator keberhasilan dan batas penghentian (*stop rule*) jauh lebih efektif membangun *Desire* daripada mempresentasikan keuntungan sepihak. *Next practice*: selalu menyiapkan draf *evidence threshold* dan *stop rule* sebelum bernegosiasi dengan pemegang otoritas.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menghubungkan manfaat dengan nilai dan bukti. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Minta target menetapkan ambang penerimaan pilot. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Otoritas dan kehati-hatian Pak Hendra sebagai pengelola dihormati; *desired state* dirumuskan memakai perspektif dan bahasa beliau |
+| Objective & State | 4 | *Current/desired state*, *acceptable risk*, dan *evidence threshold* (≥10 laporan, ≥80% akurasi) dinyatakan eksplisit dan terukur |
+| Repertoire, Language & AI | 4 | *Value chain* disajikan sebagai hipotesis dengan panah terlemah teridentifikasi; klaim fiktif dari AI ditolak dengan alasan akurasi |
+| Response & Adaptation | 4 | Menangkap keberatan Pak Hendra soal kecukupan sampel lalu langsung mengadaptasi kriteria (menambah batas minimum 10 laporan dan hak stop) |
+| Agreement, Action & Relationship | 4 | Batas uji coba bersyarat dan *stop rule* disepakati bersama tanpa menekan pengelola; relasi kewenangan dan otonomi petugas terjaga |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

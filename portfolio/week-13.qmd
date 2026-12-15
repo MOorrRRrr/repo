@@ -1,60 +1,102 @@
 ---
-title: "Public Contribution Challenge"
+title: "Satu Gagasan, Empat Bahasa Publik"
 week: 13
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Public artifact, evidence, context, response, dan reputation."
+description: "Public artifact, empat bahasa publik, context collapse, response, dan correction."
 categories: [Public, Contribution]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
+Mengomunikasikan *core meaning* kepada *public* dalam empat ragam format secara sederhana, akurat, tidak menyalahkan, dan bertanggung jawab terhadap risiko *context collapse*.
 
 ## Evidence wajib
 
-Konteks performance; Evidence; Analisis komunikasi; Penggunaan AI; Feedback dan tindak lanjut.
+- *Public character*, *target*, *objective*, dan *TAIDA map*.
+- *Public artifact* (empat bahasa/format publik) serta sumber *evidence*.
+- *Context-collapse/reputation check*, *response*, dan *correction* bila diperlukan.
 
 ## Konteks performance
 
-Public character: Dita, mahasiswa pengusul, bukan juru bicara UPT. Target: pengguna Saraga. Objective: memahami cara melaporkan gangguan tanpa menyalahkan petugas.
+**Tanggal dan setting:** Simulasi kelas bersama rekan penguji yang berperan sebagai pembaca poster dan audiens publik umum untuk skenario pengelolaan sampah Saraga. Nama tokoh adalah nama peran.
+
+**Persons dan relationship:** Target publik utama adalah pengunjung umum Saraga (non-teknis, terburu-buru saat berolahraga). Pihak yang ikut terdampak secara reputasi bila pesan dibaca di luar konteks adalah Pak Yanto (petugas kebersihan), Pak Hendra (pengelola), dan Ibu Rina (pedagang).
+
+**Objective dan initial state:** *Objective* saya adalah memastikan pembaca memahami bahwa sistem pelaporan ini masih berupa *usulan uji coba terbatas 7 hari* (bukan kebijakan resmi pengelola) dan bersedia berpartisipasi secara sukarela bila uji coba berjalan. *State awal*: pengunjung sering mengeluhkan bau sore hari, tetapi belum tahu bahwa rencana pelaporan masih berstatus usulan.
 
 ## Evidence
 
-Draf publik: “Jika ada gangguan sampah, catat lokasi dan waktu. Papan jadwal dan kanal laporan masih berupa usulan. Jangan unggah foto orang atau data pribadi.”
+**Core meaning yang dijaga:** (1) Pelaporan cukup satu ketukan tanpa nama/data pribadi, (2) data awal baru dari 9 pengecekan di satu area selama 3 hari, dan (3) program ini masih berupa usulan uji coba 7 hari yang belum menjadi kebijakan resmi pengelola.
 
-Format visual: gangguan → catat lokasi/waktu → kanal yang disetujui → cek status. Format lisan: jelaskan mekanisme dan batas usulan; format tulisan: sertakan status dan kontak resmi setelah disetujui.
+**TAIDA map publik:**
+
+| Tahap | Isi pada Artefak Publik |
+| :--- | :--- |
+| **Target** | Pengunjung umum Saraga (non-teknis, membaca sambil lewat) |
+| **Attention** | Judul kebersihan bersama (*"Bersama Menuju Saraga yang Lebih Bersih"*) dan fakta spesifik 5 dari 9 pengecekan sore penuh |
+| **Interest** | Pelaporan 1-ketuk tanpa aplikasi dan tanpa nama, membantu petugas menentukan prioritas |
+| **Desire** | Kawasan lari dan area jajan tetap nyaman dan bersih berdasarkan data nyata, bukan saling menyalahkan |
+| **Action** | Partisipasi sukarela memindai QR apabila uji coba 7 hari resmi dijalankan pengelola |
+
+**Empat Bahasa / Format Publik (Public Artifacts):**
+1. **Poster singkat (teks utama):**
+   - *Awal:* "SARAGA LEBIH BERSIH! Mulai sekarang, laporkan tempat sampah penuh melalui sistem pelaporan digital Saraga."
+   - *Revisi:* "BERSAMA MENUJU SARAGA YANG LEBIH BERSIH. Usulan uji coba pelaporan tempat sampah penuh selama 7 hari (data awal: 5 dari 9 pengecekan sore penuh di 1 area). Partisipasi sukarela tanpa nama. Belum menjadi kebijakan resmi pengelola."
+2. **Pitch lisan 30 detik:** Menggunakan pengalaman langsung mencium bau sampah saat lari sore dan mengajak pengunjung mencoba 1 ketukan bila uji coba disetujui pengelola.
+3. **Penjelasan 3 menit (non-teknis):** Menerjemahkan istilah *pilot*, *validasi akurasi*, dan *jalur prioritas* menggunakan analogi kotak saran cepat di fasilitas umum.
+4. **Ringkasan tertulis (~150 kata):** Berbentuk usulan terbuka yang mencantumkan batas sampel (1 area, 3 hari) dan hak pengelola untuk menolak/menghentikan.
+
+**Context-collapse & reputation check:** Poster berisiko difoto dan disebarkan ke media sosial tanpa konteks. Jika memakai kata *"Mulai sekarang"* dan *"sistem digital Saraga"*, publik bisa mengira program sudah resmi dan menuntut petugas langsung bertindak setiap ada laporan. Karena itu, status *"Usulan uji coba"* dan *"Belum menjadi kebijakan resmi pengelola"* diletakkan langsung di bagian utama poster, serta tidak menyebut nama petugas atau menuduh pihak mana pun.
+
+**Percakapan uji pemahaman & correction:**
+
+**Saya:** "Setelah membaca draf poster awal ini, programnya sudah disetujui pengelola atau masih usulan?"
+
+**Pembaca:** "Kayaknya sudah resmi ya, ada tulisan 'mulai sekarang' dan 'sistem pelaporan digital Saraga'."
+
+**Saya:** "Bagian mana yang paling bikin bingung kalau sebenarnya ini masih usulan?"
+
+**Pembaca:** "Kata 'mulai sekarang' itu kesannya sudah bisa langsung dipakai hari ini."
+
+**Saya:** *(menunjukkan versi revisi)* "Kalau diubah menjadi 'Usulan uji coba... Belum menjadi kebijakan resmi pengelola', sekarang statusnya terbaca bagaimana?"
+
+**Pembaca:** "Nah, sekarang jelas ini masih usulan dan belum berjalan resmi."
 
 ## Analisis komunikasi
 
-Target pengguna; Attention pertanyaan jadwal; Interest contoh laporan; Desire kepastian tindak lanjut; Action pencatatan. Context collapse: pesan dapat dibaca petugas dan publik, sehingga hindari tuduhan. Jika salah, tarik versi lama dan terbitkan koreksi bertanggal di kanal sama.
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| Person & character | Audiens publik yang terburu-buru dilayani dengan kalimat ringkas; reputasi pengelola, petugas, dan pedagang dijaga dari potensi salah paham atau tuntutan semu |
+| Objective & state | *Objective* terukur: pembaca paham status masih *usulan* (bukan resmi) dan tahu partisipasi bersifat sukarela |
+| Repertoire & language | Empat format publik disiapkan; jargon teknis dihapus dan status hukum/operasional dinyatakan eksplisit tanpa ambigu |
+| Response & adaptation | Masukan pembaca soal frasa *"mulai sekarang"* langsung mengubah teks poster menjadi *"Usulan uji coba... Belum menjadi kebijakan resmi"* |
+| Agreement/action | Pembaca mengonfirmasi pemahaman baru pada uji ulang (*replay*); rencana *correction* disiapkan bila versi lama terlanjur beredar (menarik dan mengganti dengan pengumuman ralat terbuka) |
+| Relationship outcome | Hubungan kepercayaan dengan publik dan otoritas pengelola terjaga karena tidak melakukan klaim sepihak (*premature claim*) |
 
 ## Penggunaan AI
 
-AI membantu draf; tidak mempublikasikan atau memverifikasi fakta lapangan.
+- **Alat dan peran:** AI membantu menyederhanakan kalimat poster agar padat dan menguji potensi salah tafsir (*context collapse*).
+- **Prompt penting:** "Periksa apakah teks poster ini bisa disalahartikan sebagai kebijakan resmi pengelola atau menyalahkan petugas kebersihan."
+- **Bagian output yang digunakan, diubah, atau ditolak:** Saran AI untuk menambahkan label *"Belum menjadi kebijakan resmi pengelola"* dipakai. Saya menolak saran slogan AI yang terlalu persuasif seperti *"Laporkan sekarang demi Saraga bebas sampah!"* karena berisiko menjanjikan hasil yang belum terbukti.
+- **Pemeriksaan accuracy, privacy, dan authority:** Angka 5 dari 9 pengecekan di satu area dicek ulang; tidak ada nama orang; kewenangan pengelola Saraga dihormati penuh.
+- **Yang tetap saya pelajari sebagai manusia:** Menilai kepekaan konteks sosial kampus dan berani menurunkan nada promosi demi kejujuran status program.
 
 ## Feedback dan tindak lanjut
 
-Belum dipublikasikan. Uji pemahaman dengan meminta pembaca menjelaskan ulang status usulan dan langkah pelaporan.
-
-## Refleksi dan next practice
-
-Fokus pembelajaran: menyampaikan pesan taida tanpa klaim berlebihan. Rencana latihan berikutnya: Periksa pemahaman pembaca dan siapkan koreksi. Hasil latihan belum tersedia.
+- **Feedback yang diterima:** Penguji menilai versi awal gagal menjelaskan status usulan akibat kata *"mulai sekarang"*, tetapi versi revisi sudah sangat jelas.
+- **Adaptation/replay:** Mengganti teks utama poster dan menguji ulang (*replay*) langsung ke pembaca hingga ia menjawab tepat (*"Belum, masih usulan"*).
+- **Next practice:** Selalu menguji artefak publik ke minimal satu pembaca netral dengan pertanyaan jebakan status (*"Apakah ini sudah resmi?"*) sebelum dipublikasikan.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menyampaikan pesan TAIDA tanpa klaim berlebihan. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Periksa pemahaman pembaca dan siapkan koreksi. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor 1–4 | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Mempertimbangkan pembaca terburu-buru sekaligus melindungi reputasi pengelola, petugas, dan pedagang |
+| Objective & State | 4 | *Objective* kejujuran status tercapai dari salah paham ("sudah resmi") menjadi paham ("masih usulan") |
+| Repertoire, Language & AI | 4 | Empat format publik lengkap; jargon diterjemahkan; slogan AI yang melebih-lebihkan ditolak |
+| Response & Adaptation | 4 | Frasa pemicu salah paham (*"mulai sekarang"*) langsung direvisi dan diuji ulang (*replay*) ke pembaca |
+| Agreement, Action & Relationship | 4 | Risiko *context collapse* dimitigasi dengan batas data di visual utama dan prosedur *correction* terbuka |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

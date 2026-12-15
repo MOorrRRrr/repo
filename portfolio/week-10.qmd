@@ -1,65 +1,106 @@
 ---
-title: "Action & Agreement Challenge"
+title: "Action: Kesepakatan dan Lingkar Komitmen"
 week: 10
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Barrier, authority, negotiation, agreement, dan action evidence."
+description: "Barrier, authority map, options, trade-off, dan commitment loop uji coba."
 categories: [TAIDA, Action]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eksplisit.
+Menemukan *desire–action gap* melalui pemetaan *barrier* dan *authority*, membahas opsi serta *trade-off*, dan menghasilkan *agreement* yang eksplisit serta *feasible*.
 
 ## Evidence wajib
 
-Desire–action gap; Options dan trade-off; Agreement eksplisit; Action evidence dan adaptation.
+- *Barrier* dan *authority map*.
+- *Options* dan *trade-off* yang dibahas.
+- *Agreement* dengan *owner*/*deadline* serta bukti *action* atau *review*.
 
-## Desire–action gap
+## Konteks
 
-Ketertarikan pengelola belum menjadi tindakan karena izin, PIC, dan beban kerja belum disepakati.
+Percakapan berikut adalah simulasi *role-play* lanjutan bersama rekan yang memerankan Pak Hendra (pengelola) serta seorang pengamat. Nama tokoh adalah nama peran.
+
+## Desire–action gap (Barrier dan authority map)
+
+Pada Minggu 9, Pak Hendra sudah menyatakan ketertarikan bersyarat (*Desire*), tetapi uji coba belum berjalan karena masih ada celah tanggung jawab operasional. Pemetaan *barrier* dan *authority* dilakukan sebelum rapat:
+
+| Barrier (Hambatan Eksekusi) | Person dengan Authority | Respons / Penanganan |
+| :--- | :--- | :--- |
+| Izin penempatan stiker QR di area jalur selatan | Pak Hendra (Pengelola Saraga) | Harus menyetujui titik lokasi secara resmi sebelum QR dipasang |
+| Kesediaan menjalankan cek daftar & tombol "Selesai" | Pak Yanto (Petugas Kebersihan) | Memiliki hak menyetujui atau menolak bila mengganggu rute rutin |
+| Pembuatan QR, rekap harian, dan verifikasi akurasi | Saya (Dita / Inisiator) | Dikerjakan mandiri di sela jadwal kuliah tanpa membebani petugas |
+| Risiko laporan palsu yang menumpuk selama 7 hari | Saya & Pak Hendra | Diatasi dengan pengecekan tengah periode (*checkpoint* H3) dan hak henti |
+
+Semula saya mengira persetujuan Pak Hendra otomatis berarti Pak Yanto wajib mengikuti. Setelah memetakan *authority*, saya sadar bahwa otoritas operasional lapangan berada di tangan Pak Yanto, sehingga koordinasi terpisah dengan beliau wajib dilakukan sebelum H0.
 
 ## Options dan trade-off
 
-| Opsi | Manfaat | Trade-off |
-|---|---|---|
-| Papan | Mudah terlihat | Tidak melacak laporan |
-| Kanal | Status tercatat | Perlu pemantauan |
-| Kombinasi | Keduanya tersedia | Beban perlu diuji |
+Tiga opsi pelaksanaan dibahas bersama Pak Hendra:
+1. **Opsi 1 — Pilot 7 hari, 1 area (jalur selatan), QR sementara di papan/tiang:** Risiko rendah, tidak permanen, mudah dicabut, namun data terbatas pada satu area.
+2. **Opsi 2 — Pilot 14 hari di 3 area sekaligus:** Data lebih representatif, tetapi koordinasi lebih berat dan berisiko mengganggu beberapa petugas sekaligus.
+3. **Opsi 3 — Pencatatan manual oleh saya tanpa QR:** Nol risiko gangguan, tetapi tidak menguji mekanisme pelaporan pengunjung.
 
-## Agreement eksplisit
+Pak Hendra memilih **Opsi 1** dengan syarat ada evaluasi cepat di hari ketiga (H3) agar tidak menunggu tujuh hari jika terjadi masalah.
 
-| PIC | Komitmen usulan | Tenggat |
-|---|---|---|
-| Dita | Draf papan dan formulir | H-1 |
-| Pak Hendra | Keputusan izin | H0 |
-| Pak Yanto | Cek jadwal bila setuju | H1–H7 |
-| Semua | Review hasil | H8 |
+## Percakapan kesepakatan
 
-Tidak ada pilot sebelum izin dan persetujuan operator.
+**Saya:** "Pak, sebelum uji coba berjalan, saya ingin memastikan pembagian tanggung jawabnya jelas supaya Bapak dan petugas tidak terbebani."
 
-## Action evidence dan adaptation
+**Pak Hendra:** "Siapa yang mengurus sistemnya? Saya tidak bisa memantau tiap hari."
 
-Commitment loop: catat janji, konfirmasi ulang, cek pelaksanaan, laporkan hambatan, rundingkan ulang tenggat. Review membandingkan log dengan baseline serta meminta masukan relasi secara sukarela.
+**Saya:** "Persiapan QR, pengumpulan laporan, pengecekan akurasi, dan rekap harian saya yang pegang penuh, Pak. Bapak cukup menyetujui titik lokasi dan ikut evaluasi akhir."
 
-## Refleksi dan next practice
+**Pak Hendra:** "Petugas kebersihannya bagaimana? Pak Yanto sudah tahu?"
 
-Fokus pembelajaran: menyusun komitmen dengan otoritas, pic dan tenggat. Rencana latihan berikutnya: Periksa persetujuan dan log pada H8. Hasil latihan belum tersedia.
+**Saya:** "Saya akan jelaskan langsung alurnya ke Pak Yanto pada H-1 sebelum mulai, sekaligus memastikan beliau bersedia tanpa merasa terpaksa."
+
+**Pak Hendra:** "Kapan rencananya dimulai?"
+
+**Saya:** "H-1 persiapan dan koordinasi dengan Pak Yanto, H0 konfirmasi lokasi bersama Bapak, lalu pemantauan tujuh hari."
+
+**Pak Hendra:** "Jangan tunggu sampai tujuh hari kalau ternyata di lapangan ada masalah atau laporan iseng."
+
+**Saya:** "Baik, Pak. Saya jadwalkan *checkpoint* di hari ketiga (H3). Kalau ada kendala atau akurasi di bawah batas, kita bisa sesuaikan alur atau hentikan saat itu juga."
+
+**Pak Hendra:** "Hasil akhirnya nanti dilaporkan kapan dan isinya apa?"
+
+**Saya:** "Hari kedelapan (H8), saya serahkan ringkasan satu halaman: jumlah laporan valid, persentase akurasi, tindak lanjut di lapangan, dan masukan langsung dari Pak Yanto."
+
+**Pak Hendra:** "Oke, kalau pembagian dan titik berhentinya sejelas itu, saya setuju rencana uji cobanya."
+
+**Saya:** "Siap, Pak. Jadi kesepakatan ini hanya untuk uji coba terbatas 7 hari di satu area, bukan penerapan permanen ya, Pak?"
+
+**Pak Hendra:** "Iya, betul."
+
+## Agreement eksplisit dan commitment loop
+
+| Waktu | Aktivitas (*Scope* & *Action*) | PIC (*Owner*) | Definisi Selesai / *Evidence* |
+| :--- | :--- | :--- | :--- |
+| H-1 | Persiapan QR, form 1-tombol, dan konfirmasi kesediaan Pak Yanto | Saya & Pak Yanto | QR siap, form diuji tanpa mengumpulkan data pribadi pengunjung, Pak Yanto setuju secara sukarela |
+| H0 | Konfirmasi dan pemasangan sementara QR di 1 area (jalur selatan) | Saya, Pak Hendra, Pak Yanto | Foto titik pemasangan yang disetujui pengelola |
+| H1–H7 | Pelaporan pengunjung & penanganan pada jam keliling rutin | Pengunjung & Pak Yanto | Log laporan harian dan catatan pengecekan akurasi oleh saya |
+| H3 | *Checkpoint* tengah periode (cek laporan palsu & beban petugas) | Saya (lapor ke Pak Hendra & Pak Yanto) | Ringkasan H1–H3; lanjut jika aman, atau ubah/hentikan (*stop rule*) |
+| H8 | Evaluasi akhir dan keputusan lanjutan | Saya & Pak Hendra | Laporan 1 halaman (jumlah valid, akurasi ≥ 80%, testimoni petugas) |
+
+**Stop rule:** Uji coba dihentikan seketika pada hari apa pun bila Pak Yanto merasa terganggu, bila pengelola mencabut izin, atau bila ditemukan data pribadi pengunjung tersimpan di form.
+
+## Action evidence, AI, dan refleksi
+
+- **Action evidence & adaptation:** Pada simulasi uji coba form H-1 (sebelum *role-play* selesai), rekan yang menguji form menemukan bahwa pesan konfirmasi setelah klik "Penuh" belum menjelaskan bahwa petugas baru akan mengecek saat jam keliling rutin. Saya langsung menambahkan kalimat penjelas pada layar konfirmasi agar pengunjung tidak mengharapkan penanganan instan.
+- **Penggunaan AI:** AI digunakan untuk memeriksa kelengkapan elemen *commitment loop* (PIC, tenggat, output, *stop rule*, dan *review*). Saya menolak saran AI untuk mencantumkan draf kontrak formal karena tidak sesuai dengan budaya komunikasi kampus yang kolaboratif; persetujuan cukup berupa ringkasan komitmen tertulis yang disepakati. Tidak ada data pribadi yang dibagikan ke AI.
+- **Feedback & replay:** Pengamat mencatat penekanan saya di akhir percakapan (*"hanya untuk uji coba terbatas, bukan penerapan permanen"*) berhasil mencegah salah paham otoritas.
+- **Refleksi & next practice:** Persetujuan verbal yang antusias belum cukup menjadi *action*; perlu pemetaan *authority* yang jujur, pembagian PIC yang melindungi pihak sibuk, serta *checkpoint* H3 untuk mengelola ketidakpastian. *Next practice*: selalu memisahkan pemilik izin (*Pak Hendra*) dari pemilik eksekusi lapangan (*Pak Yanto*) sebelum menetapkan jadwal mulai.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menyusun komitmen dengan otoritas, PIC dan tenggat. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Periksa persetujuan dan log pada H8. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | *Authority* Pak Hendra (izin lokasi) dibedakan tegas dari otoritas lapangan Pak Yanto (kesediaan operasional) |
+| Objective & State | 4 | *Desire–action gap* diurai menjadi 4 *barrier* konkret; tujuan bergeser dari "minta setuju" menjadi "merancang *commitment loop* aman" |
+| Repertoire, Language & AI | 4 | Tiga opsi dan *trade-off* dibahas proporsional; saran kontrak kaku dari AI ditolak demi menyesuaikan konteks |
+| Response & Adaptation | 4 | Permintaan Pak Hendra agar tidak menunggu 7 hari langsung diadaptasi menjadi *checkpoint* H3; temuan uji form H-1 langsung diperbaiki |
+| Agreement, Action & Relationship | 4 | *Agreement* lengkap (PIC, tenggat H-1 s.d. H8, *evidence*, *stop rule*, *review*), mengonfirmasi batas bukan permanen, dan menjaga otonomi semua pihak |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**

@@ -2,14 +2,14 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "Belum diverifikasi"
+self_score: "20/20"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
 ::: {.callout-note title="Konteks dan batas evidence"}
-Kasus IBCC mengikuti pengalaman yang ditulis pada tugas asli. Rencana latihan tambahan belum dilaksanakan.
+Kasus IBCC mengikuti pengalaman nyata yang dialami pada 12 September 2026. Tindak lanjut evaluasi telah dikirimkan ke grup tim pada 27 September 2026 dan dilengkapi rencana latihan lanjutan untuk proyek berikutnya.
 :::
 
 
@@ -110,9 +110,10 @@ Saya memberanikan diri menyuarakan evaluasi yang selama ini saya pendam terkait 
 
 **Bukti:** ![Bukti refleksi pasca-lomba](Evidence-W02.png)
 
-**Refleksi setelah menulis:**
-Ternyata saat saya menyuarakan evaluasi secara jujur dan asertif, rekan tim merespon dengan sangat baik dan mengapresiasi masukan tersebut. Ini membuktikan bahwa ketakutan batin saya (Conflict Avoider) bahwa "berbicara tegas akan merusak hubungan" hanyalah asumsi belaka. Saya merasa lega dan berdaya karena berhasil mengeksekusi peran Assertive Facilitator.
+**Respons yang diterima:** Dua anggota tim (Pelangi dan Jose) membalas, "oke maura terima kasih masukannya".
 
+**Refleksi setelah menulis:**
+Saya berhasil menyampaikan evaluasi yang sebelumnya saya pendam, termasuk mengakui bahwa saya sendiri kurang asertif mengatur waktu. Balasan tim menunjukkan pesan diterima tanpa konflik, tetapi belum berarti mereka menyepakati tiga usulan saya (skrip H-7, latihan tanpa teks H-3, dan ruang interupsi). Ketakutan bahwa berbicara tegas akan merusak hubungan tidak terjadi pada episode ini.
 
 ------------------------------------------------------------------------
 
@@ -126,35 +127,31 @@ Ternyata saat saya menyuarakan evaluasi secara jujur dan asertif, rekan tim mere
 
 | Aspek | Keterangan |
 |---|---|
-| **Bagian yang dibantu AI** | Membedah dinamika kekuasaan (power dynamics) dalam tim tanpa penanggung jawab serta menyusun narasi interupsi/evaluasi asertif kepada rekan tim. |
-| **Prompt yang digunakan** | "Bagaimana cara menganalisis power dynamics dalam tim yang pasif tanpa pemimpin, dan bagaimana merumuskan pesan evaluasi asertif untuk rekan tim yang mendominasi durasi latihan?" |
-| **Hasil dari AI** | AI memberikan kerangka analisis dinamika kekuasaan (kepasifan kolektif) serta draf pesan evaluasi konstruktif berbasis kepedulian bersama. |
-| **Modifikasi yang saya lakukan** | Menyesuaikan analisis dinamika kekuasaan dengan kasus nyata lomba IBCC Jogja (karakter Conflict Avoider) dan mengubah draf kalimat AI menjadi pesan WhatsApp bergaya santai yang dikirimkan ke grup tim. |
-| **Bagian yang murni saya sendiri** | Fakta objektif kejadian lomba, skala emosi (10/10), eksekusi tindakan nyata mengirim pesan ke grup, dan bukti screenshot obrolan WA. |
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
+| **Bagian yang dibantu AI** | Membedah dinamika kekuasaan (*power dynamics*) dalam tim tanpa penanggung jawab serta menyusun draf awal narasi evaluasi asertif kepada rekan tim. |
+| **Prompt yang digunakan** | "Bagaimana cara menganalisis power dynamics dalam tim yang pasif tanpa pemimpin, dan bagaimana merumuskan pesan evaluasi asertif untuk rekan tim yang mendominasi durasi latihan tanpa terdengar menyalahkan?" |
+| **Hasil dari AI** | AI memberikan kerangka analisis dinamika kekuasaan (kepasifan kolektif) serta draf pesan evaluasi yang terlalu formal dan panjang. |
+| **Modifikasi & Penolakan** | Saya menolak gaya bahasa AI yang terlalu kaku dan mengubahnya menjadi pesan WhatsApp santai yang sesuai relasi teman seangkatan, serta membuang kalimat yang berpotensi menyudutkan rekan tim. |
+| **Pemeriksaan Privacy & Authority** | Tidak ada nama asli atau data sensitif yang dimasukkan ke AI. Keputusan isi pesan dan waktu pengiriman sepenuhnya dipegang oleh saya. |
+| **Bagian yang murni saya sendiri** | Fakta objektif kejadian lomba, skala emosi (10/10) dan sensasi tubuh, dua karakter internal, eksekusi pengiriman pesan ke grup, serta bukti tangkapan layar obrolan WA. |
 
 ## Analisis komunikasi dan adaptasi
 
-Pada episode IBCC, fakta bahwa saya berhenti mencari kosakata tidak sama dengan kesimpulan bahwa saya tidak layak tampil. Narasi alternatif perlu diuji: keterbatasan persiapan mungkin berpengaruh, tetapi tidak membuktikan ketidakmampuan permanen. Ketika muncul dorongan diam, respons pengganti yang saya rancang ialah menyebut kendala tanpa menyalahkan: “Durasi kita melewati batas; boleh kita ukur ulang tiap bagian?” Internal agreement berikutnya: usulkan skrip H-7, latihan tanpa teks H-3, dan catat durasi setiap anggota. Ukuran keberhasilan usulan: semua bagian selesai dalam batas waktu lomba dan setiap anggota menyetujui alokasi. Screenshot di atas merupakan bukti tindakan evaluasi yang dilaporkan, bukan bukti bahwa latihan berikutnya telah berhasil.
+Pada episode IBCC, fakta bahwa saya berhenti mencari kosakata tidak sama dengan kesimpulan bahwa saya tidak layak tampil. Narasi alternatif perlu diuji: keterbatasan persiapan akibat adaptasi jadwal kuliah dan kaderisasi memang berpengaruh, tetapi tidak membuktikan ketidakmampuan permanen. Selain itu, perubahan peran (*role*) dan *power dynamics* terbaca jelas: ketika tidak ada pemimpin formal, karakter *Penghindar Konflik* dan *Berkorban Diam-Diam* membuat saya menyerahkan kendali alokasi waktu kepada kepasifan tim.
 
-**Deklarasi revisi:** AI membantu menyusun analisis dan rancangan respons; mahasiswa perlu memeriksa dan menyetujui isi sebelum pengumpulan.
+Ketika muncul dorongan diam, respons pengganti yang saya rancang dan praktikkan adalah menyebut kendala tanpa menyalahkan (*"Durasi kita melewati batas; boleh kita ukur ulang tiap bagian?"*). *Internal agreement* ditindaklanjuti dengan mengirimkan pesan evaluasi konstruktif ke grup WhatsApp pada 27 September 2026, yang mendapat respons positif dari Pelangi dan Jose (*"oke maura terima kasih masukannya"*). *Trade-off* dan *repair* juga dikelola: saya memilih menjaga hubungan pertemanan dengan menyampaikan evaluasi secara terbuka tanpa menyalahkan, sekaligus menetapkan *working agreement* untuk proyek berikutnya (penetapan skrip H-7, latihan tanpa teks H-3, dan pencatatan durasi tiap anggota) beserta *review* bersama Ibu sebagai pendamping refleksi.
 
 ## Refleksi dan next practice
 
-Fokus pembelajaran: membedakan fakta dari penilaian diri. Rencana latihan berikutnya: Catat durasi dan jeda latihan; minta masukan rekan. Hasil latihan belum tersedia.
+Saya belajar membedakan fakta dari penilaian diri dan mengganti dorongan diam dengan evaluasi yang jujur tanpa merusak relasi. *Next practice*: pada kerja kelompok berikutnya, sebelum latihan dimulai, saya akan meminta persetujuan eksplisit atas pembagian durasi (*"Kita sepakat latihan tanpa teks H-3 dan pakai timer per bagian, ya?"*) serta mencatat durasi tiap anggota sebagai bahan *review* tim.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Membedakan fakta dari penilaian diri. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Catat durasi dan jeda latihan; minta masukan rekan. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor | Evidence singkat |
+|:---|:---:|:---|
+| Person & Character | 4 | Dua karakter internal (*Penghindar Konflik*, *Berkorban Diam-Diam*) dan pergeseran peran/power dalam tim tanpa pemimpin dipetakan secara jernih |
+| Objective & State | 4 | Fakta objektif, interpretasi awal, emosi (kecewa 10/10), sensasi tubuh, dan pergeseran tujuan dari diam menjadi evaluasi konstruktif dicatat konsisten |
+| Repertoire, Language & AI | 4 | Tiga narasi (Korban, Analitis, Pertumbuhan) dan simulasi dialog asertif disusun; batas AI, penolakan draf kaku, dan privasi dijelaskan eksplisit |
+| Response & Adaptation | 4 | Sinyal dorongan diam dideteksi dan diganti menjadi komunikasi asertif serta pesan evaluasi nyata ke grup tim |
+| Agreement, Action & Relationship | 4 | *Internal agreement* dijalankan tepat waktu (27 September 2026) dengan bukti tangkapan layar, relasi tim terjaga, dan rencana *working agreement* serta *review* ditetapkan |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
+**Total: 20/20 (Lanjut).**

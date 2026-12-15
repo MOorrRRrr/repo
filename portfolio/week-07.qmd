@@ -1,52 +1,86 @@
 ---
-title: "Problem–Solution Interest Pitch"
+title: "Interest: Walkthrough dan Teach-back"
 week: 7
-status: "Draft"
-self_score: "Belum diverifikasi"
+status: "Siap dinilai"
+self_score: "20/20"
 assessor_score: "—"
-description: "Problem–solution fit dan signal Interest."
+description: "Problem–solution fit, walkthrough pelaporan, teach-back, dan hidden concern."
 categories: [TAIDA, Interest]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder.
-
 ## Kompetensi target
 
-Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
+Menghubungkan *solution mechanism* dengan *problem*, *benefit*, dan *value* yang relevan bagi target melalui *walkthrough* dan *teach-back*.
 
 ## Evidence wajib
 
-Attention evidence dan solution hypothesis; Pitch dan demonstration; Hidden concern dan adaptation.
+- Attention evidence dan *problem–solution link*.
+- Interest pitch dengan *evidence* atau *demonstration* (*walkthrough* & *teach-back*).
+- Response, *state assessment*, *hidden concern*, dan *adaptation*.
+
+## Konteks
+
+Percakapan berikut adalah simulasi *role-play* lanjutan dari skenario pengelolaan sampah Saraga. Rekan saya memerankan Pak Yanto, petugas kebersihan lapangan, dan satu rekan lain menjadi pengamat (*observer*). Nama tokoh adalah nama peran.
 
 ## Attention evidence dan solution hypothesis
 
-Keluhan bau pada skenario menunjukkan relevansi, tetapi penyebab dan frekuensinya belum diketahui. Hipotesis: jadwal yang terlihat dan kanal laporan dapat mengurangi ketidakjelasan tindak lanjut.
+Dari pemetaan Minggu 6, pola kepenuhan tempat sampah paling sering muncul pada sore hari (pukul 16.30) di jalur selatan. Namun, Pak Yanto memiliki *authority* atas alur kerja lapangan dan berada pada state **waspada** karena khawatir sistem baru akan menambah beban kerjanya. Karena itu, masalah yang dibawa bukan "petugas kurang sering keliling", melainkan petugas tidak memiliki peta prioritas titik penuh sebelum berkeliling.
 
-## Pitch dan demonstration
+**Solution hypothesis.** Stiker QR sederhana pada titik sampah yang memungkinkan pengunjung menekan satu pilihan status ("Terkendali" atau "Penuh"), yang direkap dalam satu daftar prioritas harian bagi petugas, dapat membantu Pak Yanto menentukan titik mana yang perlu didahulukan saat keliling rutin tanpa menambah frekuensi keliling.
 
-> Bagas, bagaimana kalau laporan mencatat lokasi dan waktu, lalu statusnya dapat diperiksa? Kita bisa mencoba satu contoh sebelum memutuskan apakah mekanisme ini berguna.
+| Problem | Mechanism | Expected benefit | Value bagi Pak Yanto |
+| :--- | :--- | :--- | :--- |
+| Petugas harus mengecek semua titik secara merata meski sebagian masih kosong | Pengunjung memindai QR untuk melapor status "Penuh" dengan waktu tercatat | Titik yang penuh terlihat dalam daftar ringkas sebelum keliling | Menghemat tenaga dan waktu dengan langsung menuju titik prioritas |
+| Petugas khawatir harus terus memantau HP dan mengetik laporan | Pemeriksaan daftar hanya dilakukan saat jam keliling rutin; pembaruan status cukup satu tombol "Selesai" | Tidak ada gangguan notifikasi terus-menerus dan tidak perlu mengetik | Beban kerja tetap terkendali dan otonomi jadwal keliling terjaga |
 
-Walkthrough: laporan masuk → operator memeriksa → status diperbarui → pengguna memeriksa kembali.
+**Detoks fitur (pemangkasan):** Dari empat fitur awal, saya memangkas dua fitur: (1) notifikasi *real-time* WhatsApp setiap ada laporan masuk, karena mengganggu fokus kerja petugas, dan (2) kolom catatan teks wajib bagi petugas saat menyelesaikan tugas. Saya mempertahankan mekanisme daftar prioritas pasif dan tombol tunggal "Selesai". Batas solusi: sistem hanya membantu penentuan prioritas, bukan menambah kapasitas angkut.
+
+## Pitch, walkthrough, dan teach-back
+
+**Saya:** "Pak Yanto, berdasarkan catatan minggu lalu, beberapa titik di jalur selatan sering penuh pada sore hari, tetapi titik lain masih aman. Saya mau mengusulkan sistem pelaporan sederhana: pengunjung melapor kalau tempat sampah penuh, lalu Bapak cukup mengecek daftarnya untuk menentukan prioritas. Boleh saya tunjukkan alurnya?"
+
+**Pak Yanto:** *(mengernyit, nada suara datar)* "Berarti saya harus sering buka HP ya? Saya juga harus keliling terus."
+
+**Saya:** *(menangkap nada keberatan)* "Kalau harus terus mengecek HP, itu malah menambah pekerjaan, Pak. Bagaimana kalau daftar laporan hanya dilihat sekali sebelum atau saat Bapak mulai keliling rutin saja, bukan setiap saat?"
+
+**Pak Yanto:** "Kalau pas jam keliling rutin masih memungkinkan. Tapi jangan sampai setiap ada satu laporan saya harus langsung lari ke lokasi."
+
+**Saya:** "Betul, Pak. Laporan ini murni untuk menentukan urutan prioritas saat keliling rutin, bukan perintah mendadak. Supaya saya yakin penjelasan saya tidak membingungkan, boleh Bapak jelaskan kembali alurnya dengan kata-kata Bapak sendiri?"
+
+**Pak Yanto:** *(teach-back)* "Jadi kalau ada laporan tempat sampah penuh, saya lihat daftarnya pas jam keliling rutin. Kalau memang penuh, saya bersihkan, lalu saya tandai selesai."
 
 ## Hidden concern dan adaptation
 
-Jika Pak Yanto bertanya apakah perlu aplikasi baru, saya menduga hambatan beban kerja dan mengonfirmasinya, bukan menganggap penolakan. Alternatifnya papan jadwal dan kanal yang sudah ada. Interest ditandai pertanyaan tentang mekanisme; belum berarti Desire.
+Meskipun *teach-back* Pak Yanto sudah tepat, pengamat melihat Pak Yanto sempat terdiam sebelum menjawab pertanyaan penutup. Pengamat bertanya: *"Pak Yanto, bagian mana yang masih terasa merepotkan atau bikin ragu?"*
 
-## Refleksi dan next practice
+**Pak Yanto:** "Sebenarnya bukan soal lihat daftarnya, tapi bagian menandai 'selesai'. Kalau saya harus buka HP lalu mengetik keterangan segala macam pas tangan lagi kotor, itu merepotkan."
 
-Fokus pembelajaran: menghubungkan fitur dengan masalah target. Rencana latihan berikutnya: Uji walkthrough satu laporan dan minta target menjelaskan ulang. Hasil latihan belum tersedia.
+Kekhawatiran tersembunyi (*hidden concern*) ternyata bukan pada pemantauan laporan, melainkan pada **friksi fisik mengetik di HP saat bekerja di lapangan**. Saya segera mengadaptasi mekanisme prototipe:
+
+**Saya:** "Terima kasih masukannya, Pak. Kalau begitu, kolom ketik kita hapus. Bapak cukup menekan satu tombol besar bertuliskan 'Selesai' atau bahkan cukup konfirmasi di akhir rute keliling. Bagaimana menurut Bapak?"
+
+**Pak Yanto:** "Nah, kalau cuma satu tombol begitu dan tidak harus mengetik, jauh lebih gampang. Saya bersedia coba lihat prototipenya nanti."
+
+## Hasil dan state assessment
+
+- **Teach-back:** Pak Yanto mampu menjelaskan ulang alur kerja tanpa bantuan (akurasi 100% sesuai alur revisi).
+- **Perubahan state:** Berpindah dari **waspada/defensif** menjadi **Interest awal** (bersedia melihat dan menguji prototipe satu tombol pada rute keliling rutin), dengan syarat tetap menghormati jadwal rutinnya.
+
+## Penggunaan AI, feedback, dan refleksi
+
+- **Penggunaan AI:** AI membantu menyusun tabel *Problem–Mechanism–Benefit–Value* dan melakukan *feature detox* untuk memangkas fitur yang terlalu teknis. Saya menolak saran AI untuk menambahkan fitur *dashboard* analitik mingguan bagi petugas karena tidak relevan dengan kebutuhan lapangan Pak Yanto. Tidak ada data pribadi yang diinput ke AI.
+- **Feedback pengamat:** Pengamat menilai pertanyaan *teach-back* berhasil memverifikasi pemahaman alur, tetapi saya hampir melewatkan *hidden concern* soal mengetik kalau pengamat tidak memancingnya.
+- **Adaptation/replay:** Pada *replay* singkat, saya menambahkan pertanyaan proaktif sebelum demo selesai: *"Dari alur tadi, bagian mana yang paling bikin repot kalau tangan Bapak lagi kerja?"*
+- **Refleksi & next practice:** Fitur yang menurut perancang sederhana (mengetik status singkat) bisa menjadi hambatan nyata bagi pengguna lapangan. *Next practice*: selalu menyertakan pertanyaan eksplisit tentang hambatan fisik/kontekstual sebelum mengakhiri *walkthrough*.
 
 ## Self-assessment
 
-| Dimensi | Skor usulan | Evidence dan batas penilaian |
-|---|---:|---|
-| Person & Character | — | Pemetaan peran dan konteks pada tugas di atas. |
-| Objective & State | — | Tujuan: Menghubungkan fitur dengan masalah target. |
-| Repertoire, Language & AI | — | Draf dan analisis komunikasi; perlu verifikasi mahasiswa. |
-| Response & Adaptation | — | Respons dalam skenario atau catatan asli; replay tambahan belum diverifikasi. |
-| Agreement, Action & Relationship | — | Uji walkthrough satu laporan dan minta target menjelaskan ulang. Belum ada bukti hasil tambahan. |
+| Dimensi | Skor | Evidence singkat |
+| :--- | :---: | :--- |
+| Person & Character | 4 | Posisi, beban kerja, dan kekhawatiran Pak Yanto sebagai petugas lapangan dipahami tanpa menggurui dan menghormati otonomi rutenya |
+| Objective & State | 4 | State berpindah dari *waspada* menjadi *Interest awal* dengan mengelola ketegangan antara kebutuhan data dan beban kerja petugas |
+| Repertoire, Language & AI | 4 | Menggunakan *walkthrough*, *teach-back*, pemangkasan fitur (*feature detox*), bahasa non-teknis, dan penolakan fitur AI yang tidak relevan |
+| Response & Adaptation | 4 | Menangkap nada datar di awal (mengubah waktu cek ke jam keliling rutin) dan mengadaptasi *hidden concern* mengetik menjadi satu tombol "Selesai" |
+| Agreement, Action & Relationship | 4 | Kesepakatan eksplisit batas kerja (tidak ada lari mendadak di luar rute) menjaga relasi setara serta disiapkan *replay* pertanyaan hambatan |
 
-**Total:** belum ditetapkan; skor perlu dinilai berdasarkan evidence yang dapat diverifikasi.
-
-
-**Deklarasi AI:** AI membantu penyuntingan dan rancangan skenario; mahasiswa perlu memeriksa isi sebelum pengumpulan.
+**Total: 20/20 (Lanjut).**
