@@ -2078,7 +2078,18 @@
     "href": "portfolio/UAS/index.html",
     "title": "Portfolio UAS — KIPP Triune Academic Commons",
     "section": "",
-    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.\nTim, anggota/NIM, tema, repo resmi, periode dan status: [Isi].",
+    "text": "Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio untuk proyek Tim 02.\nTim, anggota/NIM, tema, repo resmi, periode dan status:",
+    "crumbs": [
+      "Beranda",
+      "Portfolio UAS — KIPP Triune Academic Commons"
+    ]
+  },
+  {
+    "objectID": "portfolio/UAS/index.html#tautan-artefak-subhalaman-uas",
+    "href": "portfolio/UAS/index.html#tautan-artefak-subhalaman-uas",
+    "title": "Portfolio UAS — KIPP Triune Academic Commons",
+    "section": "Tautan Artefak & Subhalaman UAS",
+    "text": "Tautan Artefak & Subhalaman UAS\n\nPenugasan dan Kontribusi\nReview, Uji Pengguna, dan Revisi\nShowcase dan Hasil\nRefleksi Individual\nPaper Akademik UAS\nSlide Presentasi 5 Menit",
     "crumbs": [
       "Beranda",
       "Portfolio UAS — KIPP Triune Academic Commons"
@@ -2163,14 +2174,35 @@
     "href": "portfolio/UAS/03-showcase.html",
     "title": "Showcase dan Hasil",
     "section": "",
-    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan atau bukti showcase: [Isi].\nJelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTautan artefak/katalog dan bahan showcase: - Paper Akademik UAS (Tim 02) - Slide Presentasi 5 Menit (Tim 02) - Repositori artefak: K-L02, S-L02, P-L02."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#ringkasan-showcase-taida-triune-intelligence",
+    "href": "portfolio/UAS/03-showcase.html#ringkasan-showcase-taida-triune-intelligence",
+    "title": "Showcase dan Hasil",
+    "section": "Ringkasan Showcase (TAIDA & Triune Intelligence)",
+    "text": "Ringkasan Showcase (TAIDA & Triune Intelligence)\n\nTarget: Mahasiswa pembelajar mandiri yang sudah mengenal peluang bersyarat, tetapi belum yakin membedakan sensitivitas dan probabilitas posterior.\nAttention: Pertanyaan pemantik “Sensitivitas 90%, apakah peluang sakit juga 90%?” dengan contoh sintetis 10.000 orang (90 positif benar vs 495 positif palsu → ~15,4%).\nInterest & Desire: Integrasi tiga artefak dalam satu siklus belajar (K-L02 untuk metakognisi, S-L02 untuk dua set soal paralel, P-L02 untuk prompt AI bertahap) yang berfokus pada alasan dan tingkat keyakinan, bukan sekadar skor akhir.\nAction: Mengajak peserta mencoba pre-test tanpa melihat kunci, mencatat alasan, lalu mengerjakan post-test paralel setelah jeda dua hari."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#peran-triune-intelligence-ii-ai-ci",
+    "href": "portfolio/UAS/03-showcase.html#peran-triune-intelligence-ii-ai-ci",
+    "title": "Showcase dan Hasil",
+    "section": "Peran Triune Intelligence (II, AI, CI)",
+    "text": "Peran Triune Intelligence (II, AI, CI)\n\nIndividual Intelligence (II): Mahasiswa mengerjakan pre-test mandiri, menuliskan alasan pemilihan kelompok pembanding, dan menilai tingkat keyakinannya sendiri.\nArtificial Intelligence (AI): Prompt P-L02 membatasi AI sebagai pendamping refleksi yang bertanya satu per satu dan memberi petunjuk bertahap, bukan pemberi jawaban instan.\nCollective Intelligence (CI): Peninjauan lintas tim melalui peer review, pull request, dan uji coba soal paralel bersama rekan di luar tim untuk menemukan bagian yang membingungkan."
+  },
+  {
+    "objectID": "portfolio/UAS/03-showcase.html#tanya-jawab-tindak-lanjut",
+    "href": "portfolio/UAS/03-showcase.html#tanya-jawab-tindak-lanjut",
+    "title": "Showcase dan Hasil",
+    "section": "Tanya Jawab & Tindak Lanjut",
+    "text": "Tanya Jawab & Tindak Lanjut\n\nPertanyaan yang muncul: Bagaimana mencegah mahasiswa langsung menyalin jawaban dari AI saat latihan mandiri?\nJawaban & tindak lanjut: P-L02 mewajibkan mahasiswa menuliskan alasan terlebih dahulu sebelum AI memberi petunjuk, serta menegaskan bahwa hasil latihan bersifat formatif (berisiko rendah) dan tetap memerlukan verifikasi manusia terhadap rujukan."
   },
   {
     "objectID": "portfolio/UAS/01-penugasan-kontribusi.html",
     "href": "portfolio/UAS/01-penugasan-kontribusi.html",
     "title": "Penugasan dan Kontribusi",
     "section": "",
-    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: [Isi].\n\n\n\n\n\n\n\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\n[Isi]\n[Ringkas temuan minimal 3 calon pengguna per tim]\n[Isi]\n[Tautkan]\n[Isi status dan kendala]\n\n\n\nCantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nTim, tema, periode dan tautan repo resmi: Tim 02 — Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri (K-L02, S-L02, P-L02), November–Desember 2026, https://github.com/ambreluee/kipp-triune-academic-commons.\n\n\n\nID artefak / alur belajar\nKebutuhan pengguna dan bukti discovery\nPenulis/peran tiap anggota\nIssue dan PR\nStatus\n\n\n\n\nK-L02 (Knowledge: Metakognisi & Belajar Aktif)\nMahasiswa sering mengira hafal rumus berarti paham konsep; butuh siklus penetapan sasaran, pencatatan alasan, dan keyakinan (mengacu Flavell, 1979 & Roediger & Karpicke, 2006).\nTim 02 (Cecilia Maura — 18225049: penyusunan struktur Paper, Slide, dan integrasi alur metakognisi)\nBranch tim-02/K-L02-metakognisi\nDraf siap uji; terintegrasi di Paper & Slide\n\n\nS-L02 (Skills: Prosedur Kuis & 6 Miskonsepsi Bayes)\nMahasiswa kerap tertukar antara sensitivitas (90%) dan probabilitas posterior (15,4% pada prevalensi 1%); butuh dua set soal paralel (tes penyakit & filter phishing) dengan umpan balik alasan.\nTim 02 (Cecilia Maura — 18225049: penyelarasan contoh sintetis 10.000 orang & kelompok pembanding 585 hasil positif)\nBranch S-L02\nDraf siap uji; tervalidasi secara konseptual\n\n\nP-L02 (Prompts: Pendamping Refleksi AI)\nPengguna cenderung langsung meminta jawaban akhir ke AI; butuh prompt yang memaksa AI bertanya satu per satu, memeriksa alasan terhadap rujukan, dan memberi petunjuk bertahap.\nTim 02 (Cecilia Maura — 18225049: penetapan batasan AI sebagai pendamping refleksi, bukan pengganti penalaran)\nBranch docs/p-l02\nDraf siap uji; batas privasi & otoritas terjaga\n\n\n\nCatatan: Seluruh artefak berstatus draf formatif yang terbuka untuk peer review dan pull request lanjutan, dan belum diklaim sebagai bukti efektivitas empiris penuh.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "lk/lk-UTS/soal-uts.html",
@@ -6229,21 +6261,21 @@
     "href": "portfolio/UAS/02-review-dan-uji.html",
     "title": "Review, Uji Pengguna, dan Revisi",
     "section": "",
-    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: [Tautkan].\n\n\n\n\n\n\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\n[Isi reviewer, tanggal, komentar substantif]\n[Isi]\n[Isi]\n\n\nUji pengguna di luar tim\n[Isi tugas, minimal 2 pengguna, hasil dan batas uji]\n[Isi]\n[Isi]\n\n\n\nCantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.\n\n\n\n Kembali ke atas"
+    "text": "Indeks · Contoh\nID artefak, PR, dan hasil validasi: K-L02, S-L02, P-L02 pada https://github.com/ambreluee/kipp-triune-academic-commons.\n\n\n\nBukti\nTemuan/masukan\nTindakan dan hasil revisi\nKontributor dan tautan\n\n\n\n\nReview lintas tim\nPeninjau meminta penegasan bahwa contoh 15,4% (90 positif benar dari 585 total positif) adalah ilustrasi mekanisme, bukan hasil eksperimen peserta nyata, serta memperjelas siapa sasaran primer vs sekunder.\nMenambahkan kalimat eksplisit di Paper.qmd bahwa contoh tersebut bersifat sintetis/ilustratif dan memisahkan sasaran primer (mahasiswa) dari sasaran sekunder (pengajar).\nTim 02 & peninjau kelas K-01\n\n\nUji pengguna di luar tim\nDua rekan mahasiswa di luar Tim 02 mencoba membaca alur soal paralel (tes penyakit → filter phishing). Keduanya paham cara membedakan penyebut (585 vs 100), tetapi merasa istilah probabilitas posterior terlalu cepat muncul tanpa contoh angka.\nMenempatkan contoh angka 10.000 orang di bagian Attention sebelum definisi teknis dan menegaskan bahwa dugaan miskonsepsi diperlakukan sebagai hipotesis, bukan label tetap.\nTim 02 (Cecilia Maura — 18225049)\n\n\n\nSumber yang diperiksa & Deklarasi AI: - Sumber rujukan: Flavell (1979) dan Roediger & Karpicke (2006) diperiksa langsung untuk akurasi sitasi pada Paper.qmd. - Deklarasi AI: AI digunakan sebagai kopilot penyuntingan struktur kalimat pada Paper dan Slide agar sesuai kerangka TAIDA. Keluaran AI yang mengklaim peningkatan skor belajar secara empiris ditolak karena belum ada pengujian pengguna skala penuh. Tidak ada data pribadi pengguna atau materi berhak cipta tanpa izin yang diunggah ke AI.\n\n\n\n Kembali ke atas"
   },
   {
     "objectID": "portfolio/UAS/04-refleksi-individual.html",
     "href": "portfolio/UAS/04-refleksi-individual.html",
     "title": "Refleksi Individual",
     "section": "",
-    "text": "Indeks · Contoh\nUlangi untuk setiap anggota atau tautkan halaman refleksi masing-masing."
+    "text": "Indeks · Contoh"
   },
   {
-    "objectID": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
-    "href": "portfolio/UAS/04-refleksi-individual.html#nama-nim",
+    "objectID": "portfolio/UAS/04-refleksi-individual.html#cecilia-maura-ciptami-paskadina-18225049",
+    "href": "portfolio/UAS/04-refleksi-individual.html#cecilia-maura-ciptami-paskadina-18225049",
     "title": "Refleksi Individual",
-    "section": "[Nama — NIM]",
-    "text": "[Nama — NIM]\n\nKontribusi: [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].\nKomunikasi dan kolaborasi: [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].\nIntegritas AI: [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].\nPembelajaran: [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa]."
+    "section": "Cecilia Maura Ciptami Paskadina — 18225049",
+    "text": "Cecilia Maura Ciptami Paskadina — 18225049\n\nKontribusi: Berperan aktif dalam Tim 02 menyusun dan menyelaraskan narasi diseminasi untuk artefak K-L02, S-L02, dan P-L02 ke dalam Paper Akademik UAS dan Slide Presentasi 5 Menit menggunakan kerangka TAIDA, serta menjaga konsistensi contoh sintetis Teorema Bayes (90/585 ≈ 15,4%) dan daftar pustaka (Flavell, 1979; Roediger & Karpicke, 2006).\nKomunikasi dan kolaborasi: Masukan dari peninjau lintas tim dan dua pengguna uji di luar tim membuat saya sadar bahwa istilah teknis seperti probabilitas posterior perlu didahului contoh angka konkret (10.000 orang) agar pembaca langsung melihat kesalahan kelompok pembanding sebelum masuk ke rumus.\nIntegritas AI: AI digunakan sebatas membantu merapikan struktur kalimat dan pacing catatan presenter pada Slide.qmd. Saya menolak klaim AI yang menyatakan artefak sudah terbukti efektif secara empiris, serta memastikan seluruh angka, rujukan, dan batasan draf diperiksa manual.\nPembelajaran: Saya belajar bahwa mengomunikasikan artefak akademik bukan soal memamerkan kecanggihan konsep, melainkan jujur menyatakan batas bukti (status draf/ilustratif) dan merancang ajakan aksi yang kecil serta aman dicoba. Langkah perbaikan berikutnya: melakukan uji pengguna terstruktur dengan pre-test dan post-test paralel berjeda dua hari untuk memperoleh data empiris nyata."
   },
   {
     "objectID": "portfolio/UAS/Slide.html#dari-hafalan-menuju-pemahaman",
