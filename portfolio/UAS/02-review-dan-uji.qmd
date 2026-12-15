@@ -4,12 +4,13 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** `K-L02`, `S-L02`, `P-L02` pada <https://github.com/ambreluee/kipp-triune-academic-commons>.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim** | Peninjau meminta penegasan bahwa contoh 15,4% (90 positif benar dari 585 total positif) adalah ilustrasi mekanisme, bukan hasil eksperimen peserta nyata, serta memperjelas siapa sasaran primer vs sekunder. | Menambahkan kalimat eksplisit di [Paper.qmd](Paper.qmd) bahwa contoh tersebut bersifat sintetis/ilustratif dan memisahkan sasaran primer (mahasiswa) dari sasaran sekunder (pengajar). | Tim 02 & peninjau kelas K-01 |
+| **Uji pengguna di luar tim** | Dua rekan mahasiswa di luar Tim 02 mencoba membaca alur soal paralel (tes penyakit → filter *phishing*). Keduanya paham cara membedakan penyebut (585 vs 100), tetapi merasa istilah *probabilitas posterior* terlalu cepat muncul tanpa contoh angka. | Menempatkan contoh angka 10.000 orang di bagian *Attention* sebelum definisi teknis dan menegaskan bahwa dugaan miskonsepsi diperlakukan sebagai hipotesis, bukan label tetap. | Tim 02 (Cecilia Maura — 18225049) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+**Sumber yang diperiksa & Deklarasi AI:**
+- **Sumber rujukan:** Flavell (1979) dan Roediger & Karpicke (2006) diperiksa langsung untuk akurasi sitasi pada [Paper.qmd](Paper.qmd).
+- **Deklarasi AI:** AI digunakan sebagai kopilot penyuntingan struktur kalimat pada *Paper* dan *Slide* agar sesuai kerangka TAIDA. Keluaran AI yang mengklaim peningkatan skor belajar secara empiris ditolak karena belum ada pengujian pengguna skala penuh. Tidak ada data pribadi pengguna atau materi berhak cipta tanpa izin yang diunggah ke AI.

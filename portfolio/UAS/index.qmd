@@ -1,24 +1,34 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio untuk proyek **Tim 02**.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
 
+- **Tim:** Tim 02 (KIPP K-01)
+- **Anggota:** Cecilia Maura Ciptami Paskadina (18225049) beserta rekan Tim 02
+- **Tema:** Metakognisi, Miskonsepsi, dan AI dalam Pembelajaran Mandiri (*K-L02*, *S-L02*, *P-L02* — konteks Teorema Bayes)
+- **Repo resmi:** <https://github.com/ambreluee/kipp-triune-academic-commons>
+- **Periode:** November – Desember 2026
+- **Status:** Siap dinilai
+
+## Tautan Artefak & Subhalaman UAS
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper Akademik UAS](Paper.qmd)
+- [Slide Presentasi 5 Menit](Slide.qmd)
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

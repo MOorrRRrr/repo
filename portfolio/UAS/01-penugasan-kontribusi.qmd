@@ -4,11 +4,12 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 02 — *Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri* (`K-L02`, `S-L02`, `P-L02`), November–Desember 2026, <https://github.com/ambreluee/kipp-triune-academic-commons>.
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| **K-L02** (Knowledge: Metakognisi & Belajar Aktif) | Mahasiswa sering mengira hafal rumus berarti paham konsep; butuh siklus penetapan sasaran, pencatatan alasan, dan keyakinan (mengacu Flavell, 1979 & Roediger & Karpicke, 2006). | Tim 02 (Cecilia Maura — 18225049: penyusunan struktur *Paper*, *Slide*, dan integrasi alur metakognisi) | Branch [`tim-02/K-L02-metakognisi`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/tim-02/K-L02-metakognisi) | Draf siap uji; terintegrasi di Paper & Slide |
+| **S-L02** (Skills: Prosedur Kuis & 6 Miskonsepsi Bayes) | Mahasiswa kerap tertukar antara sensitivitas (90%) dan probabilitas posterior (15,4% pada prevalensi 1%); butuh dua set soal paralel (tes penyakit & filter *phishing*) dengan umpan balik alasan. | Tim 02 (Cecilia Maura — 18225049: penyelarasan contoh sintetis 10.000 orang & kelompok pembanding 585 hasil positif) | Branch [`S-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/S-L02) | Draf siap uji; tervalidasi secara konseptual |
+| **P-L02** (Prompts: Pendamping Refleksi AI) | Pengguna cenderung langsung meminta jawaban akhir ke AI; butuh *prompt* yang memaksa AI bertanya satu per satu, memeriksa alasan terhadap rujukan, dan memberi petunjuk bertahap. | Tim 02 (Cecilia Maura — 18225049: penetapan batasan AI sebagai pendamping refleksi, bukan pengganti penalaran) | Branch [`docs/p-l02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/docs/p-l02) | Draf siap uji; batas privasi & otoritas terjaga |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+Catatan: Seluruh artefak berstatus draf formatif yang terbuka untuk *peer review* dan *pull request* lanjutan, dan belum diklaim sebagai bukti efektivitas empiris penuh.

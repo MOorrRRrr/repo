@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Cecilia Maura Ciptami Paskadina — 18225049
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Berperan aktif dalam Tim 02 menyusun dan menyelaraskan narasi diseminasi untuk artefak `K-L02`, `S-L02`, dan `P-L02` ke dalam [Paper Akademik UAS](Paper.qmd) dan [Slide Presentasi 5 Menit](Slide.qmd) menggunakan kerangka TAIDA, serta menjaga konsistensi contoh sintetis Teorema Bayes (90/585 ≈ 15,4%) dan daftar pustaka (Flavell, 1979; Roediger & Karpicke, 2006).
+- **Komunikasi dan kolaborasi:** Masukan dari peninjau lintas tim dan dua pengguna uji di luar tim membuat saya sadar bahwa istilah teknis seperti *probabilitas posterior* perlu didahului contoh angka konkret (10.000 orang) agar pembaca langsung melihat kesalahan kelompok pembanding sebelum masuk ke rumus.
+- **Integritas AI:** AI digunakan sebatas membantu merapikan struktur kalimat dan *pacing* catatan presenter pada [Slide.qmd](Slide.qmd). Saya menolak klaim AI yang menyatakan artefak sudah terbukti efektif secara empiris, serta memastikan seluruh angka, rujukan, dan batasan draf diperiksa manual.
+- **Pembelajaran:** Saya belajar bahwa mengomunikasikan artefak akademik bukan soal memamerkan kecanggihan konsep, melainkan jujur menyatakan batas bukti (status draf/ilustratif) dan merancang ajakan aksi yang kecil serta aman dicoba. Langkah perbaikan berikutnya: melakukan uji pengguna terstruktur dengan *pre-test* dan *post-test* paralel berjeda dua hari untuk memperoleh data empiris nyata.

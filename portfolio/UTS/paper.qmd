@@ -3,7 +3,7 @@ title: "MBTI sebagai Pintu Masuk Komunikasi Efektif: Kajian Konseptual dengan Ke
 subtitle: "Preferensi bukan kemampuan: dari membaca stimulus menuju pilihan respons"
 author: "Cecilia Maura Ciptami Paskadina - 19625026"
 lang: id
-status: "Draf"
+status: "Siap dinilai"
 format:
   html:
     toc: true
