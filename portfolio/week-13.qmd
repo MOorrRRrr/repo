@@ -24,7 +24,7 @@ Mengomunikasikan *core meaning* kepada *public* dalam empat ragam format secara 
 
 **Persons dan relationship:** Target publik utama adalah pengunjung umum Saraga (non-teknis, terburu-buru saat berolahraga). Pihak yang ikut terdampak secara reputasi bila pesan dibaca di luar konteks adalah Pak Yanto (petugas kebersihan), Pak Hendra (pengelola), dan Ibu Rina (pedagang).
 
-**Objective dan initial state:** *Objective* saya adalah memastikan pembaca memahami bahwa sistem pelaporan ini masih berupa *usulan uji coba terbatas 7 hari* (bukan kebijakan resmi pengelola) dan bersedia berpartisipasi secara sukarela bila uji coba berjalan. *State awal*: pengunjung sering mengeluhkan bau sore hari, tetapi belum tahu bahwa rencana pelaporan masih berstatus usulan.
+**Objective dan initial state:** *Objective* saya adalah memastikan pembaca memahami bahwa sistem papan jadwal angkut dan kanal lapor cepat ini masih berupa *usulan uji coba terbatas 7 hari* (bukan kebijakan resmi pengelola) dan bersedia berpartisipasi secara sukarela bila uji coba berjalan. *State awal*: pengunjung sering mengeluhkan bau sore hari sampai ke lapangan basket, tetapi belum tahu bahwa rencana pelaporan masih berstatus usulan.
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Mengomunikasikan *core meaning* kepada *public* dalam empat ragam format secara 
 | **Attention** | Judul kebersihan bersama (*"Bersama Menuju Saraga yang Lebih Bersih"*) dan fakta spesifik 5 dari 9 pengecekan sore penuh |
 | **Interest** | Pelaporan 1-ketuk tanpa aplikasi dan tanpa nama, membantu petugas menentukan prioritas |
 | **Desire** | Kawasan lari dan area jajan tetap nyaman dan bersih berdasarkan data nyata, bukan saling menyalahkan |
-| **Action** | Partisipasi sukarela memindai QR apabila uji coba 7 hari resmi dijalankan pengelola |
+| **Action** | Partisipasi sukarela melapor lewat kanal lapor cepat apabila uji coba 7 hari resmi dijalankan pengelola |
 
 **Empat Bahasa / Format Publik (Public Artifacts):**
 1. **Poster singkat (teks utama):**

@@ -2,7 +2,7 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "—"
+self_score: "20/20"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
@@ -112,4 +112,20 @@ Evaluasi lembar kerja Anda secara jujur menggunakan kriteria rubrik Bab 5 beriku
 [Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Penggunaan AI, Analisis, dan Tindak Lanjut
+
+- **Penggunaan AI:** AI tidak digunakan selama wawancara langsung berlangsung; seluruh penggalian masalah, pembacaan sinyal mikro, dan konfirmasi rumusan masalah dilakukan langsung bersama **J**. Setelah wawancara selesai, AI dipakai secara terbatas untuk merapikan pemisahan *fact*, *impact*, *need*, dan *constraint*. Saran AI untuk langsung mengusulkan aplikasi pelacak tugas kelompok ditolak karena belum tentu menjawab dilema relasional koordinator. Nama lengkap, mata kuliah spesifik, dan identitas kelompok J disamarkan demi menjaga privasi.
+- **Feedback & Konfirmasi Partner:** J mengonfirmasi langsung bahwa Draft 2 (*Shared Problem Statement*) sudah tepat menggambarkan ketegangan antara wewenang koordinator dan relasi pertemanan seangkatan, dan menambahkan catatan bahwa 3 anggota aktif sempat bingung bersikap.
+- **Next Practice:** Pada wawancara *discovery* berikutnya, saya akan menanyakan mekanisme kerja yang sudah sempat dicoba (*current workaround*) sebelum menyusun *Draft 1*, serta memastikan ruang jeda 2–3 detik tetap dijaga setiap kali narasumber menunjukkan sinyal keraguan.
+
+## Self-assessment (Rubrik Universal)
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Membaca perubahan peran (*koordinator teknis vs teman seangkatan*), konflik *power/authority*, dan menjaga privasi J |
+| Objective & State | 4 | Asumsi awal (*J bekerja sendiri / anggota malas*) dikoreksi menjadi pemahaman dilema otoritas dan keterbatasan kapasitas |
+| Repertoire, Language & AI | 4 | Lima pertanyaan *discovery* terbuka bebas solusi, validasi empatik, dan penolakan saran aplikasi dari AI |
+| Response & Adaptation | 4 | Sinyal mikro (*jeda 3 detik, menunduk, ketukan jari, nada menurun*) ditangkap dan direspons dengan *silent pause* 2 detik serta validasi |
+| Agreement, Action & Relationship | 4 | *Shared problem statement* (Draft 2) dikonfirmasi bersama J dengan janji menjaga kerahasiaan tanpa menghakimi |
+
+**Total: 20/20 (Lanjut).**

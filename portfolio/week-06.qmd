@@ -33,7 +33,7 @@ Saya memilih **Bagas (pengguna rutin)** sebagai target awal karena ia memiliki *
 
 ## Attention pitch
 
-Data pengecekan awal saya pada satu titik tempat sampah di jalur lari Saraga, dilakukan selama 3 hari dengan 3 jam pengamatan per hari (pagi 07.00, siang 12.00, sore 16.30):
+Data pengecekan awal saya pada titik pengelolaan sampah di dekat lapangan basket Saraga, dilakukan selama 3 hari dengan 3 jam pengamatan per hari (pagi 07.00, siang 12.00, sore 16.30):
 
 | Jam | Hari 1 | Hari 2 | Hari 3 |
 | :--- | :--- | :--- | :--- |
@@ -41,7 +41,7 @@ Data pengecekan awal saya pada satu titik tempat sampah di jalur lari Saraga, di
 | 12.00 | Terkendali | Penuh | Terkendali |
 | 16.30 | Penuh & berbau | Penuh & berbau | Penuh & berbau |
 
-> "Bagas, dari 9 kali pengecekan di jalur selatan Saraga selama 3 hari, tempat sampah penuh dan berbau 5 kali—seluruhnya pada pukul 16.30. Saya belum menyimpulkan penyebabnya. Boleh bantu cek 2 titik lain yang sering kamu lewati agar kita punya data pola sebelum bicara ke pengelola?" *(44 kata)*
+> "Bagas, dari 9 kali pengecekan di titik pengelolaan dekat lapangan basket Saraga selama 3 hari, sampah menumpuk dan berbau menyengat 5 kali—seluruhnya pada pukul 16.30. Saya belum menyimpulkan penyebabnya. Boleh bantu cek 2 titik lain yang sering kamu lewati agar kita punya data pola sebelum bicara ke pengelola?" *(47 kata)*
 
 Evidence yang dipakai adalah catatan 9 pengecekan di atas dan pengalaman dua pengunjung lain. Saya menyebut ukuran sampel ("9 kali pengecekan di satu titik selama 3 hari") secara eksplisit agar tidak menggeneralisasi ke seluruh kawasan Saraga, serta memisahkan *evidence* (5 dari 9 penuh) dari *inference* tentang penyebabnya (apakah karena volume pengunjung sore atau jadwal angkut).
 

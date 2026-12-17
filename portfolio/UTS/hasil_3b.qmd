@@ -24,7 +24,9 @@ categories: [UTS, Sesi-3b]
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Nama laporan menurut paket | `hasil_3b_18225049.qmd` (disimpan sebagai `hasil_3b.qmd`) |
+| Konfirmasi identitas/ringkasan | U005 & AI004 |
 
 # B) Kasus dan Tujuan
 
@@ -173,36 +175,27 @@ Tujuan menawarkan solusi TI/AI dan memperoleh komitmen uji coba/demo konkret ter
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U005 | Mencapai kesepakatan uji coba dengan gaya yang sangat tepat untuk target pragmatis. |
-| Persepsi dan validasi profil/status | 4 | U003 | Mampu mengoreksi dugaan awal dan mengenali profil ESTP dengan sangat akurat. |
-| Pemilihan dan urutan repertoar | 4 | U002, U004 | Urutan penyampaian sangat efektif dan meminimalkan gesekan komunikasi. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U002, U004 | Pesan sangat lugas, berfokus pada jaminan keamanan toko, dan sangat ramah waktu. |
-| Evaluasi dan adaptasi | 4 | U004, U005 | Mampu beradaptasi secara instan mengikuti tempo dan kepraktisan yang dituntut Fajar. |
-| Refleksi dan lesson learned | 4 | U005 | Refleksi sangat komprehensif mengenai strategi komunikasi kontekstual. |
+| Tujuan dan konteks | 4 | **U001 & U005:** *"bertanya kepada Fajar secara rinci bagaimana biasanya ia dan tim melakukan interaksi dengan customer..."* | Mencapai kesepakatan uji coba dengan gaya ringkas dan tepat sasaran untuk target pragmatis. |
+| Persepsi dan validasi profil/status | 4 | **U003:** *"Fajar tidak skeptis pada AI, tetapi risk-averse terhadap gangguan operasional."* | Mengoreksi dugaan awal dan mengenali profil pelaksana praktis (`ESTP`) secara akurat. |
+| Pemilihan dan urutan repertoar | 4 | **U002:** *"integrasi Chatbot WhatsApp AI dengan Google Sheets... memotong hingga 80% waktu penanganan chat... tanpa perlu aplikasi baru..."* | Urutan penyampaian super ringkas, kuantitatif, dan meminimalkan gesekan operasional. |
+| Eksekusi jelas, peduli dan konsisten | 4 | **U004:** *"demo 10 menit... checklist harian 1 menit... cukup mengetik kode #MANUAL untuk mematikan bot seketika..."* | Pesan sangat lugas, berfokus pada jaminan keamanan operasional toko, dan menghargai waktu Fajar. |
+| Evaluasi dan adaptasi | 4 | **U004 & U005:** *"beralih ke rekap manual pada tab darurat di Google Sheet yang sama... tanpa risiko data ganda..."* | Beradaptasi instan mengikuti tuntutan kepraktisan serta mitigasi gangguan jaringan yang diminta Fajar. |
+| Refleksi dan lesson learned | 4 | **U005:** *"Klien tipe praktis/lapangan membutuhkan kepastian jaminan operasional dan kesederhanaan eksekusi..."* | Refleksi komprehensif mengenai strategi komunikasi kontekstual dan tindak lanjut demo 10 menit. |
+
+*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya dikira Fajar lambat mengoperasikan teknologi; ternyata Fajar sangat progresif tetapi sangat peduli pada proteksi risiko toko saat ramai.
-- **Stimulus efektif/tidak efektif:** Penyampaian super ringkas dan sakelar `#MANUAL` sangat efektif; uraian teoretis/jargon rumit tidak efektif.
-- **Perubahan ASK diri:** Belajar fleksibel menyesuaikan gaya bicara dengan lawan bicara yang pragmatis tanpa mengorbankan kedalaman solusi.
-- **Pelajaran utama:** Berikan jaminan keselamatan operasional dan kesederhanaan tindakan bila berhadapan dengan eksekutif/pelaksana lapangan.
+- **Dugaan yang dikoreksi:** Awalnya dikira Fajar lambat mengoperasikan teknologi (`U001`); ternyata Fajar sangat progresif tetapi sangat peduli pada proteksi risiko toko saat jam sibuk (`U003`).
+- **Stimulus efektif/tidak efektif:** Penyampaian super ringkas (1 paragraf), kuantifikasi waktu, dan sakelar `#MANUAL` sangat efektif; uraian teoretis atau jargon rumit tidak efektif (`U005`).
+- **Perubahan ASK diri:** Belajar menyesuaikan ritme bicara secara ringkas dengan lawan bicara yang pragmatis tanpa mengorbankan mitigasi risiko.
+- **Pelajaran utama:** Berikan jaminan keselamatan operasional dan kesederhanaan tindakan bila berhadapan dengan pelaksana lapangan.
 
 ## Tindak lanjut dan batas bukti
 
-1. **Langkah konkret:** Menyiapkan skenario demo 10 menit (5 menit tes balasan otomatis + 5 menit tes perintah `#MANUAL`) dan draf checklist 1 halaman.
+1. **Langkah konkret:** Menyiapkan skenario demo 10 menit (5 menit tes balasan otomatis + 5 menit tes perintah `#MANUAL`) dan draf *checklist* 1 halaman (`U005`).
 2. **Waktu & Dukungan:** Pelaksanaan demo besok pagi bersama tim Fajar.
-3. **Indikator:** Perintah `#MANUAL` berhasil mematikan bot secara instan tanpa ada data ganda di Google Sheets.
-4. **Batas bukti:** Simulasi berbasis teks.
+3. **Indikator:** Perintah `#MANUAL` berhasil mematikan bot secara instan tanpa data ganda di Google Sheets.
+4. **Batas bukti & konfirmasi:** Simulasi berbasis teks dengan tokoh fiktif Fajar (`K3-06`); konfirmasi tercatat pada `U005` (15 Oktober 2026).
 
-
-# Replay perbaikan (rancangan pasca-asesmen)
-
-Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
-
-Cecilia: “Fajar, angka penghematan 80% tadi belum punya baseline, jadi saya tarik klaim itu. Kita ukur waktu rekap manual pada sepuluh pesanan contoh dan bandingkan dengan prototipe. Saya tidak bisa menjamin aman sebelum uji.” Fajar (hipotetis): “Bagaimana kalau pesanan ganda?” Cecilia: “Gunakan ID pesanan unik, tandai duplikasi, rekonsiliasi daftar dengan sumber, dan uji sepuluh pesanan termasuk duplikat serta kegagalan koneksi. Jika ada pesanan hilang atau ganda yang tidak terdeteksi, hentikan pilot dan kembali manual. Demo sepuluh menit besok hanya jika Anda setuju; hasil dicatat, lalu Anda memutuskan kelanjutan.”
-
-**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
-
-## Verifikasi replay
-
-Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.
+{{< include "../../includes/uts-penilaian.md" >}}

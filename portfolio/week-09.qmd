@@ -36,13 +36,13 @@ Percakapan berikut adalah simulasi *role-play*. Rekan saya memerankan Pak Hendra
 
 ## Feature–benefit–value–outcome chain
 
-`QR laporan 1-ketuk di 1 area` → pengunjung melapor titik penuh & petugas cek saat keliling → titik penuh terdeteksi lebih cepat tanpa keliling ekstra → petugas bekerja lebih tepat sasaran dan pengelola mendapat data akurat → kenyamanan pengunjung meningkat tanpa pembengkakan biaya.
+`Papan jadwal + kanal lapor cepat di 1 titik` → pengunjung melapor titik penuh & petugas cek saat keliling → titik penuh terdeteksi lebih cepat tanpa keliling ekstra → petugas bekerja lebih tepat sasaran dan pengelola mendapat data akurat → bau di area lapangan basket berkurang tanpa pembengkakan biaya.
 
 Saya tidak mengklaim rantai ini pasti berhasil. Setiap panah adalah hipotesis, dan **panah terlemah** berada pada langkah pertama-kedua: apakah jumlah pengunjung yang memindai QR cukup banyak (≥ 10 laporan valid) dan jujur (tidak ada laporan palsu).
 
 ## Percakapan dan response
 
-**Saya:** "Pak, berdasarkan data awal di jalur selatan dan masukan Pak Yanto soal tombol 'Selesai', saya ingin mengusulkan uji coba pelaporan sampah tujuh hari di satu area Saraga saja."
+**Saya:** "Pak, berdasarkan data awal di titik dekat lapangan basket dan masukan Pak Yanto soal tombol 'Selesai', saya ingin mengusulkan uji coba papan jadwal angkut dan kanal lapor cepat selama tujuh hari di satu area Saraga saja."
 
 **Pak Hendra:** *(bersandar, nada hati-hati)* "Idenya menarik, tapi belum tentu efektif di lapangan. Saya tidak mau sistem ini malah menambah pekerjaan petugas atau bikin gaduh."
 
@@ -66,7 +66,7 @@ Saya tidak mengklaim rantai ini pasti berhasil. Setiap panah adalah hipotesis, d
 
 | Indikator | Kriteria yang Disepakati |
 | :--- | :--- |
-| Durasi dan cakupan | 7 hari, hanya 1 area (jalur selatan Saraga) |
+| Durasi dan cakupan | 7 hari, hanya 1 titik pengelolaan (dekat lapangan basket Saraga) |
 | Ambang bukti (*Evidence threshold*) | Minimal 10 laporan valid, akurasi ≥ 80% |
 | Aturan penghentian (*Stop rule*) | Beban kerja petugas terganggu atau marak laporan palsu |
 | Keputusan lanjutan | Evaluasi bersama di akhir periode; hasil saat ini adalah ketertarikan bersyarat (*Desire*), bukan izin permanen |

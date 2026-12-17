@@ -26,18 +26,18 @@ Percakapan berikut adalah simulasi *role-play* lanjutan dari skenario pengelolaa
 
 Dari pemetaan Minggu 6, pola kepenuhan tempat sampah paling sering muncul pada sore hari (pukul 16.30) di jalur selatan. Namun, Pak Yanto memiliki *authority* atas alur kerja lapangan dan berada pada state **waspada** karena khawatir sistem baru akan menambah beban kerjanya. Karena itu, masalah yang dibawa bukan "petugas kurang sering keliling", melainkan petugas tidak memiliki peta prioritas titik penuh sebelum berkeliling.
 
-**Solution hypothesis.** Stiker QR sederhana pada titik sampah yang memungkinkan pengunjung menekan satu pilihan status ("Terkendali" atau "Penuh"), yang direkap dalam satu daftar prioritas harian bagi petugas, dapat membantu Pak Yanto menentukan titik mana yang perlu didahulukan saat keliling rutin tanpa menambah frekuensi keliling.
+**Solution hypothesis.** Kombinasi **papan jadwal angkut sampah** yang terlihat jelas di titik pengelolaan dan **kanal lapor cepat** satu tombol ("Terkendali" atau "Penuh") dengan pengingat ringkas saat jam keliling rutin dapat membantu Pak Yanto menentukan titik mana yang perlu didahulukan tanpa menambah frekuensi keliling.
 
 | Problem | Mechanism | Expected benefit | Value bagi Pak Yanto |
 | :--- | :--- | :--- | :--- |
-| Petugas harus mengecek semua titik secara merata meski sebagian masih kosong | Pengunjung memindai QR untuk melapor status "Penuh" dengan waktu tercatat | Titik yang penuh terlihat dalam daftar ringkas sebelum keliling | Menghemat tenaga dan waktu dengan langsung menuju titik prioritas |
-| Petugas khawatir harus terus memantau HP dan mengetik laporan | Pemeriksaan daftar hanya dilakukan saat jam keliling rutin; pembaruan status cukup satu tombol "Selesai" | Tidak ada gangguan notifikasi terus-menerus dan tidak perlu mengetik | Beban kerja tetap terkendali dan otonomi jadwal keliling terjaga |
+| Petugas harus mengecek semua titik secara merata meski sebagian masih kosong | Pengunjung melapor status "Penuh" lewat kanal lapor cepat, lalu terlihat bersama papan jadwal angkut | Titik yang penuh terlihat dalam daftar ringkas sebelum keliling | Menghemat tenaga dan waktu dengan langsung menuju titik prioritas |
+| Petugas khawatir harus terus memantau HP dan mengetik laporan | Pengingat & pemeriksaan daftar hanya dilakukan saat jam keliling rutin; pembaruan status cukup satu tombol "Selesai" | Tidak ada gangguan notifikasi terus-menerus dan tidak perlu mengetik | Beban kerja tetap terkendali dan otonomi jadwal keliling terjaga |
 
 **Detoks fitur (pemangkasan):** Dari empat fitur awal, saya memangkas dua fitur: (1) notifikasi *real-time* WhatsApp setiap ada laporan masuk, karena mengganggu fokus kerja petugas, dan (2) kolom catatan teks wajib bagi petugas saat menyelesaikan tugas. Saya mempertahankan mekanisme daftar prioritas pasif dan tombol tunggal "Selesai". Batas solusi: sistem hanya membantu penentuan prioritas, bukan menambah kapasitas angkut.
 
 ## Pitch, walkthrough, dan teach-back
 
-**Saya:** "Pak Yanto, berdasarkan catatan minggu lalu, beberapa titik di jalur selatan sering penuh pada sore hari, tetapi titik lain masih aman. Saya mau mengusulkan sistem pelaporan sederhana: pengunjung melapor kalau tempat sampah penuh, lalu Bapak cukup mengecek daftarnya untuk menentukan prioritas. Boleh saya tunjukkan alurnya?"
+**Saya:** "Pak Yanto, berdasarkan catatan minggu lalu, titik pengelolaan dekat lapangan basket sering penuh dan berbau pada sore hari, tetapi titik lain masih aman. Saya mau mengusulkan papan jadwal angkut sederhana dan kanal lapor cepat: pengunjung melapor kalau penuh, lalu Bapak cukup mengecek daftarnya untuk menentukan prioritas. Boleh saya tunjukkan alurnya?"
 
 **Pak Yanto:** *(mengernyit, nada suara datar)* "Berarti saya harus sering buka HP ya? Saya juga harus keliling terus."
 

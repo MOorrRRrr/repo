@@ -1,13 +1,18 @@
 ---
 title: "Dari Hafalan Menuju Pemahaman: Integrasi Metakognisi dan AI dalam Pembelajaran Mandiri"
-author: "Tim 02"
+author: "Cecilia Maura Ciptami Paskadina (18225049) — Tim 02"
 subtitle: "II2100 Komunikasi Interpersonal dan Publik | KIPP Triune Academic Commons"
+date: "2026-12-07"
 lang: id
 format:
   html:
-    toc: false
-    number-sections: false
+    toc: true
+    toc-depth: 3
+    number-sections: true
+categories: [UAS, TAIDA, Metakognisi, Tim-02]
 ---
+
+[Indeks UAS](index.qmd) · [Slide Presentasi 5 Menit](Slide.qmd) · [Penugasan & Kontribusi](01-penugasan-kontribusi.qmd)
 
 ## Abstrak
 
@@ -39,7 +44,25 @@ Integrasi ketiga artefak menawarkan cara untuk menentukan bagian materi yang per
 
 AI berperan sebagai pendamping refleksi, bukan pengganti penalaran atau pengajar. Kunci dan umpan balik perlu diperiksa terhadap rujukan, sedangkan data pribadi dan materi tanpa izin tidak boleh dibagikan. Perubahan skor dan jumlah dugaan miskonsepsi dapat digunakan sebagai indikator evaluasi awal, tetapi tidak membuktikan penguasaan menyeluruh. Manfaat tersebut merupakan nilai yang ditawarkan oleh rancangan artefak, bukan hasil pengujian pengguna yang telah terbukti.
 
-Sebagai ilustrasi manfaat, mahasiswa yang menjawab 90% dengan keyakinan tinggi dapat menelusuri bahwa penyebut yang benar adalah seluruh hasil positif (585), bukan seluruh orang sakit (100). Catatan alasan tersebut memberi sasaran belajar ulang yang konkret. Pada soal paralel phishing, mahasiswa kemudian perlu menjelaskan kelompok pembanding tanpa mengandalkan hafalan angka sebelumnya. Ini contoh mekanisme, bukan hasil peserta nyata. Dibanding sekadar membaca ulang, pendekatan ini menghasilkan catatan alasan yang dapat diperiksa; biayanya adalah waktu latihan dan verifikasi umpan balik.
+### Kerangka Triune Intelligence dan Perbandingan Pola Belajar
+
+Ketiga artefak bekerja sebagai satu ekosistem *Triune Intelligence*:
+
+1. **Individual Intelligence (II):** Mahasiswa menetapkan sasaran belajar, mengerjakan *pre-test* tanpa melihat kunci, menuliskan alasan pemilihan kelompok pembanding, serta menandai tingkat keyakinan (*confidence*) di `K-L02` dan `S-L02`.
+2. **Artificial Intelligence (AI):** Melalui instruksi terstruktur `P-L02`, AI dibatasi hanya sebagai pendamping refleksi yang mengajukan pertanyaan satu per satu dan memberi petunjuk bertahap setelah mahasiswa mencoba—bukan pemberi jawaban instan.
+3. **Collective Intelligence (CI):** Umpan balik lintas tim melalui *peer review*, *pull request*, dan uji coba soal paralel bersama rekan luar tim dipakai untuk menguji kejelasan istilah dan menemukan miskonsepsi yang terlewat.
+
+| Aspek Pembanding | Pola Belajar Pasif (Sebelum) | Siklus `K-L02 → S-L02 → P-L02` (Sesudah) |
+|---|---|---|
+| **Fokus latihan** | Menghafal rumus dan mencocokkan angka akhir | Menulis alasan penentuan kelompok pembanding (`585` vs `100`) dan tingkat keyakinan |
+| **Peran AI** | Diminta langsung memberi jawaban akhir tanpa proses berpikir | Dibatasi oleh `P-L02` untuk bertanya satu per satu dan memverifikasi alasan ke rujukan |
+| **Penanganan miskonsepsi** | Tidak terdeteksi bila angka akhir kebetulan benar | Dipetakan lewat enam miskonsepsi Bayes dan diuji ulang dengan soal paralel (*phishing*) |
+
+### Ilustrasi Mekanisme dan Review Awal
+
+Sebagai ilustrasi mekanisme, mahasiswa yang menjawab 90% dengan keyakinan tinggi dapat menelusuri bahwa penyebut yang benar adalah seluruh hasil positif (585), bukan seluruh orang sakit (100). Catatan alasan tersebut memberi sasaran belajar ulang yang konkret. Pada soal paralel *phishing*, mahasiswa kemudian perlu menjelaskan kelompok pembanding tanpa mengandalkan hafalan angka sebelumnya. Ini contoh mekanisme, bukan hasil peserta nyata. Dibanding sekadar membaca ulang, pendekatan ini menghasilkan catatan alasan yang dapat diperiksa; biayanya adalah waktu latihan dan verifikasi umpan balik.
+
+Dalam *review* lintas tim dan uji pembaca awal oleh dua rekan di luar Tim 02, ditemukan bahwa istilah *probabilitas posterior* terasa terlalu cepat muncul bila tidak didahului contoh angka konkret. Perbaikan dilakukan dengan menempatkan ilustrasi 10.000 orang pada bagian *Attention* serta menegaskan status contoh sebagai ilustrasi sintetis dan status ketiga artefak sebagai draf formatif yang masih memerlukan pengujian empiris lebih luas.
 
 ## Action — Mulai uji pemahamanmu
 

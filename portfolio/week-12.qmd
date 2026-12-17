@@ -84,14 +84,14 @@ Topik deliberasi: menentukan langkah awal perbaikan pengelolaan sampah di jalur 
 - **Sufficient agreement:** Keempat pihak menyetujui Opsi 5 (uji coba pelaporan 7 hari dengan wadah tertutup dan tanpa memindah ke depan lapak) tanpa ada penolakan.
 - **Dissent yang dipertahankan:** Keberatan Bagas bahwa jumlah tempat sampah masih kurang tetap dicatat utuh dalam notulensi dan menjadi agenda wajib pada evaluasi H8—bukan dihapus demi kesepakatan semu.
 - **Safeguards:**
-  1. Pelaporan dan papan QR tidak menyebut nama petugas maupun menyalahkan kelompok pengunjung tertentu.
+  1. Pelaporan dan papan jadwal tidak menyebut nama petugas maupun menyalahkan kelompok pengunjung tertentu.
   2. Ibu Rina dan Pak Yanto memiliki hak henti sepihak (*stop rule*) kapan saja selama 7 hari bila terjadi gangguan operasional atau bau di lapak.
   3. Pengunjung tidak diberi wewenang menegur langsung pengguna lain atau petugas; semua masukan masuk lewat form anonim.
 
 ## Collective action, review plan, dan AI
 
 - **Collective action & review plan:**
-  - *H-1:* Saya menyiapkan QR & form anonim serta memastikan kesediaan Pak Yanto.
+  - *H-1:* Saya menyiapkan papan jadwal, kanal lapor anonim, serta memastikan kesediaan Pak Yanto.
   - *H0:* Pak Hendra mengonfirmasi titik pemasangan wadah tertutup; Ibu Rina ikut mengecek jarak aman dari lapak.
   - *H1–H7:* Pengunjung melapor, Pak Yanto cek saat keliling rutin, saya memantau akurasi serta *checkpoint* H3.
   - *H8 (Review terbuka):* Semua pihak mengevaluasi data laporan dan membahas ulang *dissent* Bagas terkait penambahan unit.

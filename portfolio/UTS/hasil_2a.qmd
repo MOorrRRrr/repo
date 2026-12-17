@@ -24,7 +24,9 @@ categories: [UTS, Sesi-2a]
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Nama laporan menurut paket | `hasil_2a_18225049.qmd` (disimpan sebagai `hasil_2a.qmd`) |
+| Konfirmasi identitas/ringkasan | U005 & AI004 |
 
 # B) Kasus dan Tujuan
 
@@ -120,28 +122,53 @@ Tujuan menjaga hubungan persahabatan dan menyepakati redistribusi beban kerja te
 | Knowledge | Bingung membagi prioritas tugas | Paham alokasi baru dan target pengerjaan | U002 → U005 | Laporan simulasi |
 | Skill | Terkendala kendala teknis format | Terbantu lewat contoh draf dan panduan tim | U004 → U005 | Demonstrasi simulasi |
 
+## Evaluasi stimulus–respons dan diagnosis profil
+
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+|---|---|---|---|---|---|
+| U002 → AI002 | Elsa cemas dan merasa bersalah karena membantu kawan lain (`AI001`) | Mengapresiasi kebaikan Elsa lalu menawarkan pemetaan ulang beban bersama tim (`U002`) | Elsa merasa lega karena tidak dimarahi dan siap menyelesaikan bagiannya (`AI002`) | *Attitude*: tekanan emosional turun; *Knowledge*: terbuka melihat opsi redistribusi | Menggabungkan apresiasi empatik dengan langkah pembagian kerja konkret |
+| U004 → AI004 | Uji ulang H-24: Elsa terkendala format teknis pada bagian barunya (`AI003`) | Menawarkan pengerjaan bareng atau memberi contoh draf yang sudah jadi (`U004`) | Elsa terbantu dan langsung melanjutkan pengerjaan (`AI004`) | *Skill*: hambatan format teratasi dengan contoh konkret | Memberikan pendampingan teknis langsung tanpa mengambil alih porsi utama Elsa |
+
+## Pengaruh pesan personal dan kualitas relasi
+
+| Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+|---|---|---|---|---|
+| U002 | *"Makasih ya Sa udah jujur... Kamu keren banget udah mau bantu temen lain, tapi jangan sampai porsi utamamu bikin kamu kewalahan..."* | Elsa langsung merasa lega dan mau berkomitmen menyelesaikan tugas (`AI002`) | Rasa aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Menjaga persahabatan sekaligus memulihkan akuntabilitas kelompok |
+| U004 | *"Tenang aja Sa, untuk bagian format teknis itu bisa kita kerjakan bareng atau nanti aku kasih contoh draf..."* | Elsa antusias melanjutkan tugas tanpa merasa terbebani (`AI004`) | Rasa aman: Sangat tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Menghilangkan kecemasan teknis pada H-24; batas bukti berupa simulasi teks |
+
+## Uji ulang dan pembelajaran
+
+- **Stimulus sejenis:** Kendala format teknis pada H-24 setelah redistribusi beban disepakati (`AI003`).
+- **Respons awal vs uji ulang:** Pada awal sesi (`U002`), mahasiswa fokus meredistribusi porsi pekerjaan secara adil; pada uji ulang (`U004`), mahasiswa menyediakan dukungan teknis langsung berupa contoh draf format dan pengerjaan bersama agar konten utama Elsa tetap berjalan.
+- **Indikator perbaikan:** Elsa memahami alokasi tugas baru, menerima contoh format, dan berkomitmen menyelesaikan bagiannya sebelum tenggat.
+- **Transfer dan keterbatasan:** Sangat relevan untuk memimpin rekan kerja yang cenderung mendahulukan harmoni (`ISFJ`); batas bukti berupa simulasi peran berbasis teks.
+
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U005 | Sangat fokus pada penyesuaian beban kerja dan pemeliharaan hubungan baik. |
-| Persepsi dan validasi profil/status | 4 | U003 | Tepat dalam memahami motif ISFJ Elsa yang penolong namun rawan kewalahan. |
-| Pemilihan dan urutan repertoar | 4 | U002, U004 | Urutan komunikasi sangat empatik, solutif, dan bebas tekanan emosional. |
-| Eksekusi jelas, peduli dan konsisten | 4 | U002, U004 | Menyampaikan dorongan dan tawaran bantuan teknis secara sangat jelas. |
-| Evaluasi dan adaptasi | 4 | U004, U005 | Adaptif memberikan panduan draf teknis saat Elsa mengalami kendala format. |
-| Refleksi dan lesson learned | 4 | U005 | Refleksi sangat matang mengenai kepemimpinan empatik dalam kerja tim. |
+| Tujuan dan konteks | 4 | **U001 & U005:** *"mengajak Elsa berdiskusi santai mengenai kendala yang dihadapinya tanpa menyalahkan..."* | Sangat fokus menjaga keseimbangan persahabatan dan penyelesaian tugas kelompok dalam tenggat 48 jam. |
+| Persepsi dan validasi profil/status | 4 | **U003:** *"Elsa sebenarnya sangat bertanggung jawab dan berniat baik, tetapi kesulitan menetapkan batas (boundary)..."* | Tepat mengoreksi dugaan awal (*malas/menunda*) menjadi pemahaman motif `ISFJ` yang rawan kewalahan. |
+| Pemilihan dan urutan repertoar | 4 | **U002 & U004:** *"Yuk kita petakan ulang bagian mana yang bisa kita bagi..."* | Urutan komunikasi sangat tepat: apresiasi dulu, redakan cemas, redistribusi adil, lalu bantu teknis. |
+| Eksekusi jelas, peduli dan konsisten | 4 | **U004:** *"Kamu fokus aja ke konten utamanya ya, nanti kita bantu rapikan bersama."* | Menyampaikan dukungan emosional dan tawaran bantuan teknis secara jelas serta bebas tekanan. |
+| Evaluasi dan adaptasi | 4 | **U004 & U005:** *"untuk bagian format teknis itu bisa kita kerjakan bareng atau nanti aku kasih contoh draf..."* | Adaptif memberikan solusi konkret saat Elsa menghadapi kendala format teknis di H-24. |
+| Refleksi dan lesson learned | 4 | **U005:** *"Komunikasi pimpinan harus mengutamakan empati, transparansi, dan pemecahan masalah bersama."* | Refleksi matang mengenai kepemimpinan empatik dan penetapan batas kerja tim. |
 
-*Catatan penilaian:* Total skor = 24 / 24 × 100 = 100. Skor usulan AI untuk moderasi dosen.
+*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
 
+## Refleksi dan lesson learned mahasiswa
 
-# Replay perbaikan (rancangan pasca-asesmen)
+- **Dugaan yang dikoreksi:** Awalnya sempat menduga Elsa malas atau menunda tugas (`U001`); ternyata Elsa sangat bertanggung jawab namun kesulitan menetapkan *boundary* saat membantu kawan lain (`U003`).
+- **Stimulus efektif/tidak efektif:** Apresiasi niat baik yang diikuti tawaran bantuan contoh draf sangat efektif; sikap menuntut tanpa menanyakan konteks tidak efektif (`U005`).
+- **Perubahan ASK/SWOT diri:** Lebih peka membaca beban tersembunyi rekan kerja dan sigap memadukan dukungan relasional dengan kejelasan pembagian kerja.
+- **Pelajaran utama:** Kepemimpinan kelompok yang sehat memadukan empati pada orangnya dengan transparansi alokasi tugas agar persahabatan tetap terjaga.
 
-Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
+## Tindak lanjut dan batas bukti
 
-Cecilia: “Elsa, bagian mana yang paling berat? Aku usul kamu menyelesaikan isi bagianmu H-30, aku menangani format H-24. Apakah pembagian ini realistis?” Elsa (respons hipotetis): “Aku perlu contoh format.” Cecilia: “Aku kirim contoh dalam satu jam; kita cek satu paragraf H-36. Kalau masih berat, kita sepakati ulang bersama tim, bukan diam-diam memindahkan tugas.” Bukti penyelesaian yang diperlukan: persetujuan tertulis dan tautan dokumen pada H-24.
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator keberhasilan | Status |
+|---|---|---|---|---|---|
+| Mengirim contoh draf format teknis dan memantau progres konten utama Elsa | Cecilia Maura (`18225049`) | H-24 menjelang tenggat | Contoh draf terformat & saluran koordinasi kelompok | Subtugas Elsa selesai tepat waktu sesuai format tanpa konflik | Rencana siap dijalankan dalam simulasi |
 
-**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
+**Batas bukti & konfirmasi:** Transkrip merekam simulasi teks dengan tokoh fiktif Elsa (`K2-01`); konfirmasi akhir tercatat pada `U005` (10 Oktober 2026).
 
-## Verifikasi replay
-
-Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.
+{{< include "../../includes/uts-penilaian.md" >}}

@@ -28,9 +28,9 @@ Pada Minggu 9, Pak Hendra sudah menyatakan ketertarikan bersyarat (*Desire*), te
 
 | Barrier (Hambatan Eksekusi) | Person dengan Authority | Respons / Penanganan |
 | :--- | :--- | :--- |
-| Izin penempatan stiker QR di area jalur selatan | Pak Hendra (Pengelola Saraga) | Harus menyetujui titik lokasi secara resmi sebelum QR dipasang |
-| Kesediaan menjalankan cek daftar & tombol "Selesai" | Pak Yanto (Petugas Kebersihan) | Memiliki hak menyetujui atau menolak bila mengganggu rute rutin |
-| Pembuatan QR, rekap harian, dan verifikasi akurasi | Saya (Dita / Inisiator) | Dikerjakan mandiri di sela jadwal kuliah tanpa membebani petugas |
+| Izin penempatan papan jadwal & kanal lapor cepat di titik dekat lapangan basket | Pak Hendra (Kepala UPT Saraga) | Harus menyetujui titik lokasi secara resmi sebelum papan dipasang |
+| Kesediaan menjalankan cek daftar, papan jadwal, & tombol "Selesai" | Pak Yanto (Petugas Kebersihan) | Memiliki hak menyetujui atau menolak bila mengganggu rute rutin |
+| Pembuatan papan jadwal, kanal lapor, rekap harian, dan verifikasi akurasi | Saya (Dita / Inisiator) | Dikerjakan mandiri di sela jadwal kuliah tanpa membebani petugas |
 | Risiko laporan palsu yang menumpuk selama 7 hari | Saya & Pak Hendra | Diatasi dengan pengecekan tengah periode (*checkpoint* H3) dan hak henti |
 
 Semula saya mengira persetujuan Pak Hendra otomatis berarti Pak Yanto wajib mengikuti. Setelah memetakan *authority*, saya sadar bahwa otoritas operasional lapangan berada di tangan Pak Yanto, sehingga koordinasi terpisah dengan beliau wajib dilakukan sebelum H0.
@@ -38,7 +38,7 @@ Semula saya mengira persetujuan Pak Hendra otomatis berarti Pak Yanto wajib meng
 ## Options dan trade-off
 
 Tiga opsi pelaksanaan dibahas bersama Pak Hendra:
-1. **Opsi 1 — Pilot 7 hari, 1 area (jalur selatan), QR sementara di papan/tiang:** Risiko rendah, tidak permanen, mudah dicabut, namun data terbatas pada satu area.
+1. **Opsi 1 — Pilot 7 hari, 1 titik pengelolaan dekat lapangan basket (papan jadwal sementara & kanal lapor cepat):** Risiko rendah, tidak permanen, mudah dicabut, namun data terbatas pada satu titik.
 2. **Opsi 2 — Pilot 14 hari di 3 area sekaligus:** Data lebih representatif, tetapi koordinasi lebih berat dan berisiko mengganggu beberapa petugas sekaligus.
 3. **Opsi 3 — Pencatatan manual oleh saya tanpa QR:** Nol risiko gangguan, tetapi tidak menguji mekanisme pelaporan pengunjung.
 
@@ -50,7 +50,7 @@ Pak Hendra memilih **Opsi 1** dengan syarat ada evaluasi cepat di hari ketiga (H
 
 **Pak Hendra:** "Siapa yang mengurus sistemnya? Saya tidak bisa memantau tiap hari."
 
-**Saya:** "Persiapan QR, pengumpulan laporan, pengecekan akurasi, dan rekap harian saya yang pegang penuh, Pak. Bapak cukup menyetujui titik lokasi dan ikut evaluasi akhir."
+**Saya:** "Persiapan papan jadwal, kanal lapor cepat, pengecekan akurasi, dan rekap harian saya yang pegang penuh, Pak. Bapak cukup menyetujui titik lokasi dan ikut evaluasi akhir."
 
 **Pak Hendra:** "Petugas kebersihannya bagaimana? Pak Yanto sudah tahu?"
 
@@ -78,8 +78,8 @@ Pak Hendra memilih **Opsi 1** dengan syarat ada evaluasi cepat di hari ketiga (H
 
 | Waktu | Aktivitas (*Scope* & *Action*) | PIC (*Owner*) | Definisi Selesai / *Evidence* |
 | :--- | :--- | :--- | :--- |
-| H-1 | Persiapan QR, form 1-tombol, dan konfirmasi kesediaan Pak Yanto | Saya & Pak Yanto | QR siap, form diuji tanpa mengumpulkan data pribadi pengunjung, Pak Yanto setuju secara sukarela |
-| H0 | Konfirmasi dan pemasangan sementara QR di 1 area (jalur selatan) | Saya, Pak Hendra, Pak Yanto | Foto titik pemasangan yang disetujui pengelola |
+| H-1 | Persiapan papan jadwal, kanal lapor 1-tombol, dan konfirmasi kesediaan Pak Yanto | Saya & Pak Yanto | Papan & kanal siap, diuji tanpa mengumpulkan data pribadi pengunjung, Pak Yanto setuju secara sukarela |
+| H0 | Konfirmasi dan pemasangan sementara papan jadwal + kanal lapor di 1 titik (dekat lapangan basket) | Saya, Pak Hendra, Pak Yanto | Foto titik pemasangan yang disetujui pengelola |
 | H1–H7 | Pelaporan pengunjung & penanganan pada jam keliling rutin | Pengunjung & Pak Yanto | Log laporan harian dan catatan pengecekan akurasi oleh saya |
 | H3 | *Checkpoint* tengah periode (cek laporan palsu & beban petugas) | Saya (lapor ke Pak Hendra & Pak Yanto) | Ringkasan H1–H3; lanjut jika aman, atau ubah/hentikan (*stop rule*) |
 | H8 | Evaluasi akhir dan keputusan lanjutan | Saya & Pak Hendra | Laporan 1 halaman (jumlah valid, akurasi ≥ 80%, testimoni petugas) |

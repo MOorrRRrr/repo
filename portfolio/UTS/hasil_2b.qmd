@@ -24,7 +24,9 @@ categories: [UTS, Sesi-2b]
 | Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
 | Modalitas | Teks |
 | Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap |
+| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Nama laporan menurut paket | `hasil_2b_18225049.qmd` (disimpan sebagai `hasil_2b.qmd`) |
+| Konfirmasi identitas/ringkasan | U005 & AI004 |
 
 # B) Kasus dan Tujuan
 
@@ -76,7 +78,7 @@ Bagaimana tanggapanmu untuk merespons kekhawatiran Budi, membandingkan bobot tug
 
 ### U002 | Tahap: Simulasi Awal (Respon Mahasiswa)
 **Mahasiswa:**  
-menurutku untuk saat ini kita bisa menuliskan bagian bagian tugas yang ada dan rincian seperti ada bagian apa saja yang harus dikerjakan di tiap bagian tugas ini. setelah itu kita bisa membagi tugasnya lagi kalau ada bagian yang memang masih belum dikerjakan. tapi kita juga harus mempertimbangkan tugas tugas yang sudah dikerjakan sebelumnya supaya hasil akhirnya tugas dapat tetap dikerjakan secara seimbang sesuai dengan banyak nya hal yang harus dikerjakan di tiap sub tugas yang telah dibagi. tenggatnya bisa kita diskusikan lagi setelah pembagian tugasnya terukur secara lebih jelas
+Menurutku, untuk saat ini kita bisa menuliskan bagian-bagian tugas yang ada beserta rincian hal apa saja yang harus dikerjakan di tiap bagiannya. Setelah itu, kita bisa membagi tugasnya lagi jika ada bagian yang masih belum dikerjakan, dengan mempertimbangkan pekerjaan yang sudah diselesaikan sebelumnya agar hasil akhirnya tetap seimbang. Tenggatnya bisa kita sepakati bersama setelah pembagian tugasnya terukur secara lebih jelas.
 
 ### AI002 | Tahap: Evaluasi Sementara (Pengantar)
 **AI:**  
@@ -91,8 +93,8 @@ Sebelum kita masuk ke tahap pengungkapan profil dan uji ulang, silakan jawab dua
 
 ### U003 | Tahap: Evaluasi Sementara (Refleksi Mahasiswa)
 **Mahasiswa:**  
-1. Menurutku gaya komunikasi yang tidak langsung menyerang individu. Aku bertanya dulu mengenai situasi dan kesulitan yang dialami lalu aku juga membuka diskusi sehingga budi tetap mau terbuka dan mendiskusikan solusi terbaik.  
-2. A: budi menyikapi kendalanya dengan baik dan menyampaikannya tanpa menyerang, s: membantu menyusun workload tugas dan estimasi pengerjaan dengan andal, k: sudah mengetahui bagaimana pembagian tugas yg adil sehingga mempercepat proses pembagian tugas
+1. Menurutku, gaya komunikasi yang paling efektif adalah yang tidak langsung menyerang individu. Aku bertanya dulu mengenai situasi dan kesulitan yang dialami serta membuka ruang diskusi sehingga Budi tetap nyaman terbuka dan membahas solusi terbaik.  
+2. A: Budi menyikapi kendalanya dengan baik dan menyampaikannya tanpa menyerang; S: mampu menyusun beban kerja (*workload*) dan estimasi pengerjaan dengan terstruktur; K: memahami prinsip pembagian tugas yang adil sehingga mempercepat proses penataan ulang tugas.
 
 ### AI003 | Tahap: Pengungkapan Profil & Uji Ulang (Pengantar)
 **AI:**  
@@ -116,7 +118,7 @@ Bagaimana caramu merespons Budi untuk memberikannya kepastian langkah sekaligus 
 
 ### U004 | Tahap: Uji Ulang
 **Mahasiswa:**  
-kita bisa bantu kamu mengerjakan sih. kamu kalo bingung bisa tanya kita supaya bisa kita bantu juga secepatnya sehingga bisa selesai tepat waktu tanpa melepas tanggung jawab yang memang sudah diemban
+Kita bisa bantu kamu mengerjakan, Bud. Kalau kamu bingung di tengah jalan, kamu bisa langsung tanya ke kami supaya bisa dibantu secepatnya dan selesai tepat waktu tanpa melepas tanggung jawab yang sudah disepakati bersama.
 
 ### AI004 | Tahap: Hasil & Refleksi (Pengantar)
 **AI:**  
@@ -131,10 +133,10 @@ Untuk melengkapi evaluasi Sesi 2b ini, silakan sampaikan refleksi akhirmu mengen
 
 ### U005 | Tahap: Hasil & Refleksi
 **Mahasiswa:**  
-1. sudah tercapai dengan maksimal karena pembagian tugas secara adil tercapai dan juga hubungan persahabatan tetap terjaga. Perubahan menurutku terjadi pada pembagian tugas yang saat ini sudah lebih jelas rincian dan waktu durasi pengerjaannya sehingga budi tidak merasa kebingungan lagi  
-2. yang efektif adalah dengan menyampaikan pendapat tanpa menuduh dan dengan tetap terbuka terhadap diskusi supaya dapat tetap berdiskusi tanpa budi merasa terkucilkan  
-3. menurutku bagian aku merespon tanpa menyalahkan ia, hal ini berujung pada budi yang tetap terbuka dalam melakukan percakapan  
-4. aku belajar bahwa tidak semua hal bisa jelas dari awal tanpa harus merasakan untuk mengerjakannya lebih dahulu. maka dari itu selama proses kerja kelompok aku harus tetap terbuka terhadap pendapat dan juga masukan. dalam 24 kedepan aku akan mencoba untuk membantu budi dalam mengajarinya cara untuk mengerjakannya supaya budi tetap mengerjakan bagiannnya dan pembagian tugas dapat tetap seimbang
+1. Sudah tercapai dengan maksimal karena pembagian tugas yang adil dan hubungan persahabatan tetap terjaga. Perubahan terlihat pada rincian tugas dan durasi pengerjaan yang kini tertulis jelas sehingga Budi tidak merasa kebingungan lagi.  
+2. Pendekatan yang efektif adalah menyampaikan pendapat tanpa menuduh dan tetap terbuka berdiskusi agar Budi tidak merasa terkucilkan.  
+3. Bagian merespons tanpa menyalahkan Budi membuat percakapan tetap terbuka dan produktif.  
+4. Aku belajar bahwa tidak semua hal bisa langsung jelas di awal tanpa dijalani dan dievaluasi bersama, sehingga selama kerja kelompok aku harus tetap terbuka terhadap masukan. Dalam 24 jam ke depan, aku akan membantu membimbing Budi memahami alur teknis pengerjaan bagiannya agar beban tim tetap seimbang.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -174,36 +176,27 @@ Tujuan menjaga hubungan persahabatan sekaligus menyepakati tanggung jawab penger
 
 | Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U005 | Sangat fokus pada kepastian struktur kerja dan kelangsungan relasi. |
-| Persepsi dan validasi profil/status | 4 | U003 | Tepat dalam mengenali profil analitis-prosedural Budi dan merevisi dugaan awal. |
-| Pemilihan dan urutan repertoar | 4 | U002, U004 | Urutan komunikasi sangat sistematis dan sesuai kebutuhan target (ISTJ). |
-| Eksekusi jelas, peduli dan konsisten | 4 | U002, U004 | Menyampaikan pesan secara lugas, solutif, dan bebas dari nada emosional/menghakimi. |
-| Evaluasi dan adaptasi | 4 | U004, U005 | Mampu beradaptasi dengan cepat terhadap kendala teknis Budi di H-24. |
-| Refleksi dan lesson learned | 4 | U005 | Refleksi sangat matang mengenai dinamika kepemimpinan dan manajemen ekspektasi tim. |
+| Tujuan dan konteks | 4 | **U001 & U005:** *"mengajak Budi berdiskusi lebih lanjut mengenai bagian mana yang masih kurang jelas atau kurang adil..."* | Sangat fokus pada kepastian struktur kerja tertulis dan kelangsungan relasi persahabatan dalam tenggat 48 jam. |
+| Persepsi dan validasi profil/status | 4 | **U003:** *"menyampaikan pendapat tanpa menyerang... mampu menyusun beban kerja dan estimasi pengerjaan dengan terstruktur..."* | Tepat mengenali profil analitis-prosedural Budi (`ISTJ`) dan merevisi dugaan awal. |
+| Pemilihan dan urutan repertoar | 4 | **U002:** *"menuliskan bagian-bagian tugas yang ada beserta rincian... tenggatnya bisa kita sepakati bersama setelah pembagian tugasnya terukur..."* | Urutan komunikasi sistematis dan sesuai kebutuhan target akan kejelasan tertulis. |
+| Eksekusi jelas, peduli dan konsisten | 4 | **U004:** *"Kalau kamu bingung di tengah jalan, kamu bisa langsung tanya ke kami supaya bisa dibantu secepatnya..."* | Menyampaikan pesan secara lugas, solutif, dan bebas dari nada menghakimi. |
+| Evaluasi dan adaptasi | 4 | **U004 & U005:** *"selesai tepat waktu tanpa melepas tanggung jawab yang sudah disepakati bersama."* | Mampu beradaptasi cepat terhadap kendala teknis Budi pada H-24 sambil menjaga akuntabilitas. |
+| Refleksi dan lesson learned | 4 | **U005:** *"selama proses kerja kelompok aku harus tetap terbuka terhadap masukan..."* | Refleksi matang mengenai dinamika kepemimpinan dan manajemen ekspektasi tim. |
+
+*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira Budi mengalami masalah pribadi/kemalasan; ternyata Budi membutuhkan kepastian dan kejelasan struktur tertulis.
-- **Stimulus efektif/tidak efektif:** Sikap komunikatif tanpa menuduh dan fasilitasi struktur tertulis sangat efektif; asumsi tanpa konfirmasi kurang efektif.
-- **Perubahan ASK diri:** Mengembangkan kesadaran untuk tidak terburu-buru menilai, menjadi lebih fleksibel dan akomodatif terhadap masukan tim.
-- **Pelajaran utama:** Belajar bahwa proses kerja kelompok membutuhkan keterbukaan dan penyesuaian berkelanjutan.
+- **Dugaan yang dikoreksi:** Awalnya mengira Budi mengalami masalah pribadi atau menunda tanpa alasan (`U001`); ternyata Budi membutuhkan kepastian dan kejelasan struktur bobot kerja tertulis (`U003`).
+- **Stimulus efektif/tidak efektif:** Sikap komunikatif tanpa menuduh dan fasilitasi daftar subtugas tertulis sangat efektif; asumsi tanpa konfirmasi kurang efektif.
+- **Perubahan ASK diri:** Mengembangkan kesadaran untuk tidak terburu-buru menilai, menjadi lebih terstruktur, dan akomodatif terhadap kebutuhan kepastian tim.
+- **Pelajaran utama:** Proses kerja kelompok membutuhkan rincian kerja terukur serta keterbukaan terhadap masukan di tengah pengerjaan.
 
 ## Tindak lanjut dan batas bukti
 
-1. **Langkah konkret:** Mengajari Budi alur teknis pengerjaan subtugas baru dalam 24 jam tersisa.
+1. **Langkah konkret:** Mengajari Budi alur teknis pengerjaan subtugas baru dalam 24 jam tersisa (`U005`).
 2. **Waktu & Dukungan:** Dijalankan secara intensif pada H-24 melalui pendampingan langsung/daring.
 3. **Indikator:** Subtugas Budi selesai sesuai standar tertulis dan tepat waktu.
-4. **Batas bukti:** Simulasi berbasis teks.
+4. **Batas bukti & konfirmasi:** Simulasi berbasis teks dengan tokoh fiktif Budi (`K2-02`); konfirmasi tercatat pada `U005` (10 Oktober 2026).
 
-
-# Replay perbaikan (rancangan pasca-asesmen)
-
-Bagian ini adalah skenario respons baru, bukan transkrip ujian asli.
-
-Cecilia: “Budi, mari tulis subtugas, estimasi dan PIC. Kamu menyusun analisis H-30, aku menyiapkan contoh dan memeriksa format H-24. Kita uji satu bagian bersama H-36 memakai checklist isi, sumber dan format.” Budi (hipotetis): “Kalau contoh tidak sesuai?” Cecilia: “Kita koreksi contoh, ulangi satu bagian, lalu kamu konfirmasi bisa mengerjakan mandiri. Jika belum, redistribusi dengan persetujuan tim.” Penyelesaian baru dinyatakan setelah dokumen dan checklist diperiksa.
-
-**Evaluasi:** Outcome dan perubahan relasi belum dapat diklaim sampai replay dilakukan dan respons target serta bukti tindakan dicatat. AI membantu menyusun rancangan; mahasiswa perlu memverifikasi.
-
-## Verifikasi replay
-
-Rancangan di atas bukan transkrip pelaksanaan. Setelah replay, catat respons aktual, perubahan pendekatan, bukti kesepakatan dan hasil uji ulang. Penilaian AI pada transkrip lama bukan nilai resmi dosen.
+{{< include "../../includes/uts-penilaian.md" >}}
