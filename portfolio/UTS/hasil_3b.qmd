@@ -1,12 +1,15 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3b — Kasus 3"
+title: "Laporan UTS KIPP 2026 — Sesi 3b"
+subtitle: "Kasus 3 — Menawarkan Solusi TI dan AI (Fajar)"
+author: "Cecilia Maura Ciptami Paskadina (18225049)"
+date: "2026-10-15"
 lang: id
 format:
   html:
     toc: true
 execute:
   eval: false
+categories: [UTS, Sesi-3b]
 ---
 
 # A) Identitas

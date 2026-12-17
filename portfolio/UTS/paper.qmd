@@ -1,9 +1,11 @@
 ---
 title: "MBTI sebagai Pintu Masuk Komunikasi Efektif: Kajian Konseptual dengan Kerangka SWOT-like dan Pertumbuhan PASK"
 subtitle: "Preferensi bukan kemampuan: dari membaca stimulus menuju pilihan respons"
-author: "Cecilia Maura Ciptami Paskadina - 19625026"
+author: "Cecilia Maura Ciptami Paskadina (18225049)"
+date: "2026-10-14"
 lang: id
 status: "Siap dinilai"
+categories: [UTS, Makalah, MBTI]
 format:
   html:
     toc: true

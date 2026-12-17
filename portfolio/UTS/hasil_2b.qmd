@@ -1,12 +1,15 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 2b — Kasus 2"
+title: "Laporan UTS KIPP 2026 — Sesi 2b"
+subtitle: "Kasus 2 — Persahabatan dan Profesionalitas (Budi)"
+author: "Cecilia Maura Ciptami Paskadina (18225049)"
+date: "2026-10-10"
 lang: id
 format:
   html:
     toc: true
 execute:
   eval: false
+categories: [UTS, Sesi-2b]
 ---
 
 # A) Identitas
@@ -57,9 +60,9 @@ execute:
 
 ### U001 | Tahap: Identifikasi
 **Mahasiswa:**  
-1. k1, 10 oktober 2026, teks  
-2. aku akan mengajak budi untuk berdiskusi lebih lanjut mengenai bagian mana yang masih kurang jelas atau kurang adil. aku akan bertanya mengenai situasinya dan mencoba membantu mencari solusi yang bisa dilakukan bersama dengan kelompok  
-3. a: bisa saja budi memiliki kendala seperti suatu kejadian mendadak yang tidak bisa dihindari sehingga ia baru bisa menyampaikan pendapatnya sekarang, atau bisa juga seperti kasus elsa tadi, ia membantu temannya dulu baru mengerjakan bagian miliknya sehingga ia merasa bingung bagian mana yang seharusnya ia kerjakan dan mana yang seharusnya tidak ia kerjakan. k: budi merasa bahwa pembagian tugas belum jelas dan juga belum terdistribusi secara merata sehingga ia meminta untuk redistribusi, s: kemampuan untuk menyampaikan apa yang ia alami dan rasakan sehingga orang lain paham apa yang ia rasakan dan apa yang ia inginkan
+1. K1, 10 Oktober 2026, teks.  
+2. Saya akan mengajak Budi berdiskusi lebih lanjut mengenai bagian mana yang masih kurang jelas atau kurang adil, bertanya mengenai situasinya, dan mencoba mencari solusi bersama kelompok.  
+3. A: Bisa saja Budi memiliki kendala mendadak yang tidak bisa dihindari sehingga baru menyampaikan pendapatnya sekarang, atau seperti kasus sebelumnya, ia membantu teman lain terlebih dahulu sehingga bingung bagian mana yang menjadi prioritasnya. K: Budi merasa pembagian tugas belum jelas dan belum terdistribusi merata sehingga meminta redistribusi. S: Membutuhkan kejelasan cara menyampaikan kendala dan rincian tugas agar dipahami seluruh anggota tim.
 
 ### AI001 | Tahap: Simulasi Awal (Pengantar & Peran Budi)
 **AI:**  

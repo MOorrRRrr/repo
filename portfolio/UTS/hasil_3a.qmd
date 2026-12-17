@@ -1,12 +1,15 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 3a — Kasus 3"
+title: "Laporan UTS KIPP 2026 — Sesi 3a"
+subtitle: "Kasus 3 — Menawarkan Solusi TI dan AI (Elsa)"
+author: "Cecilia Maura Ciptami Paskadina (18225049)"
+date: "2026-10-14"
 lang: id
 format:
   html:
     toc: true
 execute:
   eval: false
+categories: [UTS, Sesi-3a]
 ---
 
 # A) Identitas
@@ -73,7 +76,7 @@ Bagaimana tanggapanmu untuk menenangkan kekhawatiran Elsa tentang sentuhan perso
 
 ### U002 | Tahap: Simulasi Awal (Respon Mahasiswa)
 **Mahasiswa:**  
-Untuk respons dari ai sendiri dapat dimodifikasi sesuai dengan gaya bahasa kamu biasanya. Jadi sebenrnya gaakan terlalu terasa berbeda, bisa juga nanti kalau sudah tanya mengenai pertanyaan repetitif akan dikembalikan lagi ke penjualnya untuk pengalaman yang lebih personal lagi. Hal ini juga akan membantu rekap karena customer hanya perlu input sesuai yang diingin kan, kalau ada request juga nanti akan disediakan tempat untuk request ini. Selain itu pelanggan akan tetap bisa merasakan interaksinyang familiar kok
+Untuk respons dari AI sendiri dapat disesuaikan dengan gaya bahasa kamu biasanya, jadi tidak akan terasa kaku atau asing bagi pelanggan. Jika ada pertanyaan yang sifatnya repetitif akan dijawab otomatis, sedangkan pertanyaan khusus atau keluhan tetap dikembalikan ke penjual agar pengalaman tetap personal. Untuk rekap pesanan, pelanggan cukup mengisi format sederhana dan tersedia kolom permintaan khusus (*request*) sehingga interaksi tetap terasa akrab dan familiar.
 
 ### AI002 | Tahap: Evaluasi Sementara (Pengantar)
 **AI:**  

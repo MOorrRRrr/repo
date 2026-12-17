@@ -1,12 +1,15 @@
 ---
-title: "Laporan UTS KIPP 2026 — Versi 2.0"
-subtitle: "Sesi 2a — Kasus 2"
+title: "Laporan UTS KIPP 2026 — Sesi 2a"
+subtitle: "Kasus 2 — Persahabatan dan Profesionalitas (Elsa)"
+author: "Cecilia Maura Ciptami Paskadina (18225049)"
+date: "2026-10-10"
 lang: id
 format:
   html:
     toc: true
 execute:
   eval: false
+categories: [UTS, Sesi-2a]
 ---
 
 # A) Identitas
