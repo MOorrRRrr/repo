@@ -1,16 +1,16 @@
 ---
-title: "Deliberasi Komunitas"
+title: "Community Communication Challenge"
 week: 12
 status: "Siap dinilai"
-self_score: "20/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Community map, tiga frames, lima options, deliberasi, safeguard, dan collective action."
+description: "Deliberasi komunitas Saraga: 6 peran (Fact/Story/Value/Position), 3 frames, 5 options, round-robin, safeguards, dan review plan."
 categories: [Community, Deliberation]
 ---
 
 ## Kompetensi target
 
-Memfasilitasi *community communication* melintasi perbedaan kepentingan dan ketimpangan *power* menuju *sufficient agreement* serta *collective action* yang aman dan layak.
+Memfasilitasi *community communication* melintasi perbedaan sudut pandang dan ketimpangan *power* menuju *sufficient agreement* dan *collective action* yang aman serta dapat dievaluasi.
 
 ## Evidence wajib
 
@@ -18,94 +18,109 @@ Memfasilitasi *community communication* melintasi perbedaan kepentingan dan keti
 - Sedikitnya tiga *frames* dan lima *options*.
 - *Deliberation evidence*, *safeguard*, *action*, dan *review plan*.
 
-## Konteks
+::: {.callout-tip title="Lihat contoh pengisian"}
+[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
-Percakapan berikut adalah simulasi *role-play* deliberasi komunitas Saraga. Para tokoh (Bagas, Pak Yanto, Ibu Rina, dan Pak Hendra) diperankan dalam simulasi dengan seorang pengamat. Nama tokoh adalah nama peran.
+## Konteks performance
 
-## Community map (Fact, Story/Value, Position)
+**Tanggal dan setting:** Simulasi forum komunitas terbuka kawasan Saraga (Minggu 12) yang diikuti perwakilan enam peran dengan seorang rekan pengamat (*observer*). Nama tokoh adalah nama peran.
 
-Topik deliberasi: menentukan langkah awal perbaikan pengelolaan sampah di jalur selatan Saraga yang dapat diterima pengguna, petugas, pedagang, dan pengelola.
+**Objective dan dinamika awal:** Setelah isu bau sampah sore di dekat lapangan basket Saraga berkembang menjadi perdebatan antar-kelompok di kawasan sekitar (pengunjung ingin unit ditambah segera, pedagang takut lapak kena bau, petugas menolak tambahan rute, pengelola menahan biaya, keamanan mencurigai buang sampah liar luar jam), forum berisiko terpecah menjadi dua kubu: *"pengunjung menuntut"* vs *"petugas/pengelola lambat"*. *Objective* saya: memetakan komunitas sebagai *persons* yang beragam (*fact–story–value–position*), menguji minimal 3 *frames* dan 5 *options*, melindungi suara berkuasa rendah lewat *round-robin*, serta menyusun kesepakatan layak, *safeguards*, rencana aksi, dan rencana *review* yang jujur terhadap batas bukti.
 
-| Kelompok / Person | Fact yang Dibawa | Story / Value | Position Awal |
+## 1. Community person map (Fact, Story, Value, Position)
+
+| Person / Peran | Fact yang Dibawa | Story / Interpretation | Value Utama | Position Awal |
+| :--- | :--- | :--- | :--- | :--- |
+| **Bagas & Sari** (Pengguna olahraga) | 5 dari 9 pengecekan sore (16.30) menunjukkan titik dekat basket penuh & berbau | *"Pengelola dan petugas membiarkan sampah menumpuk tiap sore"* | Kenyamanan, kesehatan pernapasan, & keadilan fasilitas | *"Tambah tempat sampah baru di semua jalur sekarang!"* |
+| **Pak Yanto** (Petugas kebersihan) | Jumlah personel tetap; penumpukan terjadi berulang di jam tertentu setelah sore | *"Kalau titik dan aturan diubah sepihak, saya makin repot dan disalahkan"* | Keselamatan kerja, beban wajar, & tidak distigma | *"Jangan tambah titik jika petugas tidak ditambah."* |
+| **Ibu Rina** (Pedagang / pengelola kantin) | Lapak berhadapan dengan jalur ramai pembeli sore hari | *"Kalau tempat sampah digeser ke dekat lapak, pembeli pasti kabur"* | Kelangsungan usaha kecil & kebersihan area makan | *"Jangan taruh tempat sampah dekat area jualan."* |
+| **Pak Hendra** (Kepala UPT Saraga) | Anggaran perawatan terbatas dan belum ada data pola jam penuh lintas titik | *"Tanpa data, penambahan unit hanya memboroskan anggaran"* | Tata kelola tertib, efisiensi biaya, & reputasi kawasan | *"Belum ada anggaran untuk tambah armada atau unit."* |
+| **Mas Dimas** (Petugas keamanan area) | Setelah pukul 18.00 kadang terlihat orang luar meletakkan kantong sampah di titik pinggir lapangan | *"Bukan cuma pengunjung olahraga, ada buang sampah liar malam hari"* | Ketertiban dan keamanan akses kawasan | *"Pasang tanda larangan & awasi pembuangan liar."* |
+| **Saya** *(Fasilitator)* | Belum ada bukti sebab tunggal; data awal baru 9 pengecekan di 1 titik | *"Semua pihak punya kebutuhan sah yang bisa diuji dengan pilot kecil"* | Keadilan proses, perlindungan suara lemah, & keputusan berbasis data | *"Uji pola dulu sebelum keputusan permanen."* |
+
+**Pemisahan *Fact* vs *Interpretation*:** Fakta terverifikasi baru berupa kepenuhan pukul 16.30 pada 5 dari 9 pengecekan di satu titik. Tudingan *"petugas kurang sering mengangkut"* atau *"pengunjung pasti boros sampah"* merupakan *story/interpretation*, bukan fakta.
+
+## 2. Tiga frames dan lima options
+
+**Tiga *frames* yang diuji bersama:**
+1. **Frame 1 — *"Kelalaian petugas atau ketidakdisiplinan pengunjung"* (Attack frame):** Cepat memicu pembelaan diri dan saling menyalahkan antara Bagas/Sari, Pak Yanto, dan pengunjung.
+2. **Frame 2 — *"Efisiensi anggaran fasilitas"*:** Melindungi anggaran Pak Hendra, tetapi membuat pengguna dan pedagang merasa keluhan kesehatannya diabaikan.
+3. **Frame 3 — *"Menjaga kenyamanan kawasan bersama dengan bukti pola sebelum keputusan biaya"* (Collaborative frame terpilih):** Mengakui hak kenyamanan olahraga, kelangsungan usaha lapak, batas beban kerja petugas, dan kehati-hatian anggaran tanpa menunjuk pihak bersalah.
+
+**Lima *options* beserta *trade-off* dampak:**
+
+| Opsi | Deskripsi | Terbantu vs Terbebani | Trade-off |
 | :--- | :--- | :--- | :--- |
-| **Bagas** (Pengguna) | 5 dari 9 pengecekan sore hari menunjukkan titik selatan penuh dan berbau | Kenyamanan berolahraga & akses mudah tanpa harus membawa sampah jauh | "Tambah tempat sampah baru sekarang" |
-| **Pak Yanto** (Petugas) | Kapasitas personel tetap; menambah titik berarti rute keliling makin panjang | Keselamatan kerja & beban kerja yang adil tanpa disalahkan | "Jangan tambah titik jika petugas tidak ditambah" |
-| **Ibu Rina** (Pedagang) | Lapak berada di dekat jalur ramai pengunjung sore | Kelangsungan usaha & kenyamanan pembeli dari bau sampah | "Jangan taruh tempat sampah di depan lapak" |
-| **Pak Hendra** (Pengelola) | Anggaran pemeliharaan terbatas dan belum ada data pola jam penuh lintas titik | Tata kelola tertib, efisiensi anggaran, dan bebas konflik | "Belum ada anggaran untuk tambah frekuensi angkut atau unit" |
+| **1** | Tambah unit tempat sampah baru di seluruh jalur sekarang | Membantu akses Bagas/Sari; membebani anggaran Pak Hendra & rute Pak Yanto | Risiko biaya tanpa bukti titik prioritas |
+| **2** | Tambah frekuensi angkut sore setiap hari | Membantu kebersihan sore; membebani tenaga Pak Yanto & biaya armada | Tidak berkelanjutan tanpa tambahan personel |
+| **3** | Geser titik sampah menjauh ke sisi lain dekat area kantin/lapak | Menjauhkan bau dari lapangan basket; membebani pembeli & usaha Ibu Rina | Memindahkan masalah bau ke pedagang |
+| **4** | Uji coba pelaporan 1-tombol + papan jadwal 7 hari di 1 titik eksisting | Memberi data objektif ke Pak Hendra tanpa biaya besar; tidak menyelesaikan isu buang liar malam & bau di wadah terbuka | Risiko bau tetap keluar jika wadah tidak tertutup & sampah liar malam terabaikan |
+| **5 *(Kombinasi Dipilih)*** | **Paket Gabungan:** Uji pelaporan 7 hari (Opsi 4) + **wadah tertutup di titik eksisting (bukan depan lapak)** + **tanda larangan buang liar malam & cek Mas Dimas** + **agenda resmi evaluasi penambahan unit di H8** | Mengakomodasi kenyamanan (wadah tertutup), keamanan lapak Ibu Rina, batas tenaga Pak Yanto, isu malam Mas Dimas, dan bukti bagi Pak Hendra | Tetap terbatas di 1 area uji dan butuh koordinasi 5 peran selama 7 hari |
 
-**Pemisahan Fact vs Interpretation:** Fakta yang terbukti baru menunjukkan penumpukan terjadi pada pukul 16.30 di satu titik jalur selatan. Anggapan bahwa "petugas kurang sering mengangkut" atau "jumlah tempat sampah pasti kurang" masih berupa interpretasi, bukan fakta teruji.
+## 3. Deliberation evidence (round-robin melindungi suara berkuasa rendah)
 
-## Tiga frames dan lima options
+Pada 15 menit awal diskusi, Bagas dan Pak Hendra mendominasi perdebatan soal *"harus tambah unit"* vs *"tidak ada anggaran"*. Saya menahan pemungutan suara (*voting*) dan menerapkan **putaran *round-robin* 1 menit tanpa menyela**, dimulai dari pihak dengan kuasa struktural lebih kecil (**Pak Yanto**, **Ibu Rina**, dan **Mas Dimas**):
 
-**Tiga frames yang diuji:**
-1. *Frame "Kurangnya fasilitas atau kedisiplinan"*: Memicu saling menyalahkan antara pengunjung, petugas, dan pengelola.
-2. *Frame "Efisiensi biaya pengelola"*: Membuat pengguna dan pedagang merasa kebutuhan kenyamanannya diabaikan.
-3. *Frame "Menjaga kenyamanan bersama dengan data pola sebelum investasi"*: Paling inklusif karena mengakui kebutuhan semua pihak tanpa menuduh siapa pun dan menunggu data sebelum keputusan biaya.
+> **Saya:** "Pak Hendra dan Bagas, posisi soal anggaran dan kebutuhan unit sudah jelas. Supaya diskusi tidak dikuasai dua suara saja dan sebelum kita memilih opsi apa pun, saya buka putaran bergiliran 1 menit tanpa dipotong, dimulai dari Pak Yanto, Ibu Rina, dan Mas Dimas."
+>
+> **Pak Yanto:** "Kalau saya disuruh cek tambahan titik atau isi catatan panjang, tenaga saya habis. Tapi kalau hanya satu titik dengan papan jadwal dan satu tombol 'Selesai' pas jam keliling biasa, saya sanggup—asal tidak ada nama saya dipajang untuk disalahkan."
+>
+> **Ibu Rina:** "Saya juga sama. Selama wadahnya tertutup dan jaraknya aman tidak di depan meja pembeli, saya dukung. Justru kami di kantin siap bantu ikut memisahkan sampah basah biar tidak cepat bau."
+>
+> **Mas Dimas:** *(mengungkap fakta baru yang sebelumnya belum masuk peta)* "Sebetulnya bukan cuma sampah sore pengunjung olahraga. Seminggu ini dua kali sekitar jam tujuh malam saya lihat ada orang luar komplek membuang kantong besar di titik pinggir lapangan itu. Kalau cuma hitung pengunjung basket, datanya bisa keliru."
+>
+> **Bagas:** "Oh, baru tahu ada buang sampah liar malam hari juga. Kalau gitu aku tetap ingin usulan tambah unit tidak hilang, tapi masuk akal kalau kita uji dulu tujuh hari pakai wadah tertutup sambil cek faktor malam hari ini."
+>
+> **Pak Hendra:** "Masukan Mas Dimas dan kesediaan Ibu Rina memisahkan sampah kantin bikin opsinya jauh lebih lengkap. Saya setuju **Opsi 5** kita uji 7 hari dulu tanpa memaksakan anggaran permanen hari ini."
 
-**Lima options yang dibahas:**
-1. Menambah jumlah tempat sampah baru di beberapa titik.
-2. Menambah frekuensi pengangkutan sore hari.
-3. Memindahkan tempat sampah ke area dekat lapak pedagang.
-4. Menjalankan uji coba pelaporan status sederhana selama 7 hari tanpa menambah titik/frekuensi terlebih dahulu.
-5. Menjalankan uji coba pelaporan 7 hari (Opsi 4) **sambil** memakai wadah tertutup dan mencatat usulan penambahan titik sebagai opsi lanjutan bila data membuktikan kebutuhan (Opsi 5 — *kombinasi*).
+**Momen adaptasi akibat deliberasi:** Masukan tak terduga dari **Mas Dimas** tentang pembuangan liar pukul 19.00 dan kesediaan **Ibu Rina** memilah sampah kantin mengubah rancangan solusi dari sekadar *"uji pelaporan pengunjung sore (Opsi 4)"* menjadi **Opsi 5** yang mencakup pengawasan malam dan pemilahan sederhana di kantin.
 
-## Deliberation evidence
+## 4. Sufficient agreement, dissent, safeguards, action, dan review plan
 
-**Saya:** "Kita punya beberapa usulan berbeda: menambah tempat sampah, menambah frekuensi angkut, atau memulai dengan uji coba pelaporan sederhana. Mari kita dengar konsekuensinya dari tiap pihak secara bergiliran."
+- **Sufficient agreement:** Keenam peran menyetujui **Opsi 5** (uji 7 hari di titik eksisting jalur selatan dengan wadah tertutup, tanpa memindah ke depan lapak, papan tanpa nama petugas, pemilahan sederhana kantin, serta tanda larangan/pengawasan malam oleh Mas Dimas).
+- **Dissent yang dipertahankan:** **Bagas & Sari** tetap mencatat ketidaksetujuan bahwa kebutuhan penambahan unit di jalur utara belum terjawab selama 7 hari pilot; catatan ini dijadikan agenda wajib pada pertemuan evaluasi H8.
+- **Safeguards (5 perlindungan proses & privasi):**
+  1. Papan jadwal dan form pelaporan bersifat anonim: **tidak mencantumkan nama petugas** maupun **identitas/foto pengunjung atau pembuang sampah**.
+  2. Pengunjung **dilarang menegur langsung** pengguna lain atau petugas; seluruh keluhan disalurkan melalui form tanpa nama atau ke koordinator mahasiswa.
+  3. **Pak Yanto** dan **Ibu Rina** memegang **hak henti sepihak (*stop rule*)** kapan saja bila beban kerja terganggu atau bau masuk ke lapak.
+  4. **Batas klaim jujur:** disampaikan di awal bahwa solusi ini mengurangi waktu sampah tertahan, **bukan menghilangkan sumber bau sepenuhnya** jika volume sampah melampaui kapasitas angkut.
+  5. **Intervensi cepat:** jika dalam 3 hari awal muncul ≥ 2 keluhan berturut-turut, evaluasi dimajukan ke H3 tanpa menunggu hari kedelapan.
 
-**Bagas:** "Menurut saya tambah tempat sampah saja, kadang pengunjung susah cari di jam ramai."
+**Collective Action & Review Plan:**
 
-**Pak Yanto:** "Kalau titiknya ditambah tapi jumlah petugas tetap, area yang harus saya cek makin banyak."
+| Waktu | Penanggung Jawab (*Owner*) | Tindakan Konkret | Definisi Selesai / Bukti |
+|---|---|---|---|
+| `H-1` | Saya (Fasilitator) & Pak Yanto | Menyiapkan papan jadwal anonim & form 1-tombol; mengonfirmasi titik aman tanpa mengganggu lapak bersama Ibu Rina | Foto penempatan titik + form uji bebas data pribadi siap |
+| `H0` | Pak Hendra & Mas Dimas | Mengonfirmasi izin tertulis sementara 7 hari & memasang tanda larangan buang sampah liar malam | Izin sementara tercatat & papan tanda terpasang |
+| `H1–H7` | Pengunjung, Ibu Rina, Pak Yanto, Mas Dimas | Pelaporan sukarela, pemilahan sederhana kantin, cek rute rutin 1-tombol, & catatan insiden malam | Log laporan harian + catatan insiden malam terkumpul |
+| `H3` & `H8` | Semua pihak (difasilitasi saya) | *Checkpoint* H3 (cek gangguan/laporan palsu) & **Review terbuka H8** membahas data 7 hari + *dissent* Bagas soal unit tambahan | Laporan evaluasi 1 halaman & keputusan lanjut/ubah/henti |
 
-**Ibu Rina:** "Saya juga kurang setuju kalau penambahannya ditaruh dekat lapak dagangan saya."
+**Batas bukti saat ini:** Keseluruhan hasil di atas adalah **peta komunitas, deliberasi simulasi, dan rencana aksi yang disepakati**—uji coba 7 hari belum dijalankan di lapangan nyata sehingga hasil penurunan bau belum ada dan tidak diklaim.
 
-**Pak Hendra:** "Menambah frekuensi angkut juga butuh persetujuan anggaran tambahan, belum bisa diputuskan sekarang."
+## 5. Penggunaan AI, feedback, dan protokol replay
 
-**Saya:** "Terima kasih. Setiap alternatif memang punya *trade-off* antara akses pengunjung, beban petugas, kenyamanan lapak pedagang, dan anggaran. Bagaimana kalau kita lihat Opsi 5?"
+- **Penggunaan AI:** AI digunakan pasca-simulasi untuk memeriksa apakah ringkasan notulensi menghapus *dissent* Bagas atau suara Pak Yanto/Ibu Rina. Saya **menolak** rekomendasi AI untuk memakai *voting* mayoritas untuk menentukan penambahan tempat sampah, karena jumlah suara pengguna yang lebih banyak akan mengalahkan petugas dan pedagang yang jumlahnya lebih sedikit. Tidak ada nama asli atau data pribadi pihak nyata yang diunggah ke AI.
+- **Feedback yang diterima:** Pengamat menilai pemisahan *fact vs story* dan putaran *round-robin* 1 menit dari Pak Yanto, Ibu Rina, dan Mas Dimas berhasil menggali fakta pembuangan liar malam yang mengubah desain akhir (Opsi 5). Pengamat mengingatkan agar pada *review* H8 nanti kriteria kelulusan angka laporan valid juga disepakati tertulis di papan sebelum H1 dimulai.
+- **Next practice:** Selalu menetapkan satu putaran cek keberatan (*round-robin dissent check*) serta mencantumkan kriteria penghentian (*stop rule*) secara tertulis di papan pengumuman sebelum menutup rapat komunitas.
 
-**Bagas:** "Kalau cuma uji coba pelaporan, jumlah tempat sampahnya kan tetap sedikit."
+## Self-assessment (Rubrik Universal)
 
-**Saya:** "Betul, Bagas. Uji coba pelaporan memang tidak langsung menambah tempat sampah. Tetapi datanya bisa menunjukkan secara objektif titik mana yang benar-benar penuh di jam tertentu, sehingga kalau nanti kita ajukan penambahan ke Pak Hendra, argumennya berbasis data."
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Enam peran dipetakan bukan sebagai faksi kaku, dengan pemisahan *fact*, *story*, *value*, *position*, dan proteksi peran kuasa rendah |
+| Objective & State | 4 | Ketidakpastian sebab penumpukan (termasuk buang liar malam) dikelola sadar tanpa menyalahkan pihak mana pun |
+| Repertoire, Language & AI | 4 | Tiga *frames* (detoks *attack frame*), lima *options* dengan *trade-off*, *round-robin* 1 menit, dan penolakan *voting* AI |
+| Response & Adaptation | 4 | Fakta baru Mas Dimas (buang liar jam 19.00) & tawaran Ibu Rina langsung mengubah Opsi 4 menjadi paket gabungan Opsi 5 |
+| Agreement, Action & Relationship | 3 | *Sufficient agreement*, *dissent* Bagas, 5 *safeguards*, dan *review plan* H3/H8 lengkap; diberi skor 3 karena ini masih simulasi kelas dan uji coba 7 hari belum terlaksana di lapangan |
 
-**Pak Yanto:** "Kalau datanya dipakai untuk menentukan prioritas rute tanpa menambah beban cek dadakan, saya lebih setuju."
+**Total: 19/20 (Lanjut).** *(Catatan batas: forum merupakan simulasi role-play berbasis teks; hasil pilot 7 hari belum tersedia).*
 
-**Ibu Rina:** "Saya setuju asal wadahnya tertutup dan tidak langsung dipindah ke dekat lapak."
+::: {.assessor-only}
+### Assessment dosen
 
-**Pak Hendra:** "Saya pilih uji coba pelaporan 7 hari dulu karena risikonya kecil dan tidak langsung membebani anggaran."
-
-**Bagas:** "Saya masih merasa perlu ada penambahan unit di jalur selatan, tapi saya bisa terima uji coba ini kalau hasilnya benar-benar dipakai untuk mengevaluasi kebutuhan lokasi baru."
-
-**Saya:** "Jadi kita sepakat menjalankan uji coba pelaporan 7 hari dengan wadah tertutup, sementara catatan keberatan Bagas soal penambahan tempat sampah tetap kita tulis resmi untuk dibahas saat evaluasi. Bisa diterima semua?"
-
-**Semua peran:** "Setuju."
-
-## Sufficient agreement, dissent, dan safeguards
-
-- **Sufficient agreement:** Keempat pihak menyetujui Opsi 5 (uji coba pelaporan 7 hari dengan wadah tertutup dan tanpa memindah ke depan lapak) tanpa ada penolakan.
-- **Dissent yang dipertahankan:** Keberatan Bagas bahwa jumlah tempat sampah masih kurang tetap dicatat utuh dalam notulensi dan menjadi agenda wajib pada evaluasi H8—bukan dihapus demi kesepakatan semu.
-- **Safeguards:**
-  1. Pelaporan dan papan jadwal tidak menyebut nama petugas maupun menyalahkan kelompok pengunjung tertentu.
-  2. Ibu Rina dan Pak Yanto memiliki hak henti sepihak (*stop rule*) kapan saja selama 7 hari bila terjadi gangguan operasional atau bau di lapak.
-  3. Pengunjung tidak diberi wewenang menegur langsung pengguna lain atau petugas; semua masukan masuk lewat form anonim.
-
-## Collective action, review plan, dan AI
-
-- **Collective action & review plan:**
-  - *H-1:* Saya menyiapkan papan jadwal, kanal lapor anonim, serta memastikan kesediaan Pak Yanto.
-  - *H0:* Pak Hendra mengonfirmasi titik pemasangan wadah tertutup; Ibu Rina ikut mengecek jarak aman dari lapak.
-  - *H1–H7:* Pengunjung melapor, Pak Yanto cek saat keliling rutin, saya memantau akurasi serta *checkpoint* H3.
-  - *H8 (Review terbuka):* Semua pihak mengevaluasi data laporan dan membahas ulang *dissent* Bagas terkait penambahan unit.
-- **Penggunaan AI:** AI digunakan untuk merumuskan alternatif *frames* dan mengecek apakah draf ringkasan kesepakatan menghilangkan suara minoritas (*dissent*). Saya menolak rekomendasi AI untuk melakukan *voting* mayoritas karena suara petugas dan pedagang yang jumlahnya lebih sedikit bisa tergilas. Tidak ada data pribadi yang diunggah ke AI.
-- **Feedback, replay, & next practice:** Pengamat menilai putaran bergiliran berhasil mencegah dominasi suara pengguna atas petugas dan pedagang. *Next practice*: selalu mendahulukan pemetaan *fact vs interpretation* secara terbuka di awal rapat komunitas agar diskusi tidak terjebak saling menyalahkan.
-
-## Self-assessment
-
-| Dimensi | Skor | Evidence singkat |
-| :--- | :---: | :--- |
-| Person & Character | 4 | Empat pihak dengan tingkat *power* berbeda (pengelola, petugas, pedagang, pengguna) diberi ruang bicara setara tanpa dominasi |
-| Objective & State | 4 | *Fact*, *story*, *value*, dan *position* dipisahkan jelas; mengelola ketidakpastian penyebab penuhnya sampah |
-| Repertoire, Language & AI | 4 | Tiga *frames*, lima *options*, putaran bergiliran, dan penolakan saran *voting* dari AI demi melindungi suara minoritas |
-| Response & Adaptation | 4 | Keberatan Bagas soal jumlah unit tidak didebat, melainkan diintegrasikan sebagai bahan evaluasi objektif pada H8 |
-| Agreement, Action & Relationship | 4 | *Sufficient agreement* Opsi 5, *dissent* Bagas dicatat utuh, 3 *safeguard* ditetapkan, serta rencana aksi dan *review* H8 lengkap |
-
-**Total: 20/20 (Lanjut).**
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

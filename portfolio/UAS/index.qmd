@@ -3,16 +3,14 @@ title: "Portfolio UAS — KIPP Triune Academic Commons"
 status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio untuk proyek **Tim 02**.
+Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori **KIPP Triune Academic Commons** (`azral1962/kipp-triune-academic-commons` dan fork tim `ambreluee/kipp-triune-academic-commons`). Bagian di bawah mengelompokkan bukti untuk **Tim 02** dan kontribusi individual **Cecilia Maura Ciptami Paskadina (`18225049`, GitHub: `MOorrRRrr`)**.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:**
-
-- **Tim:** Tim 02 (KIPP K-01)
-- **Anggota:** Cecilia Maura Ciptami Paskadina (18225049) beserta rekan Tim 02
-- **Tema:** Metakognisi, Miskonsepsi, dan AI dalam Pembelajaran Mandiri (*K-L02*, *S-L02*, *P-L02* — konteks Teorema Bayes)
-- **Repo resmi:** <https://github.com/ambreluee/kipp-triune-academic-commons>
-- **Periode:** November – Desember 2026
-- **Status:** Siap dinilai
+- **Tim:** Tim 02 (Tema 01: *AI Learning* — `K-L02`, `S-L02`, `P-L02`, `LP-01` dengan konteks Teorema Bayes)
+- **Anggota yang melaporkan:** Cecilia Maura Ciptami Paskadina (`18225049` / `MOorrRRrr`)
+- **Kepengarangan individual utama:** Artefak **`S-L02` (`01.02.02`)** pada [`PR #52`](https://github.com/azral1962/kipp-triune-academic-commons/pull/52) (head `b1d9249a`, branch [`S-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/S-L02)), plus [Paper TAIDA](Paper.qmd) dan [Slide 5 Menit](Slide.qmd)
+- **Kontribusi review & tindak lanjut (bukan kepengarangan LP):** Review substantif pada [`PR #63`](https://github.com/azral1962/kipp-triune-academic-commons/pull/63) (`LP-01`, diterapkan lewat [`#71`](https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18)) dan [`PR #46`](https://github.com/azral1962/kipp-triune-academic-commons/pull/46)
+- **Repo tim / upstream:** <https://github.com/ambreluee/kipp-triune-academic-commons> · <https://github.com/azral1962/kipp-triune-academic-commons>
+- **Periode & status:** November – Desember 2026 · **Siap dinilai** *(berstatus draf formatif; bukti UAS mencakup aspek tertulis & desain artefak, belum membuktikan performa lisan/uji pre-post skala penuh)*
 
 ## Tautan Artefak & Subhalaman UAS
 
@@ -25,10 +23,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan (`S-L02`), PR (`#52` head `b1d9249a`, `#46`, `#63`), dan pemisahan tegas antara kepengarangan `S-L02` vs review `LP-01` tercatat akurat.
+- [x] Review tim lain, masukan pembaca awal, koreksi kunci AI (`18%` → `15,4%`), dan batas uji pre/post dicatat apa adanya.
+- [x] Bukti showcase (Paper & Slide TAIDA) dan refleksi individual tersedia.
+- [x] Data bersifat sintetis (10.000 orang / 10.000 email); tidak ada data pribadi atau materi berhak cipta tanpa izin.
+- [x] Status metadata **Siap dinilai** dipertahankan.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

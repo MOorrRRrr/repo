@@ -12,53 +12,64 @@ execute:
 categories: [UTS, Sesi-2b]
 ---
 
+::: {.callout-note title="Catatan Pembaruan dan Transkrip"}
+Transkrip sesi awal (`U001–U005` dan `AI001–AI004`, 10 Oktober 2026) dipertahankan apa adanya tanpa mengubah kutipan.
+
+**Sesi Lanjutan (18 Desember 2026):** Ditambahkan transkrip `AI005–AI009` dan `U006–U009` untuk menutup celah evaluasi pada sesi awal (`uts-2b`): (1) menetapkan pembagian subtugas, bobot, penanggung jawab, dan tenggat tertulis yang dapat diperiksa, (2) memberikan urutan teknis langkah demi langkah beserta mekanisme pemeriksaan hasil yang diminta Budi pada `AI003`, serta menghadapi hambatan ketergantungan antar-anggota pada H-24, dan (3) merumuskan transfer lintas situasi beserta batas spesifiknya.
+:::
+
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
 | Nama mahasiswa | Cecilia Maura Ciptami P |
-| NIM | 18225049 |
-| Kelas dan tanggal | K1, 10 Oktober 2026 |
-| Nomor/judul kasus | Sesi 2b; Kasus 2 — Persahabatan dan Profesionalitas |
-| Nama dan ID target | Budi (K2-02) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| NIM | `18225049` (data penugasan, bukan verifikasi identitas) |
+| Kelas dan tanggal | K1; Sesi awal: 10 Oktober 2026 (`U001–U005`); Sesi lanjutan: 18 Desember 2026 (`U006–U009`) |
+| Nomor/judul kasus | Sesi 2b (urutan 3 dari 5); Kasus 2 — Persahabatan dan Profesionalitas |
+| Nama dan ID target | **Budi (`K2-02`)** |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 (`kasus_2b_18225049.zip`); `PENUGASAN.md` |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Kasus nyata/fiktif | Simulasi kasus konseptual berbasis profil fiktif `K2-02` |
+| Kelengkapan transkrip | Lengkap (`U001–U005`/`AI001–AI004` sesi awal dan `AI005–AI009`/`U006–U009` sesi lanjutan) |
 | Nama laporan menurut paket | `hasil_2b_18225049.qmd` (disimpan sebagai `hasil_2b.qmd`) |
-| Konfirmasi identitas/ringkasan | U005 & AI004 |
+| Konfirmasi identitas/ringkasan | `U005` dan `U009` |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-- **Brief kasus:** Tenggat tugas kelompok 48 jam lagi. Budi belum mengirim bagian tugasnya dan merasa pembagian tugas saat ini tidak terukur/kurang adil. Mahasiswa mengajak percakapan untuk menjaga hubungan persahabatan sekaligus menyepakati tanggung jawab tugas bersama.
-- **Konteks:** Menghadapi rekan kelompok yang menuntut kejelasan tertulis dan pembobotan tugas yang terukur sebelum mengeksekusi porsi pengerjaannya.
-- **Respons akhir yang diharapkan:** Menyepakati rincian tugas dan tenggat tertulis yang terukur serta memberikan panduan teknis tanpa merusak hubungan persahabatan.
-- **Indikator keberhasilan:** Budi menyepakati draf alokasi tugas tertulis, merasa yakin mengeksekusi subtugas dengan bantuan panduan teknis, dan tugas dapat diselesaikan tepat waktu pada H-24.
+- **Brief kasus:** Tenggat tugas kelompok 48 jam lagi. Budi (`K2-02`), rekan dekat satu kelompok, belum mengirimkan bagiannya dan merasa pembagian tugas tidak terukur/kurang adil. Mahasiswa mengajak percakapan untuk menjaga persahabatan sekaligus menyepakati tanggung jawab tugas.
+- **Respons akhir yang diharapkan & indikator keberhasilan terukur (`U006–U007`):**
+  1. Tersusunnya tabel pembagian subtugas tertulis yang memuat **PIC, estimasi beban/jam kerja, format keluaran, dan tenggat per subtugas** (`H-24` draf, `H-12` integrasi, `H-4` cek akhir).
+  2. Terpenuhinya kebutuhan Budi akan **urutan langkah teknis 1–2–3 dan daftar periksa (*checklist*) verifikasi mandiri** sebelum pengumpulan.
+  3. Terkelolanya ketergantungan hulu jika input rekan lain terlambat sehingga Budi tetap dapat bekerja mandiri tanpa merusak relasi persahabatan.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | S: Terbuka untuk diskusi, dapat menyusun rincian tugas. W: Sempat menduga Budi terkendala hal pribadi. O: Budi kooperatif jika ada kepastian tertulis. T: Tenggat H-48 / H-24. | U001 | Laporan diri / Sementara |
-| Attitude | Terbuka, tidak menghakimi atau menyalahkan lawan bicara. | U001, U003 | Laporan diri / Sementara |
-| Knowledge | Memahami pentingnya transparansi alokasi tugas tertulis dan urutan kerja terukur. | U002, U004 | Laporan diri / Sementara |
-| Skill | Mampu menformulasikan skema pembagian kerja tertulis dan memberikan fasilitasi panduan teknis bertahap. | U002, U004 | Laporan diri / Sementara |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | - | - |
-| Karakter, peran, kultur/ko-kultur | Mahasiswa pimpinan kelompok yang inklusif, terstruktur, dan solutif. | U001 | Laporan diri / Sementara |
+| SWOT subjektif | **S:** Terbuka berdiskusi tanpa menyerang.<br>**W:** Pada `U002` dan `U004` tawaran masih terlalu umum dan belum menyediakan rincian bobot maupun urutan langkah pasti.<br>**O:** Budi kooperatif jika struktur tertulis jelas.<br>**T:** Tenggat 48 jam & ketergantungan antar-subtugas. | `U001`, `U002`, `U004`, `U006` | Laporan diri; celah diperbaiki pada sesi lanjutan |
+| Attitude | Terbuka, tidak menghakimi, menjaga persahabatan dan keadilan beban. | `U001`, `U003` | Laporan diri |
+| Knowledge | Memahami perlunya pemetaan tertulis, namun baru merumuskan pembobotan & mekanisme cek yang dapat diverifikasi pada `U006–U007`. | `U002`, `U006–U007` | Diperagakan pada sesi lanjutan |
+| Skill | Pada `U004` baru menawarkan bantuan umum; pada `U007` memperagakan pemecahan urutan teknis 3 langkah dan pemisahan ketergantungan. | `U004`, `U007` | Demonstrasi simulasi teks |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | — | Tidak ada data |
+| Karakter, peran, kultur/ko-kultur | Rekan kelompok sekaligus teman dekat yang mengutamakan keseimbangan struktur dan kehangatan relasi. | `U001` | Laporan diri |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Menjaga persahabatan & membuat pembagian tugas terukur | A: Kepastian tertulis; K: Pembobotan transparan; S: Panduan langkah teknis | Diskusi terbuka & penyusunan rincian tertulis | Budi berkomitmen menyerap subtugas dan menyelesaikan tepat waktu |
-| Attention | Budi menganggap pembagian lama tidak terukur | A: Mengakui kebutuhan kejelasan & keadilan beban | Mengajak merincikan subtugas dan bobot kerja | Budi merespons positif tawaran draf tertulis |
-| Interest | Menginginkan indikator dan bobot pekerjaan tertulis | K: Penyusunan draf pembagian dan durasi pengerjaan | Pemetaan tugas tertulis secara terbuka | Budi menyiapkan draf alokasi tugas dan waktu |
-| Desire | Membutuhkan kepastian panduan teknis pada H-24 | S: Bantuan teknis langsung dan saluran diskusi cepat | Bimbingan langkah demi langkah & pendampingan | Budi merasa tenang dan sanggup mengeksekusi tugas |
-| Action | Menyelesaikan seluruh tugas tepat waktu sebelum tenggat | A/K/S terintegrasi | Bimbingan pengerjaan & koordinasi intensif H-24 | Tugas kelompok rampung 100% tepat waktu |
+| Target | Menyepakati pembagian & tenggat terukur sambil menjaga persahabatan | **A:** Kepastian prosedur; **K:** Bobot tertulis; **S:** Panduan 3 langkah & cek mandiri | Tanya tanpa menuduh + tabel bobot + urutan teknis | Budi menyepakati tabel bobot dan mengonfirmasi alur langkah |
+| Attention | Budi menilai pembagian awal tidak terukur dan bukan menunda sengaja (`AI001`) | Menghargai komitmen kerja Budi | Diskusi non-defensif & ajakan menulis daftar subtugas (`U002`) | Budi terbuka menyusun draf bobot |
+| Interest | Menginginkan perbandingan bobot dan tenggat per subtugas (`AI001–AI002`) | Pembobotan jam kerja & keluaran terukur | Tabel PIC–bobot–tenggat H-24/H-12 (`U006`) | Budi menyetujui keseimbangan bobot & jadwal |
+| Desire | Membutuhkan urutan langkah pasti dan mekanisme cek pada prosedur baru (`AI003`, `AI006`) | Urutan 1–2–3 + kriteria verifikasi + pemisahan dependensi | Panduan langkah teknis + contoh input/output + *check-in* (`U007`) | Budi siap mengeksekusi langkah 1 tanpa menunggu rekan lain |
+| Action | Menyelesaikan subtugas tepat waktu sebelum H-12 | Kontrol *checkpoint* H-18 & H-12 | Tinjauan draf bersama | Komitmen tertulis dalam simulasi |
 
 # C) Skrip Percakapan
+
+**Transkrip aktual dan sesi lanjutan.** Giliran `U001–U005` / `AI001–AI004` (10 Oktober 2026) dipertahankan persis tanpa mengubah kutipan. Giliran `AI005–AI009` / `U006–U009` (18 Desember 2026) adalah sesi lanjutan menggunakan `kasus_2b_18225049.zip` (Budi `K2-02`).
+
+## Sesi Awal (10 Oktober 2026)
 
 ### U001 | Tahap: Identifikasi
 **Mahasiswa:**  
@@ -122,12 +133,12 @@ Kita bisa bantu kamu mengerjakan, Bud. Kalau kamu bingung di tengah jalan, kamu 
 
 ### AI004 | Tahap: Hasil & Refleksi (Pengantar)
 **AI:**  
-Tawaran bantuan teknis langsung dan terbukanya saluran diskusi secepatnya memberikan rasa aman serta kepastian bagi Budi untuk mengeksecusi tugasnya tepat waktu tanpa melepas tanggung jawab kelompok.
+Tawaran bantuan teknis langsung dan terbukanya saluran diskusi secepatnya memberikan rasa aman serta kepastian bagi Budi untuk mengeksekusi tugasnya tepat waktu tanpa melepas tanggung jawab kelompok.
 
 Tahap F: Hasil dan Refleksi
 Untuk melengkapi evaluasi Sesi 2b ini, silakan sampaikan refleksi akhirmu mengenai beberapa poin berikut:
 1. Pencapaian Tujuan & Perubahan ASK/SWOT Target (Budi): Sejauh mana tujuan menjaga hubungan persahabatan dan kesepakatan tugas tercapai? Bagaimana perubahan pada kondisi ASK dan SWOT Budi dari awal hingga akhir percakapan ini?
-2. Stimulus Efektif & Tidak Efektif: Pendekatan komunikasi apa yang terbukti efektif dan kurang efektif saat berhadapan dengan rekan seperti Budi yang mengutamakan kepastian, kejelasan prosedur tertulis, dan detail?
+2. Stimulus Efektif & Tidak Efektif: Pendekatan komunikasi apa yang terbukti efektif dan kurang efektif saat menghadapi rekan seperti Budi yang mengutamakan kepastian, kejelasan prosedur tertulis, dan detail?
 3. Refleksi Relasional: Pesan atau tindakan apa dari dirimu yang paling membantu Budi merasa dipercaya, dihargai, dan dipedulikan, serta apa bukti perubahan responsnya?
 4. Lesson Learned & Tindak Lanjut: Apa pelajaran utama (lesson learned) dalam menyeimbangkan persahabatan dan profesionalitas kelompok, serta bagaimana langkah tindak lanjutmu untuk pengerjaan tugas dalam 24 jam tersisa ini?
 
@@ -138,65 +149,149 @@ Untuk melengkapi evaluasi Sesi 2b ini, silakan sampaikan refleksi akhirmu mengen
 3. Bagian merespons tanpa menyalahkan Budi membuat percakapan tetap terbuka dan produktif.  
 4. Aku belajar bahwa tidak semua hal bisa langsung jelas di awal tanpa dijalani dan dievaluasi bersama, sehingga selama kerja kelompok aku harus tetap terbuka terhadap masukan. Dalam 24 jam ke depan, aku akan membantu membimbing Budi memahami alur teknis pengerjaan bagiannya agar beban tim tetap seimbang.
 
+---
+
+## Sesi Lanjutan (18 Desember 2026 — Paket `kasus_2b_18225049.zip`, Budi `K2-02`)
+
+### AI005 | Tahap: Penetapan Pembagian & Tenggat Tertulis yang Dapat Diperiksa
+**AI (Fasilitator):**  
+Pada sesi awal, terdapat dua celah penilaian di `U002` dan `U004`:
+1. Di `U002`, Anda mengusulkan menuliskan daftar subtugas dan bobot, tetapi **tabel pembagian tugas, bobot terukur, dan tenggat yang bisa diperiksa** belum pernah ditampilkan secara konkret kepada Budi.
+2. Di `U004`, Budi meminta *"urutan langkah yang pasti supaya enggak salah arah"* (`AI003`), tetapi Anda hanya menjawab dengan tawaran bantuan umum (*"kalau bingung bisa langsung tanya ke kami"*), tanpa memberi **urutan teknis** maupun **mekanisme pemeriksaan hasil**.
+
+Pertama, susun pesan yang memuat **tabel pembagian subtugas, bobot/estimasi waktu, penanggung jawab, dan tenggat tertulis** untuk disepakati Budi pada H-48.
+
+### U006 | Tahap: Pembagian Subtugas, Bobot, & Tenggat Tertulis untuk Budi (`K2-02`)
+**Mahasiswa:**  
+"Bud, supaya pembagian kita benar-benar bisa diperiksa bersama dan bobotnya seimbang dengan bagian yang sudah selesai sebelumnya, ini rincian tertulis dan tenggat yang kuusulkan untuk 48 jam terakhir (total estimasi ±3 jam per orang):
+
+| Subtugas | Penanggung Jawab | Bobot / Estimasi | Keluaran yang Dicek | Tenggat |
+|---|---|---:|---|---|
+| 1. Pengumpulan & ringkas data awal *(selesai)* | Cecilia & Rekan C | Sudah tuntas (±3 jam) | File data bersih + ringkasan poin | Sudah selesai (`H-48`) |
+| 2. Analisis perbandingan metode + 2 contoh kasus | **Budi** | ±3 jam | 1 tabel perbandingan (4 kriteria) + 2 paragraf contoh | Draf: `H-24` (18.00); Final: `H-12` |
+| 3. Penyusunan kerangka kesimpulan & cek konsistensi antar-bagian | **Cecilia** | ±2,5 jam | Bagian kesimpulan tersambung dengan tabel Budi | `H-12` (20.00) |
+| 4. Cek format akhir, sitasi, & *render* keseluruhan | **Rekan C** (dibantu Cecilia) | ±2,5 jam | Dokumen utuh tanpa error *render* | `H-4` sebelum kumpul |
+
+Kalau menurutmu ada bagian subtugas 2 yang bobotnya terasa lebih dari 3 jam atau belum sebanding, kita geser porsi contoh kasusnya sebelum kunci tabel ini. Apakah pembagian dan jam tenggat `H-24` pukul 18.00 untuk drafmu sudah terasa adil dan pasti?"
+
+### AI006 | Tahap: Respons Budi (`K2-02`) & Uji Ulang Kompleks H-24
+**AI (Pemeran Budi `K2-02` & Fasilitator):**  
+**Budi (`K2-02`):** *"Nah, kalau ada tabel PIC, estimasi 3 jam, keluaran yang dicek, sama tenggat jam 18.00 begini, pembagiannya jelas dan adil. Aku setuju dengan tabel ini."*
+
+**Situasi Uji Ulang Kompleks pada H-24 (`AI003` yang Diperdalam):**  
+Sekarang kita ulangi pertanyaan H-24 Budi dari `AI003` ditambah satu hambatan nyata:  
+**Budi (`K2-02`):** *"Cecilia, aku sudah masuk subtugas 2 bagianku. Tapi ada dua masalah nih: (1) prosedur pembuatan tabel perbandingan pakai format baru ini belum pernah kupakai, jadi aku butuh **urutan langkah teknis 1–2–3 yang pasti** plus **cara ngecek apakah hasilku sudah benar** tanpa nebak; dan (2) file data awal dari Rekan C untuk contoh kasus kedua ternyata belum lengkap di folder, jadi langkahku ketahan kalau harus nunggu dia. Gimana urutan langkah pasti dan penyesuaiannya supaya jam 18.00 tetap aman?"*
+
+Berikan jawaban yang langsung memenuhi permintaan Budi (urutan teknis pasti, mekanisme pemeriksaan, dan penanganan hambatan ketergantungan hulu) tanpa menyalahkan Rekan C dan tanpa mengambil alih tanggung jawab Budi.
+
+### U007 | Tahap: Pemberian Urutan Teknis, Mekanisme Cek, & Penanganan Dependensi
+**Mahasiswa:**  
+"Oke Bud, biar kamu nggak ketahan dan tetap punya urutan yang pasti, kita atasi dua hal itu sekarang:
+
+1. **Urutan teknis langkah 1–2–3 untuk subtugasmu:**
+   - **Langkah 1 (45 menit):** Buka `template-tabel.qmd` di folder tim lalu salin blok 4 kolom (*Kriteria, Metode A, Metode B, Bukti*). Isi dulu **contoh kasus pertama** yang datanya sudah lengkap di folder—jangan tunggu data contoh kedua dulu.
+   - **Langkah 2 (45 menit):** Untuk tiap sel, tulis maksimal 1 kalimat fakta + 1 angka/kutipan sumber (bukan paragraf panjang).
+   - **Langkah 3 (15 menit):** Jalankan **3 cek pemeriksaan mandiri** sebelum kirim: (a) keempat kriteria terisi penuh tanpa sel kosong, (b) setiap klaim ada rujukan sumbernya, dan (c) jalankan `preview` pada satu file itu saja untuk memastikan tabel tidak pecah.
+
+2. **Penanganan data Rekan C yang belum lengkap:**  
+   Kamu tetap fokus selesaikan contoh kasus pertama sampai pukul **16.00** memakai 3 langkah di atas. Bagian melengkapi file data contoh kedua dari Rekan C biar **aku yang hubungi dan rapikan paling lambat pukul 15.00** (kalau sampai pukul 15.30 Rekan C masih berhalangan, aku kirimkan ringkasan sumber alternatif yang sudah terverifikasi supaya kamu tinggal masukkan ke pola tabel yang sama). Dengan begitu, pukul 16.00 kamu tinggal isi contoh kedua dalam ±30 menit, dan jam **18.00** kita *check-in* singkat 10 menit untuk cocokkan kriteria (a)–(c). Gimana, urutan dan mekanisme cek ini sudah cukup pasti buat kamu jalan sekarang?"
+
+### AI007 | Tahap: Respons Budi (`K2-02`) Setelah Uji Ulang
+**AI (Pemeran Budi `K2-02`):**  
+**Budi (`K2-02`):** *"Ini baru jelas banget. Ada 3 langkah urutan, ada 3 poin cek mandiri sebelum kirim, dan aku bisa langsung jalan contoh pertama tanpa ketahan nunggu file Rekan C. Aku mulai Langkah 1 sekarang ya, jam 15.00 aku cek kiriman data contoh kedua dari kamu, dan jam 18.00 kita check-in 10 menit."*
+
+### AI008 | Tahap: Refleksi Transfer Lintas Situasi & Batas Spesifik
+**AI (Fasilitator):**  
+Sekarang Anda sudah memeragakan pembagian tabel tertulis, urutan teknis 3 langkah, mekanisme cek mandiri 3 poin, serta pemisahan ketergantungan hulu. Untuk Tahap F sesi lanjutan:  
+1. Jelaskan bagaimana pendekatan ini dapat ditransfer ke situasi kerja tim lain (dengan merujuk episode di portfolio Anda) **dan sebutkan batas spesifik di mana pendekatan berbasis prosedur tertulis seperti ini tidak cukup atau tidak tepat**.  
+2. Konfirmasikan ringkasan akhir sesi.
+
+### U008 | Tahap: Transfer Lintas Situasi, Batas Spesifik, & Evaluasi
+**Mahasiswa:**  
+1. **Transfer lintas situasi:** Pola yang saya pelajari dari Budi (`K2-02`)—memetakan PIC + estimasi bobot + keluaran terukur + urutan 3 langkah dengan cek mandiri—sangat relevan ditransfer ke dua situasi nyata yang pernah saya hadapi:
+   - **Kasus tugas besar semester 2 bersama J (`week-05.qmd`):** ketika 2 dari 5 anggota tim pasif bukan karena malas melainkan bingung/kurang mampu secara teknis, memecah tugas menjadi langkah 1–2–3 kecil dengan kriteria cek mandiri lebih efektif daripada sekadar menegur atau membiarkan koordinator begadang menanggung beban.
+   - **Persiapan lomba tim IBCC (`week-02.qmd`):** menetapkan tenggat bertahap tertulis (*working agreement* H-7 skrip, H-3 latihan tanpa teks) mencegah penumpukan di H-1.
+2. **Batas spesifik di mana strategi ini TIDAK cukup:**
+   - **Jika rekan memang tidak menguasai keterampilan dasar di balik langkah 1–3:** daftar langkah tertulis tidak otomatis menggantikan latihan atau pendampingan; jika di *check-in* pukul 16.00 langkah pertama tetap gagal, tugas harus dipecah atau dialihkan perannya alih-alih memaksa lewat teks prosedur.
+   - **Jika sumber masalah bukan kurangnya struktur, melainkan ketakutan relasional/kelelahan emosional (seperti pada Elsa `K2-05`):** menyodorkan tabel bobot dan tenggat kaku di kalimat pembuka sebelum memvalidasi beban emosional justru bisa terasa dingin dan menekan.
+3. **Catatan kejujuran bukti:** Seluruh perkembangan Budi merupakan simulasi teks dengan tokoh fiktif `K2-02`; kemampuan saya membimbing langkah teknis di proyek nyata tetap harus diuji pada dokumen dan tenggat tim sesungguhnya.
+
+### AI009 | Tahap: Konfirmasi Akhir
+**AI (Fasilitator):**  
+Silakan konfirmasi apakah ringkasan identitas, transkrip sesi awal dan lanjutan, serta refleksi sudah sesuai.
+
+### U009 | Tahap: Konfirmasi Akhir
+**Mahasiswa:**  
+Saya konfirmasi seluruh data (`Cecilia Maura Ciptami P`, NIM `18225049`, kelas `K1`, target `Budi K2-02`), transkrip `U001–U005` dan `U006–U008`, serta refleksi batas transfer sudah sesuai.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan menjaga hubungan persahabatan sekaligus menyepakati tanggung jawab pengerjaan tugas kelompok secara terukur tercapai secara maksimal.
+**Status pencapaian tujuan:** **Tercapai secara simulasi dengan batas bukti teks.** Tabel pembagian bobot tertulis (`H-48`), urutan teknis 3 langkah, mekanisme cek mandiri 3 poin, dan pemisahan ketergantungan hulu (`H-24`) telah diperagakan dan disepakati Budi (`U006–AI007`). Pelaksanaan nyata di luar simulasi belum diuji.
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal (`U001–U004`) | Akhir (`U006–U008`) | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | S: Terorganisir & taat prosedur<br>W: Ragu bila alokasi tidak terukur<br>O: Adanya draf tertulis & bantuan tim<br>T: Kendala teknis H-24 & tenggat ketat | S: Memiliki kejelasan alokasi tertulis & percaya diri<br>W: Terbantu lewat panduan teknis tim<br>O: Saling melengkapi kepakaran<br>T: Risiko salah arah pengerjaan teratasi | U001 → U005 | Simulasi percakapan terstruktur |
-| Attitude | Ragu dan enggan melanjutkan bila pembagian belum pasti | Sangat yakin, terbuka, dan berkomitmen tinggi menyelesaikan bagian tugas | U001 → U005 | Laporan simulasi |
-| Knowledge | Kurang paham perbandingan bobot kerja antar-anggota | Memahami rincian subtugas, durasi pengerjaan, dan alur prosedur baru | U002 → U005 | Laporan simulasi |
-| Skill | Terbiasa dengan prosedur lama | Siap mempelajari alur pengerjaan baru lewat pendampingan teknis | U004 → U005 | Demonstrasi simulasi |
+| Kesimpulan SWOT | **W:** Pembagian awal tidak terukur; tawaran `U004` belum memberi urutan pasti. | **S:** Terstruktur, punya 3 langkah & cek mandiri.<br>**W:** Ketergantungan file hulu diisolasi agar tidak menghambat langkah 1.<br>**T:** Tenggat 48 jam terkelola lewat *check-in* pukul 18.00. | `U001`, `U006–U007` | Simulasi teks dengan `K2-02` |
+| Attitude | Ragu karena pembagian tidak terukur; cemas ketahan file Rekan C (`AI001`, `AI006`). | Tenang dan langsung memulai Langkah 1 (`AI007`). | `AI001`, `AI006–AI007` | Respons tokoh simulasi fiktif |
+| Knowledge | Bobot kerja belum dibandingkan; belum tahu cara mengecek hasil prosedur baru. | Memahami tabel PIC–bobot–tenggat dan 3 kriteria pemeriksaan mandiri (`U006–U007`). | `U006–U007`, `AI007` | Demonstrasi tertulis dalam simulasi |
+| Skill | Pada `U004` belum tersedia urutan langkah teknis atau mekanisme cek. | Pada `U007` tersusun urutan 3 langkah, durasi, cek 3 poin, dan pemisahan dependensi hulu. | `U004`, `U007` | Simulasi teks; eksekusi file nyata tidak diuji |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Status Awal: Menuntut Kejelasan Tertulis (Budi) | "menurutku untuk saat ini kita bisa menuliskan bagian bagian tugas yang ada..." | Budi antusias dan langsung menyiapkan draf alokasi (*AI002*) | A membaik (kepastian), K membaik (peta bobot kerja tertulis) | Menyiapkan draf pembagian dan estimasi waktu |
-| U004 | Status Uji Ulang: Kebingungan Teknis H-24 | "kita bisa bantu kamu mengerjakan sih. kamu kalo bingung bisa tanya kita secepatnya..." | Budi merasa yakin dan tidak melepas tanggung jawab (*AI004*) | S terkonfirmasi lewat saluran bantuan teknis interaktif | Mengajari teknis pengerjaan bertahap |
+| `U002 → AI002` | Budi menilai pembagian awal tidak terukur (`AI001`) | Mengajak menulis daftar subtugas & mempertimbangkan porsi sebelumnya (`U002`) | Budi merespons positif ide pencatatan, tetapi rincian tabel konkret belum dibuat (`AI002`) | *Attitude* melunak; rincian pembagian belum teruji | Dilengkapi dengan tabel PIC–bobot–tenggat pada `U006` |
+| `U006 → AI006` | Memerlukan perbandingan bobot dan tenggat tertulis yang dapat diperiksa | Menyajikan tabel 4 subtugas (±2,5–3 jam/orang), keluaran terukur, & tenggat `H-24`/`H-12`/`H-4` (`U006`) | Budi menyetujui tabel karena dianggap adil dan pasti (`AI006`) | *Knowledge*: bobot antar-anggota terbandingkan | Siap menghadapi uji ulang kendala teknis H-24 |
+| `U007 → AI007` | Prosedur tabel baru belum dikenal & file Rekan C belum lengkap (`AI006`) | Memberi urutan teknis 3 langkah + 3 cek mandiri + mengambil alih koordinasi file Rekan C hingga pukul 15.00 (`U007`) | Budi menyatakan alur jelas dan langsung mulai Langkah 1 tanpa menunggu (`AI007`) | *Skill* simulasi terfasilitasi dengan prosedur terukur | Mengisolasi dependensi agar progres tidak mandek |
+
+**Perbandingan dugaan awal (`U001`) vs profil `K2-02`:** Dugaan awal `U001` (kemungkinan kendala mendadak atau membantu teman lain) dikoreksi pada `U003` setelah mendengar Budi (`AI001`), dan koreksi itu sesuai dengan profil `K2-02` (*ISTJ* fiktif: butuh kejelasan struktur tertulis, perbandingan bobot, dan urutan langkah).
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | Pendekatan diskusi terbuka tanpa menyalahkan keterlambatan | Budi sangat terbuka dan responsif memberikan draf kerja | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Mendorong komitmen penuh Budi dalam kelompok |
-| U004 | Penawaran bantuan teknis langsung tanpa menghakimi | Budi merasa tidak terkucilkan dan siap mengeksekusi | Rasa Aman: Sangat Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Mempertahankan profesionalitas dan keakraban kelompok |
+| `U002` & `U006` | Menghargai alasan Budi tanpa menuduh menunda dan membuka ruang koreksi bobot (`U006`) | Budi terbuka menjelaskan alasan dan menyetujui tabel tertulis (`AI002`, `AI006`) | Rasa aman & kepercayaan: Rendah/hati-hati → Tinggi | Kepedulian pada konteks profesional terwujud lewat kejelasan prosedur |
+| `U007` | Tidak melempar kesalahan ke Rekan C dan mengambil peran koordinasi data hulu pukul 15.00 sambil tetap menjaga akuntabilitas Budi pada contoh 1 (`U007`) | Budi merasa aman melanjutkan tanpa takut kerja sia-sia (`AI007`) | Kepercayaan & keterbukaan: Tinggi | Menjaga relasi persahabatan sekaligus profesionalitas kelompok; simulasi teks |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus sejenis:** Kendala teknis pengerjaan pada H-24 akibat perbedaan alur pengerjaan.
-- **Respons awal vs uji ulang:** Pada awal, mahasiswa menekankan pembagian dan penentuan durasi tertulis; pada uji ulang, mahasiswa menyediakan pendampingan teknis dan konsultasi langsung.
-- **Indikator perbaikan:** Terwujudnya rincian tugas tertulis dan eksekusi pengerjaan Budi tanpa hambatan teknis.
-- **Transfer dan keterbatasan:** Sangat aplikatif untuk kerja kelompok teknis/struktural; batas bukti berupa simulasi percakapan teks.
+| Unsur | Bukti/uraian |
+|---|---|
+| Kendala kompleks | H-24: prosedur format baru belum dikuasai Budi **dan** file contoh kedua dari Rekan C belum lengkap (`AI006`). |
+| Respons awal (`U004`) vs uji ulang (`U007`) | **Awal (`U004`):** tawaran bantuan umum (*"kalau bingung langsung tanya"*) tanpa langkah pasti.<br>**Uji ulang (`U007`):** urutan teknis 3 langkah + alokasi menit + 3 kriteria cek mandiri + penanganan dependensi hulu pukul 15.00 + *check-in* pukul 18.00. |
+| Indikator perbaikan | Budi dapat memulai Langkah 1 segera dan memiliki 3 kriteria cek objektif sebelum `H-24` pukul 18.00 (`AI007`). |
+| Transfer dan keterbatasan | Dapat ditransfer ke koordinasi kelompok teknis (`week-05` J, `week-02` IBCC); **batas:** tidak menggantikan keterampilan dasar jika rekan tetap gagal di langkah 1, dan tidak efektif bila didahulukan sebelum validasi emosi pada rekan berorientasi relasional (`U008`). |
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | **U001 & U005:** *"mengajak Budi berdiskusi lebih lanjut mengenai bagian mana yang masih kurang jelas atau kurang adil..."* | Sangat fokus pada kepastian struktur kerja tertulis dan kelangsungan relasi persahabatan dalam tenggat 48 jam. |
-| Persepsi dan validasi profil/status | 4 | **U003:** *"menyampaikan pendapat tanpa menyerang... mampu menyusun beban kerja dan estimasi pengerjaan dengan terstruktur..."* | Tepat mengenali profil analitis-prosedural Budi (`ISTJ`) dan merevisi dugaan awal. |
-| Pemilihan dan urutan repertoar | 4 | **U002:** *"menuliskan bagian-bagian tugas yang ada beserta rincian... tenggatnya bisa kita sepakati bersama setelah pembagian tugasnya terukur..."* | Urutan komunikasi sistematis dan sesuai kebutuhan target akan kejelasan tertulis. |
-| Eksekusi jelas, peduli dan konsisten | 4 | **U004:** *"Kalau kamu bingung di tengah jalan, kamu bisa langsung tanya ke kami supaya bisa dibantu secepatnya..."* | Menyampaikan pesan secara lugas, solutif, dan bebas dari nada menghakimi. |
-| Evaluasi dan adaptasi | 4 | **U004 & U005:** *"selesai tepat waktu tanpa melepas tanggung jawab yang sudah disepakati bersama."* | Mampu beradaptasi cepat terhadap kendala teknis Budi pada H-24 sambil menjaga akuntabilitas. |
-| Refleksi dan lesson learned | 4 | **U005:** *"selama proses kerja kelompok aku harus tetap terbuka terhadap masukan..."* | Refleksi matang mengenai dinamika kepemimpinan dan manajemen ekspektasi tim. |
+Evaluasi berikut adalah **penilaian diri mahasiswa setelah sesi lanjutan**, dipisahkan dari nilai resmi dosen sebelumnya (`3, 4, 3, 3, 2, 3 = 75,00/100`). Penetapan akhir tetap berada pada dosen.
 
-*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
+|---|:---:|---|---|
+| Tujuan dan konteks | 4 | **U006:** tabel 4 subtugas, PIC, estimasi jam (±2,5–3 jam), keluaran, & tenggat `H-24` pukul 18.00. | Pembagian, bobot, dan tenggat kini eksplisit dan dapat diperiksa sambil menjaga persahabatan. |
+| Persepsi dan validasi profil/status | 4 | **U001, U003, U006:** koreksi dugaan awal menjadi kebutuhan kepastian struktur dan bobot tertulis (`K2-02`). | Validasi akurat dari pembuka hingga hambatan ketergantungan pada H-24. |
+| Pemilihan dan urutan repertoar | 4 | **U002, U006, U007:** dialog non-defensif → tabel bobot tertulis → urutan teknis 3 langkah + 3 cek mandiri + pemisahan dependensi. | Pilihan repertoar sesuai kebutuhan kepastian prosedural tanpa menggurui. |
+| Eksekusi jelas, peduli dan konsisten | 3 | **U006–U007:** pesan terstruktur, adil, dan menjaga tanggung jawab tim; skor 3 karena eksekusi hanya diuji pada teks simulasi fiktif, belum pada kerja kelompok nyata. | Konsisten menjaga nada kolaboratif sekaligus ketegasan jadwal. |
+| Evaluasi dan adaptasi | 4 | **U007–AI007:** menutup celah `U004` dengan memberi urutan 1–2–3, 3 kriteria pemeriksaan mandiri, dan solusi koordinasi file Rekan C. | Respons Budi langsung ditindaklanjuti menjadi prosedur yang dapat dijalankan seketika. |
+| Refleksi dan lesson learned | 4 | **U008:** transfer ke `week-05` (`J`) dan `week-02` (IBCC) disertai dua batas spesifik (gagal keterampilan dasar & situasi emosional). | Refleksi terhubung ke episode nyata dan batas transfer dinyatakan tegas. |
+
+*Catatan penilaian:* Usulan evaluasi diri = 23 / 24 × 100 = **95,83** (bukan nilai resmi; menunggu moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira Budi mengalami masalah pribadi atau menunda tanpa alasan (`U001`); ternyata Budi membutuhkan kepastian dan kejelasan struktur bobot kerja tertulis (`U003`).
-- **Stimulus efektif/tidak efektif:** Sikap komunikatif tanpa menuduh dan fasilitasi daftar subtugas tertulis sangat efektif; asumsi tanpa konfirmasi kurang efektif.
-- **Perubahan ASK diri:** Mengembangkan kesadaran untuk tidak terburu-buru menilai, menjadi lebih terstruktur, dan akomodatif terhadap kebutuhan kepastian tim.
-- **Pelajaran utama:** Proses kerja kelompok membutuhkan rincian kerja terukur serta keterbukaan terhadap masukan di tengah pengerjaan.
+- **Dugaan yang dikoreksi:** Mengoreksi dugaan awal (`U001`) menjadi pemahaman kebutuhan struktur tertulis `K2-02` (`U003`), serta mengoreksi anggapan di `U004` bahwa tawaran *"nanti dibantu kalau tanya"* sudah cukup bagi rekan yang membutuhkan urutan langkah pasti.
+- **Stimulus efektif dan tidak efektif:** Tabel PIC–bobot–tenggat dan urutan teknis 1–2–3 dengan 3 cek mandiri terbukti efektif menurunkan kebingungan Budi; tawaran umum tanpa langkah konkret tidak memberi kepastian.
+- **Pertumbuhan ASK/SWOT diri:** *Attitude* lebih sabar menghadapi kebutuhan kepastian detail rekan; *Knowledge* memahami cara memutus ketergantungan antar-subtugas (*decoupling*); *Skill* terlatih menyusun prosedur teknis ringkas dan cek mandiri.
+- **Pelajaran utama:** Menyeimbangkan persahabatan dan profesionalitas membutuhkan kejelasan tertulis tentang siapa mengerjakan apa, kapan dicek, dan bagaimana hambatan hulu ditangani bersama.
 
 ## Tindak lanjut dan batas bukti
 
-1. **Langkah konkret:** Mengajari Budi alur teknis pengerjaan subtugas baru dalam 24 jam tersisa (`U005`).
-2. **Waktu & Dukungan:** Dijalankan secara intensif pada H-24 melalui pendampingan langsung/daring.
-3. **Indikator:** Subtugas Budi selesai sesuai standar tertulis dan tepat waktu.
-4. **Batas bukti & konfirmasi:** Simulasi berbasis teks dengan tokoh fiktif Budi (`K2-02`); konfirmasi tercatat pada `U005` (10 Oktober 2026).
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator keberhasilan | Status |
+|---|---|---|---|---|---|
+| Penyelesaian contoh 1 subtugas 2 memakai urutan 1–2–3 | Budi (`K2-02`, simulasi) | H-24 pukul 16.00 | `template-tabel.qmd` & 3 cek mandiri | 4 kriteria terisi + sumber ada + preview bersih | Siap dijalankan pada simulasi (`AI007`) |
+| Koordinasi data contoh 2 dari Rekan C & *check-in* H-24 | Cecilia (`18225049`) | Pukul 15.00 & 18.00 | Sumber alternatif cadangan pukul 15.30 | Data tersedia sebelum 15.30 & *check-in* 10 menit pukul 18.00 terlaksana | Rencana dalam simulasi |
+
+**Batas bukti & konfirmasi:** Transkrip merekam simulasi teks dengan tokoh fiktif Budi (`K2-02`); pelaksanaan penyusunan tabel nyata belum diuji di luar sesi. Konfirmasi tercatat pada `U005` (10 Oktober 2026) dan `U009` (18 Desember 2026).
 
 {{< include "../../includes/uts-penilaian.md" >}}

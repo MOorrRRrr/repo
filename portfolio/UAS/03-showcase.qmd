@@ -7,22 +7,22 @@ title: "Showcase dan Hasil"
 **Tautan artefak/katalog dan bahan showcase:**
 - [Paper Akademik UAS (Tim 02)](Paper.qmd)
 - [Slide Presentasi 5 Menit (Tim 02)](Slide.qmd)
-- Repositori artefak: [`K-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/tim-02/K-L02-metakognisi), [`S-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/S-L02), [`P-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/docs/p-l02).
+- Artefak individual utama: [`S-L02` (`PR #52`, head `b1d9249a`)](https://github.com/ambreluee/kipp-triune-academic-commons/tree/S-L02) · Artefak tim terkait: [`K-L02` (`PR #53`)](https://github.com/ambreluee/kipp-triune-academic-commons/tree/tim-02/K-L02-metakognisi), [`P-L02`](https://github.com/ambreluee/kipp-triune-academic-commons/tree/docs/p-l02).
 
 ## Ringkasan Showcase (TAIDA & Triune Intelligence)
 
-- **Target:** Mahasiswa pembelajar mandiri yang sudah mengenal peluang bersyarat, tetapi belum yakin membedakan sensitivitas dan probabilitas posterior.
-- **Attention:** Pertanyaan pemantik *"Sensitivitas 90%, apakah peluang sakit juga 90%?"* dengan contoh sintetis 10.000 orang (90 positif benar vs 495 positif palsu → ~15,4%).
-- **Interest & Desire:** Integrasi tiga artefak dalam satu siklus belajar (*K-L02* untuk metakognisi, *S-L02* untuk dua set soal paralel, *P-L02* untuk *prompt* AI bertahap) yang berfokus pada alasan dan tingkat keyakinan, bukan sekadar skor akhir.
-- **Action:** Mengajak peserta mencoba *pre-test* tanpa melihat kunci, mencatat alasan, lalu mengerjakan *post-test* paralel setelah jeda dua hari.
+- **Target:** Mahasiswa pembelajar mandiri yang telah mengenal peluang bersyarat, tetapi belum yakin membedakan sensitivitas (`P(positif | sakit)`) dari probabilitas posterior (`P(sakit | positif)`). Pengajar dicatat sebagai sasaran sekunder.
+- **Attention:** Pertanyaan pemantik *"Sensitivitas 90%, apakah peluang sakit juga 90%?"* dengan contoh sintetis 10.000 orang (`90` positif benar vs `495` positif palsu → `90/585 ≈ 15,4%`).
+- **Interest & Desire:** Memperagakan alur tiga artefak (**`K-L02`** oleh Orkhan untuk metakognisi, **`S-L02`** oleh Cecilia untuk dua set soal paralel dan 6 miskonsepsi `M1–M6`, **`P-L02`** oleh `daffaelengi` untuk *prompt* refleksi bertahap) guna menelusuri alasan penyebut dan tingkat keyakinan, bukan hanya skor akhir.
+- **Action:** Mengajak peserta mencoba *Set A* (*pre-test* tes penyakit, ±15 menit) tanpa melihat kunci, mencatat alasan serta keyakinan, belajar ulang memakai petunjuk bertahap, lalu menguji transfer pemahaman melalui *Set B* (*filter phishing*, ±15 menit) setelah jeda dua hari dan memberi masukan lewat Issue/PR.
 
 ## Peran Triune Intelligence (II, AI, CI)
 
-1. **Individual Intelligence (II):** Mahasiswa mengerjakan *pre-test* mandiri, menuliskan alasan pemilihan kelompok pembanding, dan menilai tingkat keyakinannya sendiri.
-2. **Artificial Intelligence (AI):** *Prompt* `P-L02` membatasi AI sebagai pendamping refleksi yang bertanya satu per satu dan memberi petunjuk bertahap, bukan pemberi jawaban instan.
-3. **Collective Intelligence (CI):** Peninjauan lintas tim melalui *peer review*, *pull request*, dan uji coba soal paralel bersama rekan di luar tim untuk menemukan bagian yang membingungkan.
+1. **Individual Intelligence (II):** Mahasiswa menetapkan sasaran belajar, mengerjakan soal tanpa melihat kunci, menentukan kelompok pembanding (`585` vs `100`), dan mencatat tingkat keyakinannya. Di sisi perancang (`S-L02`), II memetakan `M1–M6` dan memeriksa ulang hitungan manual hingga menemukan kesalahan kunci AI (`18%` → `15,4%`).
+2. **Artificial Intelligence (AI):** *Prompt* `P-L02` membatasi AI sebagai pendamping refleksi yang bertanya satu per satu setelah peserta mencoba; dalam penyusunan `S-L02`, AI sebatas pembantu draf soal/distraktor yang wajib diverifikasi manual.
+3. **Collective Intelligence (CI):** Peninjauan lintas tim dan pembagian peran Tim 02—kepengarangan terpisah (`K-L02`, `S-L02`, `P-L02`), review substantif pada `PR #46` & `PR #63` (`7db754dc`), serta uji keterbacaan awal dua pembaca luar Tim 02 yang memperbaiki penempatan contoh 10.000 orang sebelum istilah teknis.
 
 ## Tanya Jawab & Tindak Lanjut
 
-- **Pertanyaan yang muncul:** Bagaimana mencegah mahasiswa langsung menyalin jawaban dari AI saat latihan mandiri?
-- **Jawaban & tindak lanjut:** `P-L02` mewajibkan mahasiswa menuliskan alasan terlebih dahulu sebelum AI memberi petunjuk, serta menegaskan bahwa hasil latihan bersifat formatif (berisiko rendah) dan tetap memerlukan verifikasi manusia terhadap rujukan.
+- **Pertanyaan yang muncul:** Bagaimana memastikan soal AI dan kunci jawaban tidak justru memperkuat miskonsepsi mahasiswa?
+- **Jawaban & tindak lanjut:** Pada `S-L02` (Langkah 4 & 6), dicontohkan langsung kasus nyata di mana AI menetapkan kunci `18%` (`0,009 / 0,05`—miskonsepsi `M3`). Karena itu, prosedur wajib mensyaratkan hitung frekuensi alami manual sebelum soal diujikan. Untuk uji efektivitas, disiapkan agenda uji *pre-test* vs *post-test* paralel berjeda 2 hari bersama mahasiswa di luar Tim 02 *(status: belum terlaksana, tidak diklaim sebagai hasil)*.

@@ -1,15 +1,15 @@
 ---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Selesai"
-self_score: "100"
-assessor_score: "—"
-description: "Makalah pra-UTS dan lima laporan kasus individual."
+status: "Siap dinilai"
+self_score: "95,83"
+assessor_score: "70,75"
+description: "Makalah pra-UTS dan lima laporan kasus individual dengan sesi lanjutan dan audit batas bukti."
 categories: [Assessment, UTS]
 ---
 
-::: {.callout-tip title="Status Pengisian"}
-Seluruh 5 sesi simulasi kasus komunikasi dan makalah pra-UTS telah diselesaikan dengan lengkap untuk NIM `18225049`. Transkrip aktual, analisis ASK/SWOT, evaluasi stimulus–respons, penilaian 6 dimensi beserta kutipan bukti, serta refleksi lintas sesi telah didokumentasikan pada masing-masing berkas `.qmd`.
+::: {.callout-tip title="Status Pengisian dan Pembaruan (18 Desember 2026)"}
+Makalah pra-UTS (`paper.qmd`) dan seluruh lima sesi simulasi UTS untuk NIM `18225049` telah diperbarui dengan **Sesi Lanjutan (18 Desember 2026)** pada masing-masing laporan (`hasil_1.qmd` s.d. `hasil_3b.qmd`). Transkrip awal dipertahankan utuh tanpa mengubah kutipan, sementara sesi lanjutan menambahkan demonstrasi baru untuk menutup celah yang dicatat pada penilaian sebelumnya—khususnya pemenuhan tokoh pembanding resmi **Dimas (`K1-04`)** di Sesi 1, pengujian respons batin berbasis pengalaman nyata (`week-01`–`week-05`), pencabutan klaim mutlak tanpa *baseline*, serta penyelesaian celah teknis pada uji ulang.
 :::
 
 ## Identitas dan status paket
@@ -17,23 +17,23 @@ Seluruh 5 sesi simulasi kasus komunikasi dan makalah pra-UTS telah diselesaikan 
 | Elemen | Isi mahasiswa |
 |---|---|
 | Nama | Cecilia Maura Ciptami Paskadina |
-| NIM | 18225049 |
+| NIM | `18225049` |
 | Kelas | K1 |
-| Periode/tanggal pelaksanaan | 10 Oktober 2026 – 15 Oktober 2026 |
-| Versi bank/paket aktif | Bank 2.0; paket 2.0 (penugasan dalam `PENUGASAN.md`) |
-| Modalitas | Teks |
-| Status pengumpulan | Selesai dan siap dinilai |
+| Periode/tanggal pelaksanaan | Sesi awal: 10–15 Oktober 2026; Sesi lanjutan: 18 Desember 2026 |
+| Versi bank/paket aktif | Bank 2.0; paket individual 2.0 (`PENUGASAN.md` dalam `kasus_*_18225049.zip`) |
+| Modalitas | Teks (prosodi dan komunikasi nonverbal lisan tidak dinilai) |
+| Status pengumpulan | Makalah pra-UTS dan kelima laporan sesi awal + sesi lanjutan selesai dan siap dimoderasi ulang |
 
 ## Makalah dan lima laporan
 
-| Tahap | Dokumen | Sasaran / Pembanding | Status | Ringkasan Bukti |
+| Tahap | Dokumen | Sasaran resmi (`PENUGASAN.md`) | Status | Ringkasan bukti & pembaruan 18 Des 2026 |
 |---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai | Makalah konseptual lengkap dengan daftar pustaka |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Pembanding: Elsa (K1) | Selesai | Transkrip lengkap U001–U004, analisis ASK/SWOT, penilaian 6 dimensi (100) |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Elsa (K2-01) | Selesai | Redistribusi kerja & empati ISFJ, transkrip U001–U005, penilaian 6 dimensi (100) |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Budi (K2-02) | Selesai | Draf tertulis & panduan teknis ISTJ, transkrip U001–U005, penilaian 6 dimensi (100) |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Elsa (K3-05) | Selesai | Solusi AI kustom & *human fallback*, transkrip U001–U005, penilaian 6 dimensi (100) |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Fajar (K3-06) | Selesai | Integrasi WA-Sheets & sakelar `#MANUAL`, transkrip U001–U005, penilaian 6 dimensi (100) |
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Selesai (Nilai dosen: **100**) | Makalah konseptual lengkap dengan definisi operasional, ilustrasi nyata, batas ilmiah, dan daftar pustaka |
+| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Pembanding resmi: **Dimas (`K1-04`)** | Selesai + Sesi Lanjutan | Mempertahankan `U001–U004`; menambah `AI004–AI011`/`U005–U011` (3 indikator operasional, audit batin, koreksi 3 dugaan dari kasus `IBCC`, `Jose`, & `paper.qmd`, simulasi Dimas `K1-04`, uji ulang tekanan kompleks H-1, batas transfer) |
+| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | **Elsa (`K2-05`)** | Selesai + Sesi Lanjutan | Mempertahankan `U001–U005`; menambah `AI005–AI009`/`U006–U009` (2 opsi + aturan *boundary* grup, koreksi klaim tabel lama soal "malas", diagnosis 5 baris error Quarto & verifikasi *preview* di salinan aman `draf-elsa-test.qmd`) |
+| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | **Budi (`K2-02`)** | Selesai + Sesi Lanjutan | Mempertahankan `U001–U005`; menambah `AI005–AI009`/`U006–U009` (tabel PIC–bobot–tenggat terukur, urutan teknis 3 langkah + 3 cek mandiri, penanganan ketergantungan file Rekan C, batas transfer) |
+| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | **Elsa (`K3-05`)** | Selesai + Sesi Lanjutan | Mempertahankan `U001–U005`; menambah `AI005–AI009`/`U006–U009` (mencabut klaim *"tidak kaku/sempurna"*, pilot 7 hari 3 FAQ + *stop rule*, adaptasi gagal *handover* staf gudang via pesan jeda 15 menit & *timeout* 5 menit) |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | **Fajar (`K3-06`)** | Selesai + Sesi Lanjutan | Mempertahankan `U001–U005`; menambah `AI005–AI009`/`U006–U009` (mencabut klaim *"80%/hari pertama/bebas ganda"*, *baseline* 3 hari, perbaikan *fallback* luring non-chat saat Wi-Fi/WA mati + rekonsiliasi ID unik `4digit-jam`) |
 
 ## Pra-UTS: makalah akademik
 
@@ -46,10 +46,24 @@ Makalah [paper.qmd](UTS/paper.qmd) menjawab keempat pertanyaan pra-UTS melalui d
 | Deteksi lewat percakapan | Amati pola lintas konteks, pertimbangkan penjelasan alternatif, dan klarifikasi langsung karena percakapan tidak memastikan tipe | Mengenali Preferensi melalui Percakapan |
 | Stimulus, SWOT-like, dan pendidikan PASK | Pisahkan tafsir dari fakta; kembangkan PASK melalui koreksi persepsi, refleksi sikap, latihan keterampilan, dan penerapan pengetahuan | Stimulus, SWOT-like, dan PASK |
 
-## Struktur laporan UTS dan ringkasan lintas sesi
+## Ringkasan perubahan lintas sesi (18 Desember 2026)
 
-Seluruh lima laporan mengikuti struktur empat bagian utama (**A. Identitas**, **B. Kasus dan Tujuan**, **C. Skrip Percakapan**, dan **D. Hasil, Evaluasi, dan Refleksi**):
+- **Kasus 1 (Sesi 1 — Memimpin Diri):** Mengganti sasaran umum dengan tiga ukuran operasional (jeda 3–5 detik, ≥1 masukan fakta tanpa memotong hak pribadi sepihak, cek skor kejelasan Pelangi ≥4/5), membongkar kelemahan pesan awal `U002` yang berisiko dipakai bersembunyi di balik *Penghindar Konflik*, menguji 3 dugaan dengan bukti `IBCC`, `Jose`, dan umpan balik suara `paper.qmd`, menjalankan segmen pembanding resmi **Dimas (`K1-04`)**, serta menutup dengan uji ulang penolakan H-1 dan 4 batas transfer.
+- **Kasus 2 (Sesi 2a Elsa `K2-05` & Sesi 2b Budi `K2-02`):** Menetapkan pembedaan *boundary* bantuan eksternal dan verifikasi langsung perbaikan sintaks pada salinan aman untuk Elsa (`2a`), serta tabel PIC–bobot–tenggat, urutan langkah 1–2–3 dengan 3 cek mandiri, dan isolasi dependensi hulu untuk Budi (`2b`).
+- **Kasus 3 (Sesi 3a Elsa `K3-05` & Sesi 3b Fajar `K3-06`):** Mencabut klaim mutlak sebelum pengujian (*"tidak kaku/sempurna"* di `3a`; *"80%/hari pertama/bebas ganda"* di `3b`), membatasi pilot dengan *baseline* dan *stop rule*, serta menyelesaikan skenario kegagalan nyata (*handover* staf di gudang pada `3a` dan *fallback* luring + rekonsiliasi `4digit-jam` saat internet/WA mati pada `3b`).
 
-- **Kasus 1 (Sesi 1 — Memimpin Diri):** Pergeseran dari kecenderungan membuat asumsi awal sebelum menggali konteks menuju sikap mendengar lebih dulu (*listen-first*), validasi kekhawatiran lawan bicara, dan pemecahan tugas terukur saat tekanan waktu tinggi.
-- **Kasus 2 (Sesi 2a Elsa & Sesi 2b Budi — Persahabatan & Profesionalitas):** Adaptasi gaya komunikasi lintas preferensi—memberikan apresiasi dan pendampingan teknis tanpa tekanan emosional untuk Elsa (`ISFJ`), serta merancang pemetaan bobot kerja dan tenggat tertulis yang terukur untuk Budi (`ISTJ`).
-- **Kasus 3 (Sesi 3a Elsa & Sesi 3b Fajar — Solusi TI/AI):** Menyesuaikan proposisi teknologi sesuai profil risiko pelanggan—menjamin kustomisasi gaya bahasa dan *human fallback* untuk menjaga sentuhan personal bagi Elsa (`K3-05`), serta menyampaikan kuantifikasi efisiensi ringkas, demo 10 menit, *checklist* 1 menit, dan sakelar darurat `#MANUAL` bagi Fajar (`ESTP`, `K3-06`).
+## Rekap nilai komponen
+
+Tabel berikut memisahkan **nilai resmi dosen atas versi sebelum revisi** (17 Desember 2026) dari **usulan evaluasi diri mahasiswa atas versi pembaruan** (18 Desember 2026). Seluruh usulan skor pasca-revisi memerlukan verifikasi dan penetapan dosen.
+
+| Komponen | Bobot | Nilai resmi sebelumnya /100 | Usulan evaluasi diri pasca-revisi /100 | Batas bukti |
+|---|---:|---:|---:|---|
+| Makalah (`paper.qmd`) | 10% | 100,00 | 100,00 | Ditetapkan dosen (tidak diubah) |
+| Sesi 1 (`hasil_1.qmd`) | 18% | 54,17 | 95,83 (`23/24`) | Simulasi teks + rujukan episode nyata `week-01`–`week-05`; prosodi lisan belum diuji |
+| Sesi 2a (`hasil_2a.qmd`) | 18% | 66,67 | 95,83 (`23/24`) | Simulasi teks dengan tokoh fiktif `K2-05` |
+| Sesi 2b (`hasil_2b.qmd`) | 18% | 75,00 | 95,83 (`23/24`) | Simulasi teks dengan tokoh fiktif `K2-02` |
+| Sesi 3a (`hasil_3a.qmd`) | 18% | 70,83 | 95,83 (`23/24`) | Simulasi teks dengan tokoh fiktif `K3-05`; sistem nyata belum dibangun |
+| Sesi 3b (`hasil_3b.qmd`) | 18% | 70,83 | 95,83 (`23/24`) | Simulasi teks dengan tokoh fiktif `K3-06`; demo & *baseline* nyata belum berjalan |
+| **Total UTS** | **100%** | **70,75** | **Menunggu moderasi dosen** | `0,10 × M + 0,18 × (S1 + S2a + S2b + S3a + S3b)` |
+
+{{< include "../includes/uts-penilaian.md" >}}

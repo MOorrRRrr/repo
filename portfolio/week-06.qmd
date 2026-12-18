@@ -2,76 +2,113 @@
 title: "Target–Attention Challenge"
 week: 6
 status: "Siap dinilai"
-self_score: "20/20"
+self_score: "18/20"
 assessor_score: "—"
-description: "Target map, attention pitch, response, dan state assessment."
+description: "Target map, attention pitch berbasis 9 pengecekan Saraga, response, koreksi scope, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
-> Dalam skenario pengelolaan sampah Saraga, saya (Cecilia Maura) berperan sebagai Dita, inisiator program yang bertanggung jawab mengoordinasikan komunikasi antar-stakeholder melalui simulasi role-play bersama rekan kelompok.
+> **Konteks & peran:** Dalam skenario pengelolaan sampah kawasan Saraga ITB, saya (**Cecilia Maura Ciptami P / 18225049**, peran inisiator program) menjalankan simulasi *role-play* berdurasi 90 detik bersama rekan kelompok yang memerankan **Bagas** (pengguna rutin) serta satu rekan sebagai pengamat (*observer*). Nama tokoh selain nama praktikan adalah nama peran.
 
 ## Kompetensi target
 
-Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
+Memilih *target person* yang tepat berdasarkan relevansi, otoritas, dan kesiapan relasi, serta membuat isu diakui relevan melalui *evidence* proporsional tanpa memicu sikap defensif.
 
 ## Evidence wajib
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+- *Target map* dan alasan memilih satu target.
+- *Problem/opportunity pitch* (≤ 45 kata) serta *evidence*.
+- *Response*, *state* sesudah *pitch*, dan *adaptation*.
 
-## Target map
+::: {.callout-tip title="Lihat contoh pengisian"}
+[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+:::
 
-| Person | Relevance | Authority | Current state |
+## Konteks performance
+
+**Tanggal dan setting:** Simulasi kelas (Minggu 6), interaksi tatap muka berdurasi 90 detik dengan seorang pengamat.
+
+**Persons dan relationship:** Target potensial mencakup pengguna olahraga rutin di lapangan basket Saraga (**Bagas**), petugas kebersihan (**Pak Yanto**), pedagang sekitar area (**Ibu Rina**), dan pengelola fasilitas (**Pak Hendra**). Relasi awal saya dengan sesama pengguna (Bagas) bersifat setara dan informal, sedangkan dengan pengelola dan petugas belum ada kepercayaan kerja sebelumnya.
+
+**Objective dan initial state:** Menumbuhkan *Attention* pada satu target paling tepat agar ia mengakui relevansi isu bau sampah sore hari di titik dekat lapangan basket Saraga berdasarkan data pengamatan awal (bukan langsung meminta persetujuan solusi). *State* awal Bagas: **problem aware parsial**—merasakan bau saat latihan basket, tetapi belum melihat pola jamnya dan belum tahu pihak penanggung jawab.
+
+## Target map dan alasan pemilihan target
+
+| Person (Peran) | Relevance (Dampak yang Dialami) | Authority (Kewenangan Bertindak) | Current State |
 | :--- | :--- | :--- | :--- |
-| Bagas, pengguna rutin Saraga | Kenyamanan dan kebersihan area latihan lari | Dapat memvalidasi pengalaman pengguna dan membantu mencatat pola lokasi/jam penuh | Problem aware |
-| Pak Yanto, petugas kebersihan | Beban pengangkutan dan efisiensi rute keliling | Menilai kelayakan kerja lapangan serta memberi masukan titik rawan | Waspada terhadap tambahan beban |
-| Pak Hendra, pengelola Saraga | Kualitas fasilitas dan kepuasan pengunjung | Memberi izin uji coba (pilot) terbatas | Netral, berhati-hati pada biaya |
-| Ibu Rina, pedagang area Saraga | Kebersihan sekitar lapak dan kenyamanan pembeli | Memengaruhi dukungan komunitas pedagang di sekitar area | Belum dilibatkan |
+| **Bagas** *(Dipilih)* — pengguna rutin lapangan basket Saraga | Kenyamanan latihan dan pernapasan terganggu bau menyengat saat sore | Dapat memvalidasi apakah bau juga dirasakan di titik lain & membantu mencatat titik pembanding | **Problem aware parsial** |
+| **Pak Yanto** — petugas kebersihan lapangan | Beban angkut dan potensi pengulangan pembersihan di satu titik | Menilai kelayakan kerja lapangan serta menentukan titik rawan operasional | **Waspada** terhadap tambahan beban |
+| **Pak Hendra** — Kepala UPT Saraga (pengelola) | Kualitas fasilitas, kepuasan pengunjung, dan reputasi Saraga | Berwenang memberi izin uji coba terbatas dan alokasi jadwal | **Netral / Unaware** (butuh data kuat) |
+| **Ibu Rina** — pedagang area Saraga | Kenyamanan pembeli dan kebersihan sekitar lapak dagangan | Memengaruhi penerimaan komunitas pedagang di sekitar jalur Saraga | **Belum dilibatkan** |
 
-Saya memilih **Bagas (pengguna rutin)** sebagai target awal karena ia memiliki *direct experience* terhadap titik sampah penuh/bau saat berolahraga, sehingga dapat memvalidasi apakah masalah tersebut juga dirasakan pengunjung lain. Saya tidak langsung menemui Pak Hendra sebagai pengelola karena data pengamatan awal saya baru mencakup 9 pengecekan di satu area selama 3 hari—belum cukup kuat untuk meminta izin perubahan operasional atau pilot. Relasi dengan Bagas sebagai sesama pengguna area olahraga membuat percakapan awal lebih setara dan tidak memicu sikap defensif.
+**Alasan memilih Bagas (bukan langsung ke Pak Hendra atau Pak Yanto):**
+1. **Batas kekuatan bukti:** Data pengamatan awal saya baru mencakup 9 pengecekan di **satu titik** dekat lapangan basket selama 3 hari. Membawa sampel sekecil itu langsung ke Pak Hendra sebagai pengelola akan mudah ditolak karena belum representatif untuk kawasan Saraga, dan membawa keluhan langsung ke Pak Yanto berisiko terdengar seperti menyalahkan kinerja petugas.
+2. **Kesetaraan relasi & fungsi validasi:** Sebagai sesama pengguna fasilitas Saraga, relasi dengan Bagas lebih setara dan tidak mengancam otoritas siapa pun. Ia bisa langsung menguji apakah masalah ini bersifat lokal atau meluas ke jalur lari lain.
 
-## Attention pitch
+## Attention pitch dan evidence
 
-Data pengecekan awal saya pada titik pengelolaan sampah di dekat lapangan basket Saraga, dilakukan selama 3 hari dengan 3 jam pengamatan per hari (pagi 07.00, siang 12.00, sore 16.30):
+Data pengecekan awal pada satu titik pengelolaan sampah di dekat lapangan basket Saraga selama 3 hari (3 kali pengamatan per hari):
 
 | Jam | Hari 1 | Hari 2 | Hari 3 |
 | :--- | :--- | :--- | :--- |
-| 07.00 | Terkendali | Terkendali | Penuh |
-| 12.00 | Terkendali | Penuh | Terkendali |
-| 16.30 | Penuh & berbau | Penuh & berbau | Penuh & berbau |
+| **07.00** | Terkendali | Terkendali | Penuh |
+| **12.00** | Terkendali | Penuh | Terkendali |
+| **16.30** | Penuh & berbau | Penuh & berbau | Penuh & berbau |
 
-> "Bagas, dari 9 kali pengecekan di titik pengelolaan dekat lapangan basket Saraga selama 3 hari, sampah menumpuk dan berbau menyengat 5 kali—seluruhnya pada pukul 16.30. Saya belum menyimpulkan penyebabnya. Boleh bantu cek 2 titik lain yang sering kamu lewati agar kita punya data pola sebelum bicara ke pengelola?" *(47 kata)*
+**Attention pitch (42 kata):**
 
-Evidence yang dipakai adalah catatan 9 pengecekan di atas dan pengalaman dua pengunjung lain. Saya menyebut ukuran sampel ("9 kali pengecekan di satu titik selama 3 hari") secara eksplisit agar tidak menggeneralisasi ke seluruh kawasan Saraga, serta memisahkan *evidence* (5 dari 9 penuh) dari *inference* tentang penyebabnya (apakah karena volume pengunjung sore atau jadwal angkut).
+> *"Bagas, dari 9 pengecekan di satu titik dekat lapangan basket selama 3 hari, sampahnya penuh dan berbau 5 kali—seluruhnya sore pukul 16.30. Aku belum menyimpulkan penyebabnya. Boleh bantu cek 2 titik lain yang sering kamu lewati sebelum kita bicara ke pengelola?"*
 
-## Response dan state assessment
+**Pemisahan *evidence* vs *inference*:** Pitch menyebut tegas ukuran sampel (*"9 pengecekan di satu titik selama 3 hari"*), memisahkan fakta teramati (*5 kali penuh & berbau di pukul 16.30*) dari dugaan penyebab (*"belum menyimpulkan penyebabnya"*—apakah karena lonjakan pengunjung sore atau jadwal angkut), dan tidak langsung menuntut solusi.
 
-Dalam simulasi *role-play* berdurasi 90 detik, rekan yang memerankan Bagas merespons dengan nada agak ragu: *"Memang sering bau kalau sore di dekat pintu selatan, tapi belum tentu setiap hari di semua titik kan? Di area lapangan tengah biasanya masih aman."*
+## Response, state assessment, dan adaptation
 
-Sinyal lemah yang terdeteksi: Bagas mengakui isu secara lokal (*problem aware*), tetapi meragukan skala masalahnya karena ia punya pengalaman berbeda di area lain. State berpindah dari **problem aware** menjadi **attention dengan reservation**, belum mencapai Interest.
+**Cuplikan simulasi (90 detik):**
 
-Saya segera mengadaptasi tujuan percakapan dari "meyakinkan bahwa masalahnya besar" menjadi "menyepakati validasi pola lintas titik":
+> **Saya:** *(menyampaikan attention pitch 42 kata di atas)*  
+> **Bagas:** *(agak ragu)* "Memang sih, kalau sore dekat lapangan basket sering bau banget. Tapi belum tentu setiap hari di semua titik Saraga kayak gitu kan? Di area tribun tengah yang sering aku lewati biasanya masih aman-aman saja."  
+> **Saya:** *(menahan diri tidak berdebat soal skala masalah)* "Betul, makanya aku nggak mau mengira semua area sama seperti dekat lapangan basket. Boleh sebutkan 2 titik di area tengah atau utara yang sering kamu lewati, supaya kita bandingkan catatannya di jam sore selama beberapa hari ke depan?"  
+> **Bagas:** "Oke, boleh. Aku biasanya lewat dekat tribun timur sama gerbang utara. Nanti kalau sore pas lari kelihatan penuh atau bau, aku kirim catatan jamnya ke kamu."
 
-> "Betul, makanya saya tidak mau menebak untuk semua area. Boleh sebutkan 2 titik di area tengah atau utara yang sering kamu lewati, supaya kita sama-sama catat jamnya selama 7 hari sebelum menyimpulkan polanya?"
+**State assessment sesudah pitch:**
+- **Bukti *Attention* (bukan diam/pasif):** Bagas secara eksplisit mengakui isu tersebut terjadi secara lokal (*"kalau sore dekat lapangan basket sering bau banget"*), sambil memberi koreksi batas cakupan (*area tribun tengah masih aman*).
+- **Perubahan state:** Berpindah dari **problem aware parsial** menjadi **attention dengan reservation**, belum masuk *Interest* karena ia belum menanyakan mekanisme solusi apa pun.
+- **Adaptation objective:** Saya segera menggeser *objective* dari *"membuat Bagas sepakat masalahnya terjadi di seluruh Saraga"* menjadi *"menyepakati pengumpulan data pembanding di 2 titik tambahan (tribun timur dan gerbang utara)"*.
 
-Bagas menyepakati usulan tersebut dan menyebut dua titik pembanding (area tribun timur dan gerbang utara) serta bersedia mengirim catatan singkat bila melihat tempat sampah penuh saat lari sore.
+## Analisis komunikasi
 
-## Evidence, AI, dan refleksi
+| Elemen | Evidence dan analisis |
+| :--- | :--- |
+| **Person & character** | Memilih Bagas berdasarkan *direct experience*, *relevance*, dan relasi setara; menunda pendekatan ke Pak Hendra dan Pak Yanto hingga data lintas titik dan konteks beban kerja lebih utuh. |
+| **Objective & state** | *Objective* dijaga tetap pada Base 1 (*Attention*); *state* dievaluasi jujur sebelum (*problem aware parsial*) dan sesudah (*attention dengan reservation*, bukan diklaim sudah *Interest*). |
+| **Repertoire & language** | Menggunakan formula *Observasi + Batas Klaim + Pertanyaan Verifikasi* dalam 42 kata; bahasa informal-setara dan memisahkan *evidence* (5/9) dari *inference* penyebab. |
+| **Response & adaptation** | Keraguan Bagas soal area lain langsung diterima tanpa pembelaan diri dan mengubah sasaran ajakan ke validasi 2 titik pembanding. |
+| **Agreement/action & relationship** | *Micro-agreement* tercapai (Bagas menyebut 2 titik: tribun timur & gerbang utara, dan bersedia mencatat saat lari sore); relasi setara terjaga tanpa memaksa atau menyalahkan petugas. |
 
-- **Bukti simulasi & catatan:** Tabel 9 pengecekan (3 hari × 3 jam), skrip pitch 44 kata, dan catatan observer saat *role-play* 90 detik.
-- **Penggunaan AI:** AI digunakan untuk memeriksa ketajaman batas kata pitch (≤ 45 kata) serta memastikan tidak ada klaim penyebab yang melampaui data. Data pengamatan, pemilihan target, dan adaptasi saat simulasi sepenuhnya dilakukan oleh saya; tidak ada nama asli atau data pribadi pihak eksternal yang diunggah ke AI.
-- **Feedback & replay:** Rekan pengamat mencatat bahwa pada percobaan pertama saya hampir langsung menyalahkan jadwal pengangkutan sore. Pada *replay*, kalimat itu diganti dengan *"Saya belum menyimpulkan penyebabnya"*, yang membuat Bagas lebih terbuka berdiskusi.
-- **Refleksi & next practice:** Menyebutkan keterbatasan sampel sejak awal justru membangun kredibilitas dan mencegah lawan bicara merasa digurui. *Next practice*: ketika membuka percakapan dengan petugas atau pengelola, saya akan langsung menanyakan pengalaman mereka terlebih dahulu sebelum memaparkan angka pengamatan.
+## Penggunaan AI, feedback, dan replay
 
-## Self-assessment
+- **Penggunaan AI:** AI digunakan sebelum *role-play* untuk memangkas draf *pitch* dari ~65 kata menjadi **42 kata** agar sesuai batas ≤ 45 kata dan menandai apakah ada kalimat yang melampaui data. Saya **menolak** saran pembuka AI yang berbunyi *"Saraga sedang mengalami masalah kebersihan kronis"* karena menggeneralisasi satu titik ke seluruh kawasan. Angka 9 pengecekan dan seluruh dialog simulasi tidak memakai data pribadi pihak nyata.
+- **Feedback yang diterima:** Rekan pengamat (*observer*) mencatat bahwa pada percobaan latihan pertama saya hampir menyelipkan kalimat *"karena sore belum diangkut"* sebelum berhenti, yang berisiko memicu prasangka menyalahkan petugas kebersihan.
+- **Adaptation & replay:** Pada *replay*, kalimat dugaan tersebut dihapus dan diganti dengan pernyataan eksplisit *"Aku belum menyimpulkan penyebabnya"*, sehingga Bagas lebih terbuka mengoreksi cakupan wilayah tanpa bersikap defensif.
+- **Next practice:** Saat membuka *attention pitch* berikutnya kepada petugas lapangan (Pak Yanto, Minggu 7), saya akan langsung menanyakan kendala operasional yang mereka rasakan di lapangan sebelum memaparkan angka temuan saya.
 
-| Dimensi | Skor | Evidence singkat |
-| :--- | :---: | :--- |
-| Person & Character | 4 | Empat stakeholder dipetakan dengan *relevance*, *authority*, dan *power/role* masing-masing; pemilihan Bagas didasari alasan posisi dan kesiapan data |
-| Objective & State | 4 | State target dinilai sebelum dan sesudah pitch (*problem aware* → *attention dengan reservation*), dan objective diadaptasi di tengah ketidakpastian skala masalah |
-| Repertoire, Language & AI | 4 | Pitch 44 kata memisahkan *evidence* dan *inference*, menyebut batas sampel secara eksplisit, serta penggunaan AI dibatasi dengan alasan privasi dan akurasi |
-| Response & Adaptation | 4 | Sinyal keraguan Bagas soal area lain langsung ditangkap untuk mengubah tujuan dari persuasi menjadi validasi data pembanding |
-| Agreement, Action & Relationship | 4 | *Agreement* konkret tercapai (log 7 hari di 2 titik pembanding) tanpa memaksa, dengan perbaikan loop saat *replay* untuk menghindari menyalahkan pihak lain |
+## Self-assessment (Rubrik Universal)
 
-**Total: 20/20 (Lanjut).**
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Empat peran dipetakan dengan *relevance*, *authority*, dan *state*; alasan menunda ke Pak Hendra/Pak Yanto logis secara kuasa dan kecukupan bukti |
+| Objective & State | 4 | *State* sebelum (*problem aware parsial*) dan sesudah (*attention dengan reservation*) dibedakan jujur dari *Interest*, dengan adaptasi tujuan di tengah dialog |
+| Repertoire, Language & AI | 4 | Pitch 42 kata memisahkan *evidence* (5/9 di 1 titik) dari *inference*, disertai *replay* penolakan generalisasi AI |
+| Response & Adaptation | 3 | Menangkap reservasi Bagas soal tribun tengah dengan baik, namun catatan log 7 hari di 2 titik baru sebatas kesepakatan simulasi (belum diuji hasilnya di lapangan) |
+| Agreement, Action & Relationship | 3 | *Micro-agreement* 2 titik pembanding jelas dan menjaga relasi setara; belum merupakan bukti pengumpulan data nyata lintas 7 hari |
+
+**Total: 18/20 (Lanjut).** *(Catatan batas: skenario dan respons merupakan simulasi role-play berbasis teks, bukan pengukuran lapangan aktual).*
+
+::: {.assessor-only}
+### Assessment dosen
+
+**Skor:** — / 20  
+**Evidence yang mendukung:** —  
+**Prioritas perbaikan:** —  
+**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+:::

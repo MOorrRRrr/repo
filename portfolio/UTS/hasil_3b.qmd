@@ -12,53 +12,65 @@ execute:
 categories: [UTS, Sesi-3b]
 ---
 
+::: {.callout-note title="Catatan Pembaruan dan Transkrip"}
+Transkrip sesi awal (`U001–U005` dan `AI001–AI004`, 15 Oktober 2026) dipertahankan apa adanya tanpa mengubah kutipan.
+
+**Sesi Lanjutan (18 Desember 2026):** Ditambahkan transkrip `AI005–AI009` dan `U006–U009` untuk menutup seluruh celah evaluasi pada sesi awal (`uts-3b`): (1) mencabut dan mengoreksi klaim tanpa *baseline* di `U002` (*"memotong hingga 80%"*, *"mengeliminasi order tercecer"*, *"sejak hari pertama"*) dan klaim mutlak di `U004` (*"tanpa risiko data ganda"*), (2) menguji celah fatal `#MANUAL` + Google Sheets ketika koneksi internet atau server WhatsApp bermasalah dan menggantinya dengan *fallback* luring (*offline*) serta protokol rekonsiliasi ID unik, serta (3) mengelola benturan tujuan kecepatan vs akurasi dengan batas transfer yang jelas.
+:::
+
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
 | Nama mahasiswa | Cecilia Maura Ciptami P |
-| NIM | 18225049 |
-| Kelas dan tanggal | K1, 15 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3b; Kasus 3 — Menawarkan Solusi TI dan AI |
-| Nama dan ID target | Fajar (K3-06) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| NIM | `18225049` (data penugasan, bukan verifikasi identitas) |
+| Kelas dan tanggal | K1; Sesi awal: 15 Oktober 2026 (`U001–U005`); Sesi lanjutan: 18 Desember 2026 (`U006–U009`) |
+| Nomor/judul kasus | Sesi 3b (urutan 5 dari 5); Kasus 3 — Menawarkan Solusi TI dan AI |
+| Nama dan ID target | **Fajar (`K3-06`)** |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 (`kasus_3b_18225049.zip`); `PENUGASAN.md` |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Kasus nyata/fiktif | Simulasi kasus konseptual berbasis profil fiktif `K3-06` |
+| Kelengkapan transkrip | Lengkap (`U001–U005`/`AI001–AI004` sesi awal dan `AI005–AI009`/`U006–U009` sesi lanjutan) |
 | Nama laporan menurut paket | `hasil_3b_18225049.qmd` (disimpan sebagai `hasil_3b.qmd`) |
-| Konfirmasi identitas/ringkasan | U005 & AI004 |
+| Konfirmasi identitas/ringkasan | `U005` dan `U009` |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-- **Brief kasus:** Fajar adalah pengelola usaha yang mengalami kendala pertanyaan pelanggan berulang dan rekap pesanan tercecer dengan tenaga terbatas, namun belum yakin perlu solusi TI/AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai untuk mencapai kesepakatan uji coba konkret.
-- **Konteks:** Menghadapi customer pragmatis, berfokus pada efisiensi waktu, dan menolak beban kerja/aplikasi baru yang rumit.
-- **Respons akhir yang diharapkan:** Kesepakatan uji coba integrasi Chatbot WhatsApp AI & Google Sheets yang dilengkapi skema demo 10 menit, checklist harian 1 menit, dan sakelar penanganan darurat `#MANUAL`.
-- **Indikator keberhasilan:** Fajar menyetujui uji coba/demo besok tanpa ragu, yakin akan mitigasi risiko operasional, dan mengapresiasi efisiensi penyampaian solusi.
+- **Brief kasus:** Fajar (`K3-06`) adalah pengelola usaha yang menghadapi pertanyaan berulang dan pesanan tercecer dengan tenaga terbatas, berfokus pada hasil cepat dan menolak aplikasi baru yang rumit.
+- **Pengelolaan benturan tujuan (diperbarui pada `U006–U007`):** Menyeimbangkan keinginan Fajar atas kecepatan proses vs risiko kesalahan pencatatan atau duplikasi pesanan ketika jaringan/WhatsApp terganggu.
+- **Sasaran pilot terukur (menggantikan klaim tanpa *baseline* di `U002`):**
+  1. **Pengukuran *baseline* 3 hari:** mencatat jumlah pesan masuk, rata-rata waktu tanggap manual, dan jumlah pesanan tercecer saat ini sebelum menjanjikan persentase penghematan apa pun.
+  2. **Pilot terbatas 7 hari & aturan henti:** uji alur untuk pesanan standar dulu dengan demo 10 menit, *checklist* 1 menit, serta jeda otomatis jika terjadi ≥ 2 kesalahan catat atau konflik data ganda.
+  3. **Mekanisme *fallback* luring dan rekonsiliasi:** protokol yang tetap berjalan bila internet/server WhatsApp mati total dan mencegah data ganda saat sistem pulih.
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | S: Mampu merumuskan solusi TI/AI yang super ringkas dan kuantitatif. W: Harus cepat tanggap tanpa pembukaan bertele-tele. O: Kebutuhan efisiensi Fajar sangat tinggi. T: Risiko kegagalan sistem saat puncak kesibukan. | U001, U002 | Laporan diri / Sementara |
-| Attitude | Komunikatif, adaptif terhadap irama kerja mitra yang cepat, lugas, dan transparan mengenai risiko. | U001, U002 | Laporan diri / Sementara |
-| Knowledge | Memahami integrasi API WhatsApp-Google Sheets, strategi pemangkasan beban kerja, dan prosedur *fallback*. | U002, U004 | Laporan diri / Sementara |
-| Skill | Mampu menguantifikasi manfaat (80% pemangkasan waktu, demo 10 menit, checklist 1 menit) serta merancang sakelar `#MANUAL`. | U002, U004 | Laporan diri / Sementara |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | - | - |
-| Karakter, peran, kultur/ko-kultur | Konsultan TI/AI yang tanggap, pragmatis, dan memprioritaskan keselamatan operasional bisnis mitra. | U001 | Laporan diri / Sementara |
+| SWOT subjektif | **S:** Ringkas dan berorientasi kepraktisan.<br>**W:** Pada `U002` dan `U004` melontarkan klaim tanpa *baseline* (80%, hari pertama, bebas data ganda) dan meletakkan sakelar `#MANUAL` di jalur WhatsApp yang justru mati saat gangguan.<br>**O:** Uji *baseline* + *fallback* luring.<br>**T:** Gangguan jaringan saat jam sibuk. | `U001–U002`, `U004`, `U006–U007` | Laporan diri; celah dikoreksi pada sesi lanjutan |
+| Attitude | Lugas, menghargai waktu Fajar, lalu terbuka mengoreksi klaim sendiri saat diuji (`U006`). | `U002`, `U006` | Laporan diri |
+| Knowledge | Memahami arsitektur integrasi umum, lalu memperbaiki celah kegagalan jaringan & rekonsiliasi ID pesanan pada `U007`. | `U002`, `U007` | Diperagakan pada sesi lanjutan |
+| Skill | Mampu menyampaikan poin ringkas dan merancang alur *fallback* luring serta pencocokan duplikat. | `U004`, `U007` | Simulasi teks; sistem nyata belum dibangun |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | — | Tidak ada data |
+| Karakter, peran, kultur/ko-kultur | Konsultan teknologi yang menjaga ritme pragmatis mitra tanpa mengorbankan akurasi data. | `U001`, `U006` | Laporan diri |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Mencapai kesepakatan uji coba/demo konkret | A: Penghilangan beban baru; K: Integrasi WA-Sheet; S: Prosedur `#MANUAL` | Komunikasi lugas & penyajian kuantifikasi efisiensi | Fajar menyepakati jadwal demo besok |
-| Attention | Fajar menuntut penjelasan cepat tanpa basa-basi | A: Menunjukkan nilai efisiensi dalam 1 paragraf | Pernyataan solusi 80% hemat waktu & 0 aplikasi baru | Fajar tertarik dan meminta mitigasi risiko |
-| Interest | Berminat jika tidak ada aplikasi rumit baru | K: Integrasi langsung ke Google Sheet yang biasa dipakai | Penjelasan integrasi otomatis ke spreadsheet | Fajar menanyakan prosedur penanganan darurat |
-| Desire | Membutuhkan jaminan toko aman saat jam sibuk | S: Merancang demo 10 min, checklist 1 min & `#MANUAL` | Penyampaian protokol *fallback* praktis | Fajar menyatakan mantap dan setuju uji coba |
-| Action | Menjalankan demo dan simulasi darurat besok | A/K/S terintegrasi | Eksekusi demo 10 menit & penyerahan checklist | Uji coba berjalan lancar di toko Fajar |
+| Target | Menyepakati demo & uji coba berbaseline tanpa klaim mutlak | **A:** Kepraktisan berimbang akurasi; **K:** Risiko gangguan & *baseline*; **S:** *Fallback* luring + rekonsiliasi | Penyampaian ringkas jujur + demo 10 menit + cek 1 menit | Fajar menyepakati *baseline* 3 hari & uji terukur |
+| Attention | Fajar minta manfaat langsung tanpa basa-basi (`AI001`) | Menunjukkan mekanisme inti tanpa angka fiktif | Ringkas 1 paragraf + koreksi klaim berbasis *baseline* (`U006`) | Fajar tetap tertarik tanpa merasa dibohongi angka |
+| Interest | Menolak aplikasi baru dan cemas salah catat saat ramai (`AI002`) | Integrasi ke spreadsheet yang sudah ada + batas lingkup | Pemisahan order standar vs khusus + *stop rule* (`U006`) | Fajar menanyakan keandalan saat gangguan |
+| Desire | Menguji skenario internet/WhatsApp mati dan risiko data ganda (`AI003`, `AI006`) | Memahami kenapa `#MANUAL` gagal saat WA mati & alur rekonsiliasi | Sakelar lokal di panel + log luring (CSV/kertas) + kode `WA4-JJMM` (`U007`) | Fajar melihat cara kerja rekonsiliasi bebas tebakan |
+| Action | Menjalankan *baseline* 3 hari + demo 10 menit (termasuk simulasi mati jaringan) | Uji nyata alur mati–pulih dalam 10 menit | Demo 2 tahap + *checklist* 1 halaman | Jadwal *baseline* dan demo disepakati |
 
 # C) Skrip Percakapan
+
+**Transkrip aktual dan sesi lanjutan.** Giliran `U001–U005` / `AI001–AI004` (15 Oktober 2026) dipertahankan persis tanpa mengubah kutipan. Giliran `AI005–AI009` / `U006–U009` (18 Desember 2026) adalah sesi lanjutan menggunakan `kasus_3b_18225049.zip` (Fajar `K3-06`).
+
+## Sesi Awal (15 Oktober 2026)
 
 ### U001 | Tahap: Identifikasi & Rencana Awal
 **Mahasiswa:**  
@@ -137,65 +149,141 @@ Untuk melengkapi evaluasi Sesi 3b ini, silakan sampaikan refleksi akhirmu mengen
 3. Sikap menghargai waktunya yang terbatas, langsung beradaptasi dengan permintaannya tanpa defensif, serta transparansi dalam menyiapkan penanganan darurat. Kalimat Fajar berubah dari nada menuntut di awal menjadi antusias dan lugas mengonfirmasi tindakan ("Mantap! ... Saya setuju, besok kita jalan").  
 4. Klien tipe praktis/lapangan membutuhkan kepastian jaminan operasional dan kesederhanaan eksekusi, bukan penjelasan kecanggihan fitur. Menyusun skenario simulasi 10 menit untuk besok (5 menit tes balasan otomatis + 5 menit tes ketahanan saat perintah #MANUAL diketik) dan menyiapkan draf checklist 1 halaman untuk timnya.
 
+---
+
+## Sesi Lanjutan (18 Desember 2026 — Paket `kasus_3b_18225049.zip`, Fajar `K3-06`)
+
+### AI005 | Tahap: Koreksi Klaim Tanpa Baseline & Pengelolaan Benturan Tujuan
+**AI (Fasilitator):**  
+Mari periksa tiga celah kritis dari sesi awal (`U001–U005`) bersama profil resmi **Fajar (`K3-06`)**:
+1. Di `U002`, Anda menjanjikan **"memotong hingga 80% waktu penanganan chat"**, **"mengeliminasi risiko order tercecer"**, dan **"langsung terasa sejak hari pertama"**—padahal Anda belum pernah mengukur data *baseline* toko Fajar. Di `U004`, Anda juga menjamin **"tanpa risiko data ganda"** tanpa menjelaskan mekanisme rekonsiliasinya.
+2. Ada benturan tujuan antara keinginan Fajar atas hasil instan vs kebutuhan akurasi data saat ramai.
+
+Susun pesan ringkas kepada Fajar untuk **mengoreksi klaim tanpa *baseline*** tersebut dan menyepakati cara mengukur manfaat secara jujur sebelum uji coba.
+
+### U006 | Tahap: Koreksi Klaim & Penetapan Baseline Terukur ke Fajar (`K3-06`)
+**Mahasiswa:**  
+"Pak Fajar, saya ingin meralat angka yang saya sebut tadi supaya tidak jadi janji kosong di lapangan: saya **belum bisa memastikan penghematan 80%, nol pesanan tercecer, atau hasil langsung di hari pertama**, karena kita belum punya catatan pembanding (*baseline*) dari toko Bapak sendiri. Di hari-hari pertama pun masih mungkin ada penyesuaian atau risiko data ganda jika tidak dicek.
+
+Biar tetap ringkas dan menjaga kecepatan sekaligus akurasi order toko Bapak:
+1. **Cek *baseline* 3 hari dulu:** kita catat saja rata-rata jumlah chat per jam ramai dan berapa order yang tercecer selama 3 hari kondisi normal sekarang (cukup isi 2 angka di akhir hari, butuh < 2 menit).
+2. **Pilot terbatas 7 hari:** kita jalankan dulu khusus untuk format pesanan standar. Kalau dalam 2 hari pertama ada ≥ 2 salah catat order atau malah memperlambat admin, uji coba langsung dihentikan (*stop rule*).
+Dengan begitu, angka penghematan nanti berasal dari data toko Bapak sendiri, bukan perkiraan saya. Sepakat kita ambil *baseline* 3 hari sebelum pasang sistemnya?"
+
+### AI006 | Tahap: Tantangan Teknis Nyata atas Celah `#MANUAL` & Google Sheets (`U004`)
+**AI (Pemeran Fajar `K3-06` & Fasilitator):**  
+**Fajar (`K3-06`):** *"Bagus kamu ralat di awal daripada nanti pas jalan ternyata meleset jauh. Cek 2 angka selama 3 hari buat pembanding itu masuk akal, cuma 2 menit."*
+
+**Tantangan Kritis pada Celah `U004` (Gangguan Koneksi / Server WhatsApp Down):**  
+Sekarang Fajar mengejar celah teknis dari jawaban `U004` Anda:  
+**Fajar (`K3-06`):** *"Sebentar, tadi kamu bilang kalau ada gangguan koneksi atau server WhatsApp down, admin tinggal ketik `#MANUAL` untuk mematikan bot dan beralih ke tab darurat di Google Sheets. Tapi kalau **internet toko atau server WhatsApp-nya yang mati**, perintah `#MANUAL` di chat pasti nggak kebaca bot, dan Google Sheets juga nggak bisa dibuka atau nggak tersimpan! Terus kalau pas internet nyala lagi pesan yang ketunda masuk barengan sama catatan manual kami, gimana caranya supaya order nggak double tanpa bikin admin pusing?"*
+
+### U007 | Tahap: Perbaikan Fallback Luring (*Offline*) & Protokol Rekonsiliasi Data Ganda
+**Mahasiswa:**  
+"Koreksi Bapak tepat sekali—ketik `#MANUAL` di chat dan buka Google Sheets memang **gagal total** kalau yang bermasalah itu jaringan internet atau server WhatsApp. Jadi prosedur daruratnya harus bisa jalan tanpa internet (*offline*):
+
+1. **Saat internet toko/WhatsApp mati (tidak bisa kirim `#MANUAL`):**
+   - **Mematikan bot tidak lewat chat:** sakelar jeda diletakkan di tombol *pause* lokal (atau langsung alihkan toko ke akun WhatsApp Business biasa / *fallback* luring jika server WA sendiri yang down).
+   - **Pencatatan darurat luring:** admin langsung beralih ke **template spreadsheet lokal di laptop (Excel/CSV offline)** atau **buku catatan darurat 3 kolom** (`Kode Order`, `Item`, `Status Bayar`).
+
+2. **Protokol mencegah data ganda saat koneksi/server pulih:**
+   - Setiap pesanan dicatat dengan **ID Unik sederhana = 4 digit akhir nomor HP pelanggan + jam pesan** (contoh: `4821-1635`) dan diberi tanda `[DARURAT]` di kolom sumber.
+   - Saat koneksi pulih, sistem bot **tetap dalam status jeda (*paused*)** selama 10 menit sampai admin menyalin baris `[DARURAT]` ke spreadsheet utama dan mengecek duplikasi berdasarkan 4 digit akhir nomor HP + tanggal yang sama (memakai fitur *highlight duplicate* otomatis di kolom ID Unik), baru setelah bersih bot diaktifkan kembali.
+
+Untuk demo 10 menit besok: 5 menit kita tes alur normal, dan 5 menit lagi kita **simulasikan Wi-Fi dimatikan** untuk mengecek apakah pencatatan luring plus cek duplikasi ID `4digit-jam` benar-benar gampang dijalankan admin. Gimana, alur ini sudah menutup celah tadi?"
+
+### AI007 | Tahap: Respons Fajar (`K3-06`) atas Perbaikan Fallback
+**AI (Pemeran Fajar `K3-06`):**  
+**Fajar (`K3-06`):** *"Nah, ini baru masuk akal! Tombol jeda nggak tergantung chat WA, ada cadangan file lokal offline, dan pakai kode 4 digit nomor + jam buat nyaring double sebelum bot nyala lagi. Simulasi cabut Wi-Fi 5 menit pas demo besok itu yang paling penting buat buktiin ke admin saya. Oke, kita mulai catat baseline 3 hari mulai hari ini."*
+
+### AI008 | Tahap: Refleksi Akhir — Koreksi Klaim Mutlak & Transfer Berbatas
+**AI (Fasilitator):**  
+Untuk menutup Tahap F sesi lanjutan:
+1. Jelaskan mengapa Anda harus mencabut klaim di `U002`/`U004` dan pelajaran apa yang Anda ambil terkait benturan kecepatan vs akurasi.
+2. Jelaskan **batas transfer** dari pendekatan pragmatis-ringkas ala Fajar (`K3-06`)—kapan gaya ini berhasil dan kapan gaya ini justru gagal jika diterapkan pada mitra atau situasi lain.
+3. Konfirmasi ringkasan sesi.
+
+### U008 | Tahap: Koreksi Klaim, Transfer Berbatas, & Konfirmasi Awal
+**Mahasiswa:**  
+1. **Mengoreksi klaim mutlak:** Pada sesi awal, keinginan mengimbangi ritme cepat Fajar membuat saya terjebak melebihkan angka ("80%", "mengeliminasi order tercecer", "bebas data ganda"). Padahal bagi pelaksana lapangan seperti Fajar (`K3-06`), janji yang terbukti meleset di hari pertama jauh lebih merusak kepercayaan daripada mengakui sejak awal bahwa kita butuh *baseline* 3 hari dan prosedur pemulihan luring. Kecepatan penyampaian pesan harus tetap ringkas, tetapi **kejujuran mekanisme risiko dan rekonsiliasi tidak boleh dipangkas**.
+2. **Transfer berbatas:**
+   - **Cocok ditransfer ke:** mitra operasional/UMKM yang sibuk saat jam puncak atau staf teknis yang butuh langkah ringkas berdurasi jelas (*demo 10 menit, cek 1 menit, skenario mati jaringan*).
+   - **TIDAK cocok atau harus disesuaikan bila:** (a) ditransfer ke pemilik usaha yang sangat menjaga sentuhan personal relasional seperti Elsa (`K3-05`), karena langsung membuka dengan angka efisiensi tanpa menyapa kekhawatiran relasional terasa dingin; (b) volume transaksi atau kesalahan manual sudah sangat kecil sehingga biaya menyusun otomasi dan rekonsiliasi justru lebih besar daripada manfaatnya (lebih baik langsung memakai *quick reply* bawaan WhatsApp dan spreadsheet tunggal biasa); atau (c) transaksi mengandung data finansial sensitif yang menuntut audit ketat, di mana pencatatan darurat tidak boleh mengandalkan kode sederhana tanpa verifikasi bukti bayar resmi.
+
+### AI009 | Tahap: Konfirmasi Akhir
+**AI (Fasilitator):**  
+Silakan konfirmasi apakah seluruh data identitas, transkrip sesi awal dan lanjutan, serta koreksi refleksi sudah sesuai.
+
+### U009 | Tahap: Konfirmasi Akhir
+**Mahasiswa:**  
+Saya konfirmasi seluruh data (`Cecilia Maura Ciptami P`, NIM `18225049`, kelas `K1`, target `Fajar K3-06`), transkrip `U001–U005` dan `U006–U008`, pencabutan klaim tanpa *baseline*, serta protokol *fallback* luring sudah sesuai.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan menawarkan solusi TI/AI dan memperoleh komitmen uji coba/demo konkret tercapai 100%. Fajar sangat yakin dan siap mengeksekusi demo 10 menit beserta penggunaan kode `#MANUAL`.
+**Status pencapaian tujuan:** **Tercapai secara simulasi dengan batas kejujuran klaim dan mitigasi teknis terperinci.** Klaim tanpa *baseline* pada `U002` dan jaminan bebas data ganda pada `U004` telah dicabut (`U006`), diganti dengan pengukuran *baseline* 3 hari, *stop rule* 2 kesalahan, *fallback* luring saat internet/WhatsApp mati, serta protokol rekonsiliasi ID unik `4digit-jam` sebelum bot dinyalakan ulang (`U007`). Sistem nyata dan demo simulasi cabut Wi-Fi belum dilaksanakan di dunia nyata.
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal (`U001–U004`) | Akhir (`U006–U008`) | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | S: Eksekusi cepat & adaptif<br>W: Tercecer saat ramai<br>O: Integrasi WA-Sheet 80% hemat waktu<br>T: Risiko sistem down saat ramai | S: Efisien & terlindungi sistem darurat<br>W: Terbantu lewat checklist 1 min<br>O: Rekap otomatis tanpa beban baru<br>T: Terkendali via instruksi `#MANUAL` | U001 → U005 | Simulasi percakapan solusi bisnis |
-| Attitude | Menuntut ringkas, cemas akan risiko gangguan operasional toko | Mantap, suportif, antusias, dan menyepakati uji coba/demo besok | U001 → U005 | Laporan simulasi |
-| Knowledge | Belum tahu skenario mitigasi risiko saat otomatisasi error | Paham alur isolasi masalah teknis via sakelar `#MANUAL` | U002 → U005 | Laporan simulasi |
-| Skill | Belum memiliki SOP penanganan darurat saat server down | Siap mengeksekusi checklist 1 menit & perintah `#MANUAL` | U004 → U005 | Demonstrasi simulasi |
+| Kesimpulan SWOT | **W:** Mengklaim 80%/hari pertama tanpa *baseline*; menaruh `#MANUAL` & Google Sheet di jalur yang mati saat gangguan jaringan. | **S:** Ringkas, menghargai waktu, jujur memperbaiki celah.<br>**W:** Risiko *fallback* bergantung jaringan diganti log lokal luring.<br>**T:** Risiko data ganda dikendalikan kode `4digit-jam` & status jeda bot 10 menit. | `U002`, `U004`, `U006–U007` | Simulasi teks dengan `K3-06` |
+| Attitude | Pragmatis namun berisiko kecewa jika klaim meleset (`AI001`, `AI005`). | Menghargai kejujuran ralat *baseline* dan siap menguji skenario luring (`AI006–AI007`). | `AI001`, `AI006–AI007` | Respons tokoh simulasi fiktif |
+| Knowledge | Belum memperhitungkan kegagalan perintah chat saat WhatsApp/internet mati serta rekonsiliasi pasca-pulih. | Memahami perlunya *baseline* 3 hari, batas ketergantungan jaringan, dan filter duplikasi ID unik (`U006–U007`). | `U006–U007`, `AI007` | Demonstrasi tertulis dalam simulasi |
+| Skill | Pada `U004` baru menyebut `#MANUAL` dan tab Google Sheet. | Pada `U007` merancang tombol jeda non-chat, template Excel/kertas luring, ID `4digit-jam`, dan rencana demo cabut Wi-Fi 5 menit. | `U004`, `U007` | Simulasi teks; sistem & demo nyata belum dijalankan |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Status Awal: Menuntut hasil cepat & tanpa beban baru | "Pak Fajar, solusi terpraktisnya adalah integrasi Chatbot WA AI dengan Google Sheets..." | Fajar menyukai penjelasan ringkas dan menanyakan demo/checklist (*AI002*) | A membaik (bebas gesekan), K membaik (paham efisiensi) | Menyampaikan kuantifikasi manfaat tanpa aplikasi baru |
-| U004 | Status Uji Ulang: Menuntut jaminan saat server down | "demo 10 menit... checklist 1 menit... ketik kode #MANUAL..." | Fajar antusias: "Mantap! ... Saya setuju, besok kita jalan" (*AI004*) | S terkonfirmasi melalui protokol sakelar `#MANUAL` | Menyediakan sakelar darurat satu kata yang sangat praktis |
+| `U002 → AI002` | Fajar minta efisiensi ringkas (`AI001`) | Menyampaikan ringkas 1 paragraf, tetapi mengklaim *"80%"*, *"mengeliminasi tercecer"*, *"hari pertama"* (`U002`) | Fajar menyukai gaya ringkas dan menanyakan demo/fallback (`AI002`) | *Attitude* terbuka; ketepatan batas klaim lemah | Klaim dicabut & diganti *baseline* 3 hari pada `U006` |
+| `U006 → AI006` | Perlu mengoreksi janji tanpa *baseline* & menyeimbangkan kecepatan vs akurasi | Meralat klaim 80%/hari pertama/bebas ganda, menawarkan *baseline* 3 hari (<2 menit/hari) + *stop rule* (`U006`) | Fajar mengapresiasi koreksi jujur (*"Bagus kamu ralat di awal"*) dan menyetujui *baseline* (`AI006`) | *Attitude & Knowledge*: kepercayaan dibangun dari akurasi klaim | Mempertahankan ritme ringkas tanpa mengorbankan kejujuran |
+| `U007 → AI007` | Fajar menantang celah `U004`: `#MANUAL` & Google Sheet mati saat internet/WA down, plus risiko order double (`AI006`) | Mengganti ke sakelar lokal/WA Business biasa + Excel/kertas luring + ID `4digit-jam` + jeda bot 10 menit saat pulih + tes cabut Wi-Fi (`U007`) | Fajar langsung menyetujui karena celah luring dan duplikasi terjawab konkret (`AI007`) | *Skill* simulasi tervalidasi pada aspek *fallback* luring | Menambahkan simulasi mati jaringan ke agenda demo 10 menit |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | Menghargai waktu Fajar dengan memberikan penjelasan 1 paragraf langsung ke poin | Fajar langsung memberikan apresiasi atas gaya komunikasi yang ringkas | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Membangun kepemimpinan komunikasi yang adaptif dengan ESTP |
-| U004 | Menawarkan kode `#MANUAL` untuk menjamin operasional toko tidak terganggu | Fajar sangat antusias dan langsung menyetujui jadwal demo besok | Rasa Aman: Sangat Tinggi<br>Kepercayaan: Sangat Tinggi<br>Keterbukaan: Sangat Tinggi | Menghilangkan kecemasan risiko operasional secara mutlak |
+| `U006` | Menghargai waktu Fajar (tetap ringkas <2 menit untuk *baseline*) sekaligus berani meralat janji berlebihan (`U006`) | Fajar menyambut baik kejujuran ralat (*"daripada nanti pas jalan meleset jauh"*) (`AI006`) | Kepercayaan & keterbukaan: Tinggi | Kepedulian ke profil pragmatis tampak lewat efisiensi berimbang akurasi |
+| `U007` | Langsung mengakui ketepatan koreksi Fajar tanpa defensif dan menjawab celah jaringan mati (`U007`) | Fajar menyatakan *"ini baru masuk akal"* dan sepakat mulai catat *baseline* (`AI007`) | Rasa aman operasional: Tinggi | Menggeser percakapan dari pembelaan fitur menjadi mitigasi risiko nyata; simulasi teks |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus sejenis:** Ketakutan akan kegagalan teknis/server down saat puncak kesibukan toko.
-- **Respons awal vs uji ulang:** Pada respons awal, mahasiswa menawarkan kuantifikasi efisiensi 80%; pada uji ulang, mahasiswa menyediakan alur pemulihan instan lewat sakelar `#MANUAL`, demo 10 menit, dan checklist 1 menit.
-- **Indikator perbaikan:** Kesepakatan serta-merta tanpa keraguan untuk melakukan demo besok.
-- **Transfer dan keterbatasan:** Sangat efisien untuk klien berkarakter praktis/lapangan (ESTP); batas bukti berbasis simulasi teks.
+| Unsur | Bukti/uraian |
+|---|---|
+| Tantangan lanjutan | Gangguan internet toko / server WhatsApp down total membuat perintah chat `#MANUAL` dan tab Google Sheets cloud tidak bisa diakses, disertai risiko data ganda saat pesan tertunda masuk bersamaan dengan catatan manual (`AI006`). |
+| Respons awal (`U004`) vs uji ulang (`U007`) | **Awal (`U004`):** ketik `#MANUAL` di chat WA + tab Google Sheets + klaim bebas data ganda tanpa mekanisme.<br>**Uji ulang (`U007`):** tombol jeda non-chat + template Excel/kertas luring + ID unik `4digit-jam` `[DARURAT]` + bot tetap dijeda 10 menit saat pulih untuk *highlight duplicate* + tes cabut Wi-Fi 5 menit saat demo. |
+| Indikator perbaikan | Admin dapat mencatat order saat Wi-Fi dimatikan dan menyaring duplikasi lewat ID `4digit-jam` pada demo besok (`U007–AI007`). |
+| Transfer dan keterbatasan | Cocok untuk operator pragmatis berkecepatan tinggi; **batas transfer (`U008`):** tidak cocok langsung ke klien relasional seperti `K3-05`, tidak layak jika volume chat sangat rendah, dan butuh verifikasi bayar resmi pada transaksi berisiko finansial tinggi. |
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | **U001 & U005:** *"bertanya kepada Fajar secara rinci bagaimana biasanya ia dan tim melakukan interaksi dengan customer..."* | Mencapai kesepakatan uji coba dengan gaya ringkas dan tepat sasaran untuk target pragmatis. |
-| Persepsi dan validasi profil/status | 4 | **U003:** *"Fajar tidak skeptis pada AI, tetapi risk-averse terhadap gangguan operasional."* | Mengoreksi dugaan awal dan mengenali profil pelaksana praktis (`ESTP`) secara akurat. |
-| Pemilihan dan urutan repertoar | 4 | **U002:** *"integrasi Chatbot WhatsApp AI dengan Google Sheets... memotong hingga 80% waktu penanganan chat... tanpa perlu aplikasi baru..."* | Urutan penyampaian super ringkas, kuantitatif, dan meminimalkan gesekan operasional. |
-| Eksekusi jelas, peduli dan konsisten | 4 | **U004:** *"demo 10 menit... checklist harian 1 menit... cukup mengetik kode #MANUAL untuk mematikan bot seketika..."* | Pesan sangat lugas, berfokus pada jaminan keamanan operasional toko, dan menghargai waktu Fajar. |
-| Evaluasi dan adaptasi | 4 | **U004 & U005:** *"beralih ke rekap manual pada tab darurat di Google Sheet yang sama... tanpa risiko data ganda..."* | Beradaptasi instan mengikuti tuntutan kepraktisan serta mitigasi gangguan jaringan yang diminta Fajar. |
-| Refleksi dan lesson learned | 4 | **U005:** *"Klien tipe praktis/lapangan membutuhkan kepastian jaminan operasional dan kesederhanaan eksekusi..."* | Refleksi komprehensif mengenai strategi komunikasi kontekstual dan tindak lanjut demo 10 menit. |
+Evaluasi berikut adalah **penilaian diri mahasiswa setelah sesi lanjutan**, dipisahkan dari nilai resmi dosen sebelumnya (`3, 4, 3, 2, 2, 3 = 70,83/100`). Penetapan akhir tetap berada pada dosen.
 
-*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
+|---|:---:|---|---|
+| Tujuan dan konteks | 4 | **U006:** keseimbangan kecepatan vs akurasi lewat *baseline* 3 hari (<2 menit/hari), pilot order standar, dan *stop rule* 2 salah catat. | Benturan tujuan antara hasil cepat dan akurasi operasional dikelola terukur. |
+| Persepsi dan validasi profil/status | 4 | **U003, U006:** membaca profil pragmatis (`ESTP` fiktif) tanpa mengabaikan kebutuhan proteksi risiko saat ramai. | Validasi tepat sejak awal hingga menguji ulang kendala teknis `AI006`. |
+| Pemilihan dan urutan repertoar | 4 | **U006–U007:** meralat klaim terlebih dahulu → ukur *baseline* → ganti `#MANUAL` ke alur *fallback* luring + rekonsiliasi ID unik. | Alternatif saat gangguan jaringan diperiksa tuntas sebelum demo disepakati. |
+| Eksekusi jelas, peduli dan konsisten | 3 | **U006–U007:** ralat jujur, tetap ringkas, dan tidak defensif; skor 3 karena sesi awal (`U002`, `U004`) memuat klaim berlebihan tanpa *baseline* yang baru dicabut di sesi lanjutan dan demo nyata belum berjalan. | Menunjukkan perbaikan konsistensi batas klaim pada sesi lanjutan. |
+| Evaluasi dan adaptasi | 4 | **U007–AI007:** mengakui kegagalan `#MANUAL`/Google Sheet saat internet mati dan merancang log luring + `4digit-jam` + jeda bot 10 menit saat pulih. | Menutup celah teknis dan pencegahan data ganda dengan solusi yang dapat diuji. |
+| Refleksi dan lesson learned | 4 | **U008:** mengoreksi klaim mutlak 80%/hari pertama serta merumuskan 3 batas transfer spesifik (*profil relasional `K3-05`, volume kecil, audit finansial*). | Refleksi jujur atas kesalahan klaim dan batas penerapan yang terperinci. |
+
+*Catatan penilaian:* Usulan evaluasi diri = 23 / 24 × 100 = **95,83** (bukan nilai resmi; menunggu moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya dikira Fajar lambat mengoperasikan teknologi (`U001`); ternyata Fajar sangat progresif tetapi sangat peduli pada proteksi risiko toko saat jam sibuk (`U003`).
-- **Stimulus efektif/tidak efektif:** Penyampaian super ringkas (1 paragraf), kuantifikasi waktu, dan sakelar `#MANUAL` sangat efektif; uraian teoretis atau jargon rumit tidak efektif (`U005`).
-- **Perubahan ASK diri:** Belajar menyesuaikan ritme bicara secara ringkas dengan lawan bicara yang pragmatis tanpa mengorbankan mitigasi risiko.
-- **Pelajaran utama:** Berikan jaminan keselamatan operasional dan kesederhanaan tindakan bila berhadapan dengan pelaksana lapangan.
+- **Dugaan dan klaim yang dikoreksi:** Mencabut klaim *"memotong hingga 80%"*, *"mengeliminasi order tercecer"*, *"sejak hari pertama"* (`U002`), dan jaminan *"tanpa risiko data ganda"* (`U004`), serta mengoreksi kesalahan rancangan meletakkan sakelar `#MANUAL` dan tab cadangan pada jaringan yang justru mati saat gangguan.
+- **Stimulus efektif dan tidak efektif:** Penyampaian ringkas yang jujur mengakui perlunya *baseline* 3 hari dan menyertakan skenario uji luring 5 menit efektif membangun kepercayaan Fajar; sebaliknya, angka efisiensi spekulatif tidak efektif dan rapuh terhadap pemeriksaan.
+- **Pertumbuhan ASK/SWOT diri:** *Knowledge* bertambah dalam memahami *single point of failure* pada *fallback* berbasis internet dan pentingnya *deduplication key*; *Skill* lebih teliti merancang *checklist* darurat dan rekonsiliasi data.
+- **Pelajaran utama:** Kepada mitra yang mengejar kecepatan, cara terbaik menghormati waktunya adalah memberi rancangan yang sederhana **dan** jujur menguji titik terlemahnya sebelum dipakai di jam sibuk.
 
 ## Tindak lanjut dan batas bukti
 
-1. **Langkah konkret:** Menyiapkan skenario demo 10 menit (5 menit tes balasan otomatis + 5 menit tes perintah `#MANUAL`) dan draf *checklist* 1 halaman (`U005`).
-2. **Waktu & Dukungan:** Pelaksanaan demo besok pagi bersama tim Fajar.
-3. **Indikator:** Perintah `#MANUAL` berhasil mematikan bot secara instan tanpa data ganda di Google Sheets.
-4. **Batas bukti & konfirmasi:** Simulasi berbasis teks dengan tokoh fiktif Fajar (`K3-06`); konfirmasi tercatat pada `U005` (15 Oktober 2026).
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator keberhasilan | Status |
+|---|---|---|---|---|---|
+| Pencatatan *baseline* 3 hari (jumlah chat jam ramai & order tercecer) | Fajar (`K3-06`, simulasi) | Hari 1–3 sebelum setup | Form 2 angka (<2 menit/hari) | Terkumpul 3 hari data pembanding sebelum pilot dimulai | Disepakati dalam simulasi (`AI007`) |
+| Demo 10 menit (5 menit alur normal + 5 menit simulasi Wi-Fi mati & cek duplikasi `4digit-jam`) | Cecilia & Fajar | Setelah *baseline* 3 hari | Template Excel/kertas luring & *checklist* 1 halaman | Admin mampu mencatat luring dan menyaring duplikasi sebelum bot dinyalakan ulang | Rencana dalam simulasi |
+
+**Batas bukti & konfirmasi:** Transkrip merekam simulasi teks dengan tokoh fiktif Fajar (`K3-06`); integrasi bot WhatsApp, demo cabut Wi-Fi, dan pengumpulan *baseline* nyata belum dijalankan di dunia nyata. Konfirmasi tercatat pada `U005` (15 Oktober 2026) dan `U009` (18 Desember 2026).
 
 {{< include "../../includes/uts-penilaian.md" >}}

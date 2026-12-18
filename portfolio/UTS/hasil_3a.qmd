@@ -12,53 +12,62 @@ execute:
 categories: [UTS, Sesi-3a]
 ---
 
+::: {.callout-note title="Catatan Pembaruan dan Transkrip"}
+Transkrip sesi awal (`U001–U005` dan `AI001–AI004`, 14 Oktober 2026) dipertahankan apa adanya tanpa mengubah kutipan.
+
+**Sesi Lanjutan (18 Desember 2026):** Ditambahkan transkrip `AI005–AI009` dan `U006–U009` untuk menutup celah penilaian pada sesi awal (`uts-3a`): (1) mencabut dan mengoreksi klaim berlebihan di `U002` (*"tidak akan terasa kaku/asing"*) dan `U005` (*"tercapai dengan sempurna"*), (2) merumuskan sasaran pilot yang terukur beserta diagnosis ketidakpastian operasional, (3) menguji adaptasi lanjut ketika notifikasi eskalasi terlewat pada jam sibuk oleh staf, dan (4) menjelaskan transfer lintas tipe pelanggan beserta penyesuaian khususnya.
+:::
+
 # A) Identitas
 
 | Elemen | Keterangan |
 |---|---|
 | Nama mahasiswa | Cecilia Maura Ciptami P |
-| NIM | 18225049 |
-| Kelas dan tanggal | K1, 14 Oktober 2026 |
-| Nomor/judul kasus | Sesi 3a; Kasus 3 — Menawarkan Solusi TI dan AI |
-| Nama dan ID target | Elsa (K3-05) |
-| Versi bank/aturan penugasan | Bank 2.0; paket 2.0; penugasan dalam PENUGASAN.md |
+| NIM | `18225049` (data penugasan, bukan verifikasi identitas) |
+| Kelas dan tanggal | K1; Sesi awal: 14 Oktober 2026 (`U001–U005`); Sesi lanjutan: 18 Desember 2026 (`U006–U009`) |
+| Nomor/judul kasus | Sesi 3a (urutan 4 dari 5); Kasus 3 — Menawarkan Solusi TI dan AI |
+| Nama dan ID target | **Elsa (`K3-05`)** |
+| Versi bank/aturan penugasan | Bank 2.0; paket individual 2.0 (`kasus_3a_18225049.zip`); `PENUGASAN.md` |
 | Modalitas | Teks |
-| Kasus nyata/fiktif | Simulasi Kasus Konseptual |
-| Kelengkapan transkrip | Lengkap (U001–U005 & AI001–AI004) |
+| Kasus nyata/fiktif | Simulasi kasus konseptual berbasis profil fiktif `K3-05` |
+| Kelengkapan transkrip | Lengkap (`U001–U005`/`AI001–AI004` sesi awal dan `AI005–AI009`/`U006–U009` sesi lanjutan) |
 | Nama laporan menurut paket | `hasil_3a_18225049.qmd` (disimpan sebagai `hasil_3a.qmd`) |
-| Konfirmasi identitas/ringkasan | U005 & AI004 |
+| Konfirmasi identitas/ringkasan | `U005` dan `U009` |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-- **Brief kasus:** Elsa adalah pengelola usaha yang menghadapi kendala penanganan pertanyaan pelanggan berulang serta pesanan tercecer akibat keterbatasan tenaga, namun belum yakin perlu solusi TI/AI. Mahasiswa bertugas menggali kebutuhan dan menawarkan solusi TI/AI yang sesuai untuk mencapai kesepakatan uji coba konkret.
-- **Konteks:** Menghadapi customer yang mengutamakan kualitas relasi dan takut layanan kehilangan sentuhan personal akibat otomatisasi.
-- **Respons akhir yang diharapkan:** Kesepakatan uji coba sistem otomatisasi berbasis AI yang disertai penyesuaian gaya bahasa, saluran eskalasi manusia (*human fallback*), serta skema pelatihan staf.
-- **Indikator keberhasilan:** Elsa merasa tenang, memahami mekanisme eskalasi ke manusia, dan menyetujui uji coba sistem otomatisasi disertai skema pelatihan dan penanganan darurat.
+- **Brief kasus:** Elsa (`K3-05`) adalah pengelola usaha yang menghadapi pertanyaan pelanggan berulang dan pesanan tercecer akibat tenaga terbatas, namun belum yakin perlu solusi TI/AI dan khawatir layanan kehilangan sentuhan personal.
+- **Sasaran pilot terukur (diperbaiki pada `U006`):** Menyepakati **uji coba terbatas 7 hari (mode pendampingan paralel, bukan pengganti penuh)** hanya untuk **3 kategori pertanyaan berulang** (jam buka, daftar produk/harga, format pesan), disertai **aturan henti (*stop rule*)**, pemeriksaan manual harian akurasi balasan, dan batas waktu tanggap eskalasi staf maksimal 15 menit saat jam sibuk.
+- **Indikator keberhasilan:** Tidak ada pesanan tercatat hilang tanpa respons pada kategori uji, maksimal < 10% salah arah pada uji 7 hari, staf mampu melakukan *takeover* dan mengaktifkan jeda manual dalam ≤ 1 menit saat latihan singkat, serta persetujuan Elsa tetap bersifat opsional (berhak menghentikan uji coba kapan saja).
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti | Tingkat kepastian |
 |---|---|---|---|
-| SWOT subjektif | S: Mampu memberikan penjelasan teknis yang solutif. W: Perlu adaptasi dalam mengenali kekhawatiran kualitatif customer. O: Solusi TI/AI dapat dikustomisasi. T: Ketakutan customer akan hilangnya personalisasi. | U001, U002 | Laporan diri / Sementara |
-| Attitude | Terbuka untuk mendengar, solutif, dan empatik terhadap kekhawatiran operasional customer. | U001, U002 | Laporan diri / Sementara |
-| Knowledge | Paham konsep pemodelan AI (kustomisasi gaya bahasa) dan protokol eskalasi interaksi manusia. | U002, U004 | Laporan diri / Sementara |
-| Skill | Kemampuan memetakan kebutuhan bisnis, merancang skema *human fallback*, dan menyusun rencana pelatihan staf. | U002, U004 | Laporan diri / Sementara |
-| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | - | - |
-| Karakter, peran, kultur/ko-kultur | Konsultansi solusi teknologi berorientasi pada kepuasan mitra dan keberlanjutan layanan. | U001 | Laporan diri / Sementara |
+| SWOT subjektif | **S:** Solutif merancang konsep *human fallback*.<br>**W:** Sempat membuat klaim kepastian berlebih sebelum sistem diuji (`U002`, `U005`).<br>**O:** Kustomisasi bertahap pada 3 FAQ.<br>**T:** Ketakutan hilangnya sentuhan personal & kegagalan *takeover* di jam sibuk. | `U001–U002`, `U005–U006` | Laporan diri; dikoreksi pada sesi lanjutan |
+| Attitude | Empatik terhadap kekhawatiran relasional pelanggan; belajar menahan klaim mutlak. | `U002`, `U006` | Laporan diri |
+| Knowledge | Memahami mekanisme saring FAQ dan eskalasi, lalu memperinci ketidakpastian operasional (latensi notifikasi & kelalaian staf jam sibuk) pada `U006–U007`. | `U002`, `U004`, `U006–U007` | Diperagakan pada sesi lanjutan |
+| Skill | Merancang alur pelatihan & protokol *timeout* saat staf tidak sempat merespons notifikasi. | `U004`, `U007` | Simulasi teks; sistem nyata belum dibangun |
+| Preferensi/MBTI jika dilaporkan | Tidak dilaporkan | — | Tidak ada data |
+| Karakter, peran, kultur/ko-kultur | Konsultan teknologi yang menjaga kehangatan layanan usaha mitra. | `U001` | Laporan diri |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Mencapai kesepakatan uji coba solusi TI/AI | A: Rasa aman sentuhan personal; K: Kejelasan eskalasi; S: Pelatihan staf | Pertanyaan eksploratif & penjelasan fitur kustomisasi | Elsa menyetujui uji coba tahap awal |
-| Attention | Elsa khawatir otomatisasi merusak personalisasi | A: Menjamin AI hanya menangani pertanyaan umum | Penjelasan penyesuaian gaya bahasa AI & eskalasi | Elsa merespons dengan penurunan defensivitas |
-| Interest | Tertarik dengan efisiensi rekap pesanan otomatis | K: Penjelasan fitur rekap dan input customer | Demonstrasi kustomisasi template pesan | Elsa menanyakan alur pelatihan transisi |
-| Desire | Membutuhkan kepastian saat jam sibuk/pesan kompleks | S: Rancangan protokol notifikasi & *fallback* | Penjelasan skema notifikasi pengambilalihan staf | Elsa menyatakan siap mencoba uji coba |
-| Action | Menjalankan uji coba sistem dan pelatihan staf | A/K/S terintegrasi | Penyusunan modul pelatihan dan pendampingan | Tim Elsa siap mengikuti pelatihan uji coba |
+| Target | Menyepakati uji coba terbatas 7 hari yang aman secara relasi dan operasional | **A:** Rasa aman tanpa klaim berlebihan; **K:** Ketidakpastian & batas AI; **S:** Latihan & cadangan | Discovery alur manual + batas jujur + desain pilot | Elsa memahami risiko dan memilih ikut pilot terbatas |
+| Attention | Khawatir pelanggan merasa asing & staf kesulitan (`AI001`) | Menjawab tanpa menjanjikan hasil sempurna | Pengakuan batas AI + pemisahan FAQ vs keluhan (`U002`, `U006`) | Elsa tenang berdiskusi opsi kecil |
+| Interest | Tertarik penyaringan FAQ tetapi cemas alur transisi staf (`AI002`) | Kejelasan ruang lingkup 3 kategori & pemeriksaan akurasi | Rincian pilot 7 hari + aturan henti (`U006`) | Elsa memeriksa kesiapan stafnya |
+| Desire | Cemas notifikasi eskalasi terlewat saat staf sibuk (`AI003`, `AI006`) | Protokol jeda tunggu & eskalasi cadangan | Balasan jeda jujur + tombol pause jam sibuk + latihan 15 menit (`U007`) | Elsa merasa kendali tetap di tangan staf |
+| Action | Menjalankan simulasi latihan & uji coba 7 hari | Uji *takeover* dan evaluasi H3/H7 | Jadwal latihan singkat di jam sepi | Komitmen uji coba dengan hak berhenti |
 
 # C) Skrip Percakapan
+
+**Transkrip aktual dan sesi lanjutan.** Giliran `U001–U005` / `AI001–AI004` (14 Oktober 2026) dipertahankan persis tanpa mengubah kutipan. Giliran `AI005–AI009` / `U006–U009` (18 Desember 2026) adalah sesi lanjutan menggunakan `kasus_3a_18225049.zip` (Elsa `K3-05`).
+
+## Sesi Awal (14 Oktober 2026)
 
 ### U001 | Tahap: Identifikasi & Rencana Awal
 **Mahasiswa:**  
@@ -137,65 +146,138 @@ Untuk melengkapi evaluasi Sesi 3a ini, silakan sampaikan refleksi akhirmu mengen
 3. Pesan yang disampaikan sangat jelas, mulai dari mekanisme solusi hingga dampak yang akan dirasakan saat implementasi, sehingga Elsa merasa aman dan percaya bahwa layanan usahanya tidak kehilangan sentuhan personal.  
 4. Saya belajar untuk memahami situasi dan keresahan lawan bicara terlebih dahulu sebelum mengajukan solusi agar benar-benar menjawab masalah yang dirasakan. Tindak lanjutnya, saya akan membangun prototipe sistem serta menyusun kurikulum pelatihan staf beserta alokasi durasi tiap materi.
 
+---
+
+## Sesi Lanjutan (18 Desember 2026 — Paket `kasus_3a_18225049.zip`, Elsa `K3-05`)
+
+### AI005 | Tahap: Koreksi Batas Klaim & Diagnosis Ketidakpastian Operasional
+**AI (Fasilitator):**  
+Mari periksa tiga celah dari sesi awal (`U001–U005`) bersama profil resmi **Elsa (`K3-05`)**:
+1. Di `U002` Anda menulis *"tidak akan terasa kaku atau asing bagi pelanggan"*, dan di `U005` Anda mengklaim tujuan *"tercapai dengan sempurna"* padahal sistemnya belum pernah diuji ke pelanggan nyata.
+2. Sasaran pilot masih umum—belum ada durasi, ruang lingkup terbatas, atau *stop rule*.
+3. Diagnosis pada `U003` belum memperinci **ketidakpastian operasional** di toko Elsa (misalnya saat pesan datang bertumpuk atau staf sedang sibuk mengepak pesanan).
+
+Susun pesan koreksi yang jujur kepada Elsa mengenai batas klaim tersebut sekaligus ajukan rancangan **pilot terbatas dengan ukuran keberhasilan dan aturan henti**.
+
+### U006 | Tahap: Koreksi Klaim, Pilot Terbatas, & Diagnosis Ketidakpastian ke Elsa (`K3-05`)
+**Mahasiswa:**  
+"Sa, sebelum kita lanjut nyiapin sistemnya, aku mau koreksi ucapanku tadi ya biar ekspektasinya jujur sejak awal: aku nggak bisa menjamin balasan otomatis itu 100% langsung terasa alami dan sempurna dari hari pertama. Kadang kalau ada gaya bahasa pelanggan yang di luar dugaan atau pertanyaan berantai, balasan otomatis tetap bisa terasa kaku.
+
+Karena ketidakpastian di lapangan pasti ada—misalnya pas jam ramai staf lagi fokus mengepak order sehingga nggak langsung lihat HP, atau pelanggan kirim pesan campur-aduk dalam satu paragraf—aku usul uji cobanya kita perkecil dan batasi saja:
+1. **Ruang lingkup pilot 7 hari:** sistem hanya menjawab **3 kategori FAQ paling aman** (jam buka, daftar produk/harga, dan format pemesanan). Semua pertanyaan stok khusus, tawar-menawar, dan keluhan tetap ditandai untuk balasan manusia.
+2. **Mode aman:** selama 3 hari pertama, draf balasan bisa kita cek bareng tiap malam sebelum diperluas, dan pelanggan tetap tahu mereka bisa ketik `ADMIN` kapan saja kalau butuh bicara langsung dengan staf.
+3. **Aturan henti (*stop rule*):** kalau dalam 3 hari ada ≥ 2 salah paham pelanggan yang bikin canggung atau staf merasa makin repot saat *takeover*, uji coba langsung kita jeda dan kembali ke alur manual dulu. Menurutmu batas pilot seperti ini sudah cukup aman?"
+
+### AI006 | Tahap: Hambatan Baru pada Uji Lanjutan (Kegagalan Eskalasi Saat Jam Sibuk)
+**AI (Pemeran Elsa `K3-05` & Fasilitator):**  
+**Elsa (`K3-05`):** *"Jujur aku justru lebih percaya karena kamu ngakuin di awal kalau balasannya masih bisa terasa kaku, daripada janji sempurna tapi nanti pelanggan kecewa. Pembatasan 3 kategori FAQ dan aturan henti 3 hari itu masuk akal."*
+
+**Kendala Baru di Uji Coba Hari ke-2 (Pengujian Adaptasi Lanjut):**  
+Bayangkan pada hari ke-2 uji coba jam sibuk pukul 16.30, sistem berhasil menyaring pesan kompleks dan mengirim **notifikasi eskalasi** ke HP staf aktif. Namun karena staf aktif lagi sibuk di gudang mengemas paket selama 15 menit tanpa memegang HP, **3 pelanggan menunggu tanpa balasan lanjutan** dan salah satunya mengirim pesan *"Kok jadi bot doang, mana adminnya?"*.  
+Elsa (`K3-05`) menelepon Anda: *"Cecilia, barusan kejadian beneran nih—notifikasinya masuk ke staf tapi stafnya lagi di gudang 15 menit nggak pegang HP, jadi pelanggan ngira dicuekin bot. Kalau gini terus, reputasi ramah kami malah turun. Gimana penyesuaian alur dan pelatihannya sekarang?"*
+
+### U007 | Tahap: Adaptasi Lanjut pada Kegagalan Handover Staf
+**Mahasiswa:**  
+"Terima kasih langsung dikabari pas kejadian, Sa. Berarti mekanisme notifikasi satu arah di `U004` tadi belum cukup karena staf nggak mungkin lihat HP terus saat lagi pegang paket di gudang. Kita langsung ubah tiga bagian sekarang:
+1. **Perbaikan pesan jeda pelanggan:** Begitu sistem meneruskan pesan ke admin, pelanggan langsung dapat satu pesan pengakuan yang jujur waktunya, misalnya: *'Terima kasih sudah menunggu, pesan kakak sudah diteruskan ke admin kami dan akan dibalas maksimal dalam 15 menit. Kalau mendesak, silakan hubungi nomor toko ya.'* Jadi pelanggan tahu ada manusia yang merespons, bukan dicuekin bot.
+2. **Eskalasi cadangan (*timeout 5 menit*):** Kalau notifikasi pertama belum dibuka staf A dalam 5 menit, sistem meneruskan pengingat ke HP cadangan (atau ke kamu/staf B yang sedang berjaga di kasir), atau otomatis menjeda balasan bot di jam sibuk tertentu (*mode jam ramai*) supaya semua chat langsung masuk antrean manual biasa.
+3. **Penyesuaian latihan staf:** Latihan nggak usah nunggu kurikulum panjang—besok pagi di jam sepi cukup simulasi praktik **15 menit** dua skenario saja: cara mengaktifkan tombol jeda saat mau ke gudang, dan cara cek daftar antrean eskalasi saat kembali ke meja.
+
+Untuk sementara sore ini, aku sarankan aktifkan jeda otomatis dulu di jam sibuk sampai pesan jeda dan pengingat 5 menit itu selesai kita pasang dan tes berdua besok pagi. Menurutmu penyesuaian ini menjawab masalah tadi?"
+
+### AI007 | Tahap: Respons Elsa (`K3-05`) atas Adaptasi
+**AI (Pemeran Elsa `K3-05`):**  
+**Elsa (`K3-05`):** *"Iya, pesan tunggu maksimal 15 menit sama tombol jeda pas staf ke gudang itu jauh lebih masuk akal. Dan latihan praktis 15 menit dua skenario di jam sepi besok pagi juga nggak bikin staf terbebani. Sore ini kita jeda dulu di jam ramai, besok pagi kita tes bareng tombol jeda dan eskalasi 5 menitnya."*
+
+### AI008 | Tahap: Refleksi Transfer dengan Penyesuaian Khusus
+**AI (Fasilitator):**  
+Untuk menutup sesi lanjutan Sesi 3a:
+1. Apa pelajaran paling penting dari koreksi klaim (`U006`) dan kegagalan notifikasi saat staf di gudang (`U007`)?
+2. Jika pendekatan yang sama ingin Anda **transfer ke jenis usaha/klien berbeda** (misalnya usaha berorientasi kecepatan/pragmatis atau klinik/layanan berisiko tinggi), **penyesuaian khusus apa yang wajib dilakukan**, dan kapan solusi AI justru tidak layak dipakai?
+3. Konfirmasi ringkasan sesi.
+
+### U008 | Tahap: Transfer Khusus, Koreksi Klaim, & Konfirmasi Awal
+**Mahasiswa:**  
+1. **Pelajaran dari koreksi klaim & kegagalan operasional:** Menjanjikan *"tidak kaku"* dan *"sempurna"* sebelum sistem diuji justru merusak kredibilitas saat masalah pertama muncul; sebaliknya, mengakui batas sejak awal dan menyiapkan *stop rule* menjaga kepercayaan klien. Selain itu, desain teknis di kertas (*notifikasi ke staf aktif*) selalu perlu diuji terhadap kondisi fisik kerja nyata (tangan kotor/sedang di gudang, mirip temuan *hidden concern* Pak Yanto di `week-07.qmd`).
+2. **Transfer lintas situasi dengan penyesuaian khusus:**
+   - **Jika ditransfer ke pengelola usaha pragmatis/berorientasi kecepatan (seperti Fajar `K3-06`):** ringkas pembukaan dari penjelasan empatik menjadi 1 paragraf dampak operasional dan langsung masuk ke uji coba baseline + prosedur jeda darurat offline, tanpa mengurangi kejujuran batas risiko.
+   - **Jika ditransfer ke layanan berisiko tinggi (seperti konsultasi kesehatan/keuangan/keluhan sensitif):** fitur jawaban otomatis tidak boleh dipakai untuk mengambil keputusan atau menenangkan emosi keluhan; AI dibatasi hanya sebagai pencatat antrean awal dan pengarah langsung ke petugas manusia (*human-first*).
+   - **Kapan AI tidak layak dipakai:** jika volume pertanyaan masih sedikit (< 10–15 pesan/hari) atau mayoritas pesan bersifat unik/kustom—solusi template balas cepat bawaan WhatsApp atau formulir sederhana jauh lebih tepat daripada sistem AI.
+
+### AI009 | Tahap: Konfirmasi Akhir
+**AI (Fasilitator):**  
+Silakan konfirmasi apakah seluruh data identitas, transkrip sesi awal dan lanjutan, serta refleksi sudah sesuai.
+
+### U009 | Tahap: Konfirmasi Akhir
+**Mahasiswa:**  
+Saya konfirmasi seluruh data (`Cecilia Maura Ciptami P`, NIM `18225049`, kelas `K1`, target `Elsa K3-05`), transkrip `U001–U005` dan `U006–U008`, pencabutan klaim mutlak sebelumnya, serta refleksi batas transfer sudah sesuai.
+
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan menawarkan solusi TI/AI dan mencapai kesepakatan uji coba konkret tercapai secara sempurna. Elsa berkomitmen melakukan uji coba dengan jaminan skema pelatihan dan jalur eskalasi ke staf manusia.
+**Status pencapaian tujuan:** **Tercapai secara simulasi dengan batas kejujuran klaim.** Klaim berlebihan pada `U002`/`U005` telah dicabut (`U006`), ruang lingkup pilot dibatasi menjadi 7 hari untuk 3 kategori FAQ dengan *stop rule* 3 hari, dan mekanisme *handover* yang gagal saat staf di gudang diadaptasi menjadi pesan jeda 15 menit, eskalasi cadangan 5 menit, tombol jeda jam ramai, serta latihan praktis 15 menit (`U007`). Sistem nyata belum dibangun atau diuji ke pelanggan sesungguhnya.
 
-| Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
+| Unsur | Awal (`U001–U005`) | Akhir (`U006–U008`) | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | S: Teliti menjaga kualitas layanan<br>W: Khawatir personalisasi hilang<br>O: Penggunaan AI kustom & rekap otomatis<br>T: Takut pesanan tercecer & staf panik | S: Yakin mengadopsi otomatisasi kustom<br>W: Terbantu lewat modul pendampingan<br>O: Efisiensi operasional tanpa kehilang sentuhan personal<br>T: Kekhawatiran salah jawab teratasi via *fallback* | U001 → U005 | Simulasi percakapan solusi bisnis |
-| Attitude | Cemas dan defensif terhadap otomatisasi karena takut kehilangan personalisasi | Percaya, tenang, dan antusias untuk melakukan uji coba sistem | U001 → U005 | Laporan simulasi |
-| Knowledge | Belum tahu alur pengambilalihan percakapan dari AI ke manusia | Paham mekanisme penyaringan pertanyaan umum dan notifikasi eskalasi | U002 → U005 | Laporan simulasi |
-| Skill | Belum terbiasa mengoperasikan sistem otomatisasi | Siap mengikuti pelatihan pengambilan alih (*takeover*) dan *troubleshooting* | U004 → U005 | Demonstrasi simulasi |
+| Kesimpulan SWOT | **W:** Belum memetakan ketidakpastian operasional; ada klaim mutlak *"tidak kaku / sempurna"*. | **S:** Jujur mengakui batas sejak awal & siap *stop rule*.<br>**W:** Latensi staf di gudang tertangani lewat eskalasi cadangan 5 menit & tombol jeda.<br>**T:** Risiko pelanggan merasa diabaikan dimitigasi dengan pesan waktu tunggu eksplisit. | `U002`, `U005–U007` | Simulasi teks dengan `K3-05` |
+| Attitude | Cemas kehilangan sentuhan personal (`AI001`). | Mengapresiasi kejujuran batas AI dan siap uji terbatas 3 FAQ (`AI006–AI007`). | `AI001`, `AI006–AI007` | Respons tokoh simulasi fiktif |
+| Knowledge | Paham prinsip saring FAQ, belum rinci soal gagal tangkap notifikasi staf. | Memahami batas otomasi, risiko jeda staf 15 menit, serta kondisi di mana AI tidak diperlukan (`U006–U008`). | `U006–U008` | Demonstrasi tertulis dalam simulasi |
+| Skill | Menawarkan kurikulum umum di `U004`. | Merancang protokol jeda 15 menit, *timeout* 5 menit, tombol jeda, dan latihan praktis 15 menit dua skenario (`U007`). | `U004`, `U007` | Simulasi teks; sistem & pelatihan nyata belum dilaksanakan |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U002 | Status Awal: Khawatir personalisasi hilang (Elsa) | "Untuk respons dari ai sendiri dapat dimodifikasi sesuai dengan gaya bahasa kamu..." | Elsa jauh lebih tenang dan menanyakan alur pelatihan transisi (*AI002*) | A membaik (rasa aman), K membaik (paham mekanisme eskalasi) | Menjelaskan skema kustomisasi dan *human-in-the-loop* |
-| U004 | Status Uji Ulang: Cemas pesan kompleks di jam sibuk | "AI bisa dilatih untuk hanya menjawab pertanyaan sering ditanyakan... memberikan notifikasi kepada staf... pelatihan darurat..." | Elsa merasa sangat tenang dan sepakat memulai uji coba (*AI004*) | S terkonfirmasi melalui komitmen skema pelatihan dan *fallback* | Menyusun kurikulum pelatihan & penanganan darurat |
+| `U002 → AI002` | Elsa takut kehilangan sentuhan personal (`AI001`) | Menjelaskan penyesuaian gaya bahasa & eskalasi, namun melebihkan klaim *"tidak kaku/asing"* (`U002`) | Elsa lebih tenang dan menanyakan pelatihan (`AI002`) | *Attitude* melunak, tetapi ketepatan batas klaim belum terjaga | Klaim berlebihan dicabut & diganti batas jujur pada `U006` |
+| `U006 → AI006` | Perlu menguji kepercayaan dengan ekspektasi realistis & ketidakpastian operasional | Mencabut klaim *"sempurna"*, mengusulkan pilot 7 hari 3 kategori FAQ, mode cek malam, dan *stop rule* (`U006`) | Elsa menyatakan *"justru lebih percaya karena kamu ngakuin di awal"* dan setuju batas pilot (`AI006`) | *Attitude & Knowledge*: kepercayaan tumbuh dari transparansi risiko | Siap menghadapi kendala nyata saat staf jauh dari HP |
+| `U007 → AI007` | Hari ke-2 jam sibuk: staf di gudang 15 menit melewatkan 3 notifikasi eskalasi (`AI006`) | Mengubah ke pesan tunggu 15 menit bagi pelanggan, *timeout* 5 menit ke cadangan, tombol jeda jam ramai, dan drill 15 menit (`U007`) | Elsa setuju jeda sementara sore ini dan tes berdua besok pagi (`AI007`) | *Skill* adaptasi operasional teruji terhadap umpan balik | Menghentikan otomasi saat jam sibuk sampai perbaikan teruji |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U002 | Jaminan kustomisasi gaya bahasa agar interaksi tetap familiar | Elsa langsung merasa tenang dan menurunkan defensivitas | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Menjawab ketakutan Elsa akan hilangnya kehangatan layanan |
-| U004 | Skema notifikasi dan pengajaran *troubleshooting* agar staf tidak panik | Elsa menyatakan sangat tenang dan menyetujui uji coba | Rasa Aman: Sangat Tinggi<br>Kepercayaan: Sangat Tinggi<br>Keterbukaan: Tinggi | Mendorong keputusan adopsi teknologi secara sukarela |
+| `U006` | Kejujuran mengakui kemungkinan balasan kaku dan memberi hak henti (*stop rule*) penuh kepada mitra (`U006`) | Elsa menyatakan lebih percaya karena tidak diberi janji manis (`AI006`) | Kepercayaan & rasa aman: Sedang → Tinggi | Membuktikan transparansi batas lebih menjaga relasi jangka panjang daripada janji sempurna |
+| `U007` | Memprioritaskan reputasi ramah toko dengan menyarankan jeda sementara di jam sibuk daripada memaksakan sistem yang belum siap (`U007`) | Elsa merasa terlindungi operasionalnya dan setuju tes ulang besok pagi (`AI007`) | Keterbukaan & kolaborasi: Tinggi | Menjaga kepemilikan keputusan di pihak mitra; simulasi teks |
 
 ## Uji ulang dan pembelajaran
 
-- **Stimulus sejenis:** Kecemasan staf mengenai penanganan pesan kompleks pada jam sibuk di era transisi.
-- **Respons awal vs uji ulang:** Pada respons awal, mahasiswa menjelaskan prinsip eskalasi umum; pada uji ulang, mahasiswa memberikan rincian prosedur notifikasi otomatis, *troubleshooting*, dan kurikulum pelatihan penanganan darurat.
-- **Indikator perbaikan:** Kesepakatan uji coba secara utuh dengan keyakinan tinggi dari pihak customer.
-- **Transfer dan keterbatasan:** Sangat aplikatif untuk konsultasi adopsi teknologi UMKM; batas bukti berbasis simulasi teks.
+| Unsur | Bukti/uraian |
+|---|---|
+| Hambatan lanjutan | Hari ke-2 uji coba jam sibuk: staf di gudang 15 menit melewatkan 3 notifikasi eskalasi sehingga pelanggan merasa diabaikan bot (`AI006`). |
+| Respons awal (`U004`) vs uji ulang (`U007`) | **Awal (`U004`):** notifikasi tunggal ke staf aktif + kurikulum umum.<br>**Uji ulang (`U007`):** pesan jeda jujur 15 menit ke pelanggan + *timeout* 5 menit ke HP cadangan + tombol jeda jam ramai + latihan praktis 15 menit 2 skenario + jeda sementara sore ini. |
+| Indikator perbaikan | Staf mampu mengaktifkan tombol jeda ≤1 menit & pesan eskalasi tidak terlewat >5 menit pada tes besok pagi (`U007–AI007`). |
+| Transfer dan keterbatasan | Penyesuaian khusus dijelaskan untuk klien pragmatis (`K3-06`), layanan berisiko tinggi (*human-first*), dan volume pesan rendah (<10–15/hari, lebih baik tanpa AI) (`U008`). |
 
 ## Penilaian enam dimensi
 
-| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan |
-|---|---|---|---|
-| Tujuan dan konteks | 4 | **U001 & U005:** *"Selama ini memangnya mekanisme menjawab pertanyaan customer dan merekap pesanan customer dilakukan dengan cara apa?"* | Sangat jelas menggali konteks operasional sebelum menawarkan solusi dan mencapai kesepakatan uji coba. |
-| Persepsi dan validasi profil/status | 4 | **U003:** (Refleksi revisi profil target dari dugaan awal kurang kelola waktu menjadi kebutuhan rasa aman layanan personal `ISFJ`) | Menunjukkan validasi tajam atas motif kehati-hatian Elsa dalam menjaga hubungan pelanggan. |
-| Pemilihan dan urutan repertoar | 4 | **U002 & U004:** *"untuk respons dari AI sendiri dapat disesuaikan dengan gaya bahasa kamu biasanya... pertanyaan repetitif akan dikembalikan lagi ke penjualnya..."* | Urutan penyampaian terstruktur dari prinsip kustomisasi hingga penanganan krisis jam sibuk. |
-| Eksekusi jelas, peduli dan konsisten | 4 | **U002:** *"pelanggan akan tetap bisa merasakan interaksi yang familiar kok."* | Bahasa empatik, jelas, solutif, dan mengutamakan rasa aman *customer*. |
-| Evaluasi dan adaptasi | 4 | **U004 & U005:** (Menyusun notifikasi pengambilalihan staf, panduan *troubleshooting*, dan kurikulum pelatihan transisi) | Mengadaptasi penjelasan teknis menjadi protokol operasional yang menenangkan staf. |
-| Refleksi dan lesson learned | 4 | **U005:** *"memahami situasi dan keresahan lawan bicara terlebih dahulu sebelum mengajukan solusi..."* | Refleksi analitis-konsultatif yang kuat mengenai pentingnya empati dalam penawaran TI/AI. |
+Evaluasi berikut adalah **penilaian diri mahasiswa setelah sesi lanjutan**, dipisahkan dari nilai resmi dosen sebelumnya (`3, 3, 3, 2, 3, 3 = 70,83/100`). Penetapan akhir tetap berada pada dosen.
 
-*Catatan penilaian:* Total skor = 24 / 24 × 100 = **100**. Skor usulan AI untuk moderasi dosen.
+| Dimensi | Skor 1–4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
+|---|:---:|---|---|
+| Tujuan dan konteks | 4 | **U006:** pilot 7 hari, 3 kategori FAQ, mode cek malam, *stop rule* (≥2 salah paham/staf terbebani → jeda manual). | Sasaran pilot kini terukur, terbatas risikonya, dan selaras dengan layanan personal Elsa. |
+| Persepsi dan validasi profil/status | 4 | **U003, U006:** merinci ketidakpastian operasional (tumpukan pesan saat staf di gudang, pesan campur-aduk) di luar profil `K3-05`. | Diagnosis mencakup dimensi relasional sekaligus risiko operasional di lapangan. |
+| Pemilihan dan urutan repertoar | 4 | **U001, U006–U007:** gali alur manual → batasi klaim & 3 FAQ → adaptasi protokol *timeout* 5 menit & tombol jeda dari hasil kejadian hari ke-2. | Urutan dan pilihan repertoar diadaptasi langsung berdasarkan kendala pengguna. |
+| Eksekusi jelas, peduli dan konsisten | 3 | **U006–U007:** mencabut klaim mutlak di `U002`/`U005`, menjaga nada empatik dan hak jeda; diberi skor 3 karena catatan sesi awal memuat inkonsistensi klaim yang baru dikoreksi di sesi lanjutan dan sistem belum diuji langsung. | Ketepatan batas klaim dan kepedulian operasional konsisten pada sesi lanjutan. |
+| Evaluasi dan adaptasi | 4 | **U007–AI007:** merespons kegagalan notifikasi saat staf di gudang dengan 3 perbaikan teknis + saran jeda sementara sebelum tes ulang. | Evaluasi kesalahan desain awal menghasilkan adaptasi prosedur yang realistis. |
+| Refleksi dan lesson learned | 4 | **U008:** pelajaran kejujuran klaim vs kepercayaan mitra, kaitan dengan `week-07` (Pak Yanto), serta 3 skenario transfer & kondisi kapan AI ditolak. | Refleksi terhubung ke episode dan memetakan penyesuaian transfer secara spesifik. |
+
+*Catatan penilaian:* Usulan evaluasi diri = 23 / 24 × 100 = **95,83** (bukan nilai resmi; menunggu moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira Elsa kelabakan mengelola waktu (`U001`); ternyata Elsa sangat berhati-hati agar kualitas hubungan personal dengan pelanggan tidak turun (`AI001`, `U003`).
-- **Stimulus efektif/tidak efektif:** Penjelasan rincian mekanis (*how-it-works*) dan penjaminan *human fallback* sangat efektif; klaim umum tanpa rincian cara kerja tidak efektif (`U005`).
-- **Perubahan ASK diri:** Menjadi konsultan yang lebih mendengarkan lebih dulu, empatik, dan terstruktur dalam menyusun solusi teknis.
-- **Pelajaran utama:** Selalu pahami konteks dan keresahan terdalam klien sebelum menyodorkan fitur teknologi.
+- **Dugaan dan klaim yang dikoreksi:** Mencabut klaim *"tidak akan terasa kaku/asing"* (`U002`) dan *"tercapai sempurna"* (`U005`). Mengakui keterbatasan sejak awal justru meningkatkan kepercayaan Elsa (`AI006`).
+- **Stimulus efektif dan tidak efektif:** Pengakuan batas jujur, pilot 3 FAQ, *stop rule*, dan simulasi singkat 15 menit terbukti efektif; sebaliknya, janji kepastian sebelum uji coba dan notifikasi satu arah ke staf yang sibuk bekerja fisik tidak efektif.
+- **Pertumbuhan ASK/SWOT diri:** Lebih peka pada keterbatasan fisik pengguna (*handover* saat staf tidak pegang HP) dan lebih disiplin membatasi klaim teknis.
+- **Pelajaran utama:** Keberhasilan solusi TI/AI bagi usaha yang mengutamakan relasi tidak diukur dari canggihnya fitur otomatis, melainkan dari kejelasan kapan sistem harus berhenti dan menyerahkan kendali kepada manusia.
 
 ## Tindak lanjut dan batas bukti
 
-1. **Langkah konkret:** Membangun prototipe sistem dan menyusun kurikulum pelatihan staf (materi *takeover*, *troubleshooting*, dan durasi per modul).
-2. **Waktu & Dukungan:** Pendampingan intensif selama masa transisi uji coba.
-3. **Indikator:** Staf mahir melakukan *takeover* percakapan dan tidak ada pesanan tercecer.
-4. **Batas bukti & konfirmasi:** Simulasi berbasis teks dengan tokoh fiktif Elsa (`K3-05`); konfirmasi tercatat pada `U005` (14 Oktober 2026).
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator keberhasilan | Status |
+|---|---|---|---|---|---|
+| Jeda otomasi sementara di jam sibuk & pemasangan pesan tunggu + *timeout* 5 menit | Cecilia & Elsa (`K3-05`, simulasi) | Sore hari ke-2 s.d. besok pagi | Akses pengaturan kanal & HP cadangan | Pelanggan mendapat estimasi 15 menit & pengingat masuk ke HP cadangan bila >5 menit | Disepakati dalam simulasi (`AI007`) |
+| Simulasi latihan praktis 15 menit (2 skenario) di jam sepi | Cecilia & staf Elsa | Besok pagi sebelum jam buka | Tombol jeda manual & daftar antrean eskalasi | Staf mengaktifkan jeda ≤1 menit dan mengambil alih eskalasi dengan benar | Rencana dalam simulasi |
+
+**Batas bukti & konfirmasi:** Transkrip merekam simulasi teks dengan tokoh fiktif Elsa (`K3-05`); sistem otomatisasi dan uji coba pelanggan nyata belum dilaksanakan. Konfirmasi tercatat pada `U005` (14 Oktober 2026) dan `U009` (18 Desember 2026).
 
 {{< include "../../includes/uts-penilaian.md" >}}
