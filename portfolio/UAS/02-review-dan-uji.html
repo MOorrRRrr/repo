@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-83370a0b36ae711d5a02906806056d40.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -231,13 +231,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Negosiasi Banyak Pihak</span></a>
+ <span class="menu-text">Multi-Person Negotiation Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Deliberasi Komunitas</span></a>
+ <span class="menu-text">Community Communication Challenge</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -269,8 +269,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#ringkasan-review-temuan-uji-awal-dan-revisi" id="toc-ringkasan-review-temuan-uji-awal-dan-revisi" class="nav-link active" data-scroll-target="#ringkasan-review-temuan-uji-awal-dan-revisi">Ringkasan review, temuan uji awal, dan revisi</a></li>
+  <li><a href="#status-uji-pengguna-independen-pre-test-vs-post-test" id="toc-status-uji-pengguna-independen-pre-test-vs-post-test" class="nav-link" data-scroll-target="#status-uji-pengguna-independen-pre-test-vs-post-test">Status uji pengguna independen (<em>pre-test</em> vs <em>post-test</em>)</a></li>
+  <li><a href="#sumber-yang-diperiksa-deklarasi-ai" id="toc-sumber-yang-diperiksa-deklarasi-ai" class="nav-link" data-scroll-target="#sumber-yang-diperiksa-deklarasi-ai">Sumber yang diperiksa &amp; deklarasi AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,34 +303,59 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>K-L02</code>, <code>S-L02</code>, <code>P-L02</code> pada <a href="https://github.com/ambreluee/kipp-triune-academic-commons" class="uri">https://github.com/ambreluee/kipp-triune-academic-commons</a>.</p>
+<p><strong>ID artefak, PR, dan commit terkait:</strong> Kepengarangan <strong><code>S-L02</code></strong> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/52"><code>PR #52</code></a>, head <a href="https://github.com/ambreluee/kipp-triune-academic-commons/commit/b1d9249a6fd75caa694ba04f310ff135e70fd30c"><code>b1d9249a</code></a>); kontribusi review pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/46"><code>PR #46</code></a> dan <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286"><code>PR #63</code></a> (diterapkan di <a href="https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18"><code>#71</code></a>).</p>
+<section id="ringkasan-review-temuan-uji-awal-dan-revisi" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-review-temuan-uji-awal-dan-revisi">Ringkasan review, temuan uji awal, dan revisi</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th>Bukti</th>
-<th>Temuan/masukan</th>
-<th>Tindakan dan hasil revisi</th>
-<th>Kontributor dan tautan</th>
+<th>Temuan / Masukan</th>
+<th>Tindakan &amp; Hasil Revisi</th>
+<th>Kontributor &amp; Tautan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Review lintas tim</strong></td>
-<td>Peninjau meminta penegasan bahwa contoh 15,4% (90 positif benar dari 585 total positif) adalah ilustrasi mekanisme, bukan hasil eksperimen peserta nyata, serta memperjelas siapa sasaran primer vs sekunder.</td>
-<td>Menambahkan kalimat eksplisit di <a href="../../portfolio/UAS/Paper.html">Paper.qmd</a> bahwa contoh tersebut bersifat sintetis/ilustratif dan memisahkan sasaran primer (mahasiswa) dari sasaran sekunder (pengajar).</td>
-<td>Tim 02 &amp; peninjau kelas K-01</td>
+<td><strong>Pemeriksaan kunci &amp; verifikasi manual (<code>S-L02</code> Langkah 4–6)</strong></td>
+<td>Saat menguji AI membuat draf soal pilihan ganda Teorema Bayes (prevalensi 1%, sensitivitas 90%, positif palsu 5%), AI menghasilkan kunci <strong><code>18%</code></strong> (<code>0,009 / 0,05</code>), yang justru merupakan kesalahan penyebut <code>M3</code> (hanya memakai positif palsu, bukan <code>P(B)</code> total).</td>
+<td>Mengoreksi kunci secara manual menjadi <strong><code>15,4%</code></strong> (<code>90 / 585</code>) dengan frekuensi alami 10.000 orang dan mendokumentasikan kasus tersebut di bagian <em>Troubleshooting</em> <code>01-02-02-s-l02.qmd</code> sebagai alasan wajibnya pemeriksaan manusia.</td>
+<td>Cecilia Maura (<code>MOorrRRrr</code>) — <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/52"><code>PR #52</code></a> (<code>b1d9249a</code>)</td>
 </tr>
 <tr class="even">
-<td><strong>Uji pengguna di luar tim</strong></td>
-<td>Dua rekan mahasiswa di luar Tim 02 mencoba membaca alur soal paralel (tes penyakit → filter <em>phishing</em>). Keduanya paham cara membedakan penyebut (585 vs 100), tetapi merasa istilah <em>probabilitas posterior</em> terlalu cepat muncul tanpa contoh angka.</td>
-<td>Menempatkan contoh angka 10.000 orang di bagian <em>Attention</em> sebelum definisi teknis dan menegaskan bahwa dugaan miskonsepsi diperlakukan sebagai hipotesis, bukan label tetap.</td>
-<td>Tim 02 (Cecilia Maura — 18225049)</td>
+<td><strong>Review lintas artefak (<code>PR #46</code> &amp; <code>PR #63</code>)</strong></td>
+<td>Pada diskusi <code>LP-01</code> (<code>PR #63</code>) dan <code>PR #46</code>, diperlukan kejelasan rujukan sumber belajar serta keterlacakan alur dari diagnosis konsep ke latihan.</td>
+<td>Mengajukan masukan dan usulan sumber pada <code>PR #63</code> (<code>discussion_r4819825286</code>) dan meninjau <code>PR #46</code>; usulan sumber pada <code>#63</code> diterapkan melalui <code>PR #71</code> (<code>7db754dc</code>). <em>(Catatan: peran pada <code>LP-01</code> adalah reviewer, bukan penulis <code>LP-01</code>)</em>.</td>
+<td>Cecilia Maura (<code>MOorrRRrr</code>), Orkhan (<code>vescentongit</code>), Rosianna, &amp; Winda — <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/63#discussion_r4819825286"><code>#63</code></a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/commit/7db754dc1f8bc8aeb3e3104d97e9fea6dd9f5e18"><code>#71</code></a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/46"><code>#46</code></a></td>
+</tr>
+<tr class="odd">
+<td><strong>Review naskah promosi TAIDA (<code>Paper.qmd</code> &amp; <code>Slide.qmd</code>)</strong></td>
+<td>Peninjau meminta penegasan bahwa angka <code>15,4%</code> (<code>90 / 585</code>) adalah <strong>ilustrasi mekanisme sintetis</strong> (bukan data uji peserta nyata), serta pemisahan tegas antara sasaran primer (mahasiswa) dan sasaran sekunder (pengajar).</td>
+<td>Menambahkan pernyataan eksplisit di <a href="../../portfolio/UAS/Paper.html">Paper.qmd</a> dan <a href="../../portfolio/UAS/Slide.html">Slide.qmd</a> bahwa contoh bersifat sintetis/ilustratif, status artefak adalah draf formatif, dan pengajar adalah sasaran sekunder.</td>
+<td>Tim 02 &amp; peninjau kelas K1</td>
+</tr>
+<tr class="even">
+<td><strong>Uji pembaca awal atas keterbacaan alur (<code>Paper.qmd</code>)</strong></td>
+<td>Dua rekan mahasiswa di luar Tim 02 membaca alur soal paralel (tes penyakit → filter <em>phishing</em>). Keduanya mampu membedakan penyebut (<code>585</code> vs <code>100</code>), tetapi merasa istilah <em>probabilitas posterior</em> muncul terlalu cepat sebelum contoh angka konkret.</td>
+<td>Menempatkan contoh frekuensi alami <strong>10.000 orang</strong> (<code>90</code> positif benar vs <code>495</code> positif palsu) pada bagian <em>Attention</em> sebelum definisi teknis, dan menegaskan dugaan miskonsepsi sebagai hipotesis, bukan label tetap. <strong>Batas uji:</strong> baru berupa uji keterbacaan alur, <strong>belum</strong> mencakup uji <em>pre-test/post-test</em> berjeda 2 hari untuk mengukur perubahan skor belajar nyata.</td>
+<td>Cecilia Maura (<code>18225049</code>) &amp; dua pembaca luar Tim 02</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Sumber yang diperiksa &amp; Deklarasi AI:</strong> - <strong>Sumber rujukan:</strong> Flavell (1979) dan Roediger &amp; Karpicke (2006) diperiksa langsung untuk akurasi sitasi pada <a href="../../portfolio/UAS/Paper.html">Paper.qmd</a>. - <strong>Deklarasi AI:</strong> AI digunakan sebagai kopilot penyuntingan struktur kalimat pada <em>Paper</em> dan <em>Slide</em> agar sesuai kerangka TAIDA. Keluaran AI yang mengklaim peningkatan skor belajar secara empiris ditolak karena belum ada pengujian pengguna skala penuh. Tidak ada data pribadi pengguna atau materi berhak cipta tanpa izin yang diunggah ke AI.</p>
+</section>
+<section id="status-uji-pengguna-independen-pre-test-vs-post-test" class="level2">
+<h2 class="anchored" data-anchor-id="status-uji-pengguna-independen-pre-test-vs-post-test">Status uji pengguna independen (<em>pre-test</em> vs <em>post-test</em>)</h2>
+<p><strong>Kejujuran batas bukti:</strong> Hingga 18 Desember 2026, efektivitas empiris <code>S-L02</code> dalam menaikkan skor <em>post-test</em> paralel (<code>Set B</code>) setelah jeda 2 hari dan menurunkan jumlah kode miskonsepsi <code>M1–M6</code> <strong>belum diuji pada peserta nyata secara terukur</strong>. Langkah evaluasi berikutnya adalah meminta minimal 2–3 mahasiswa di luar Tim 02 mengerjakan <em>Set A</em> (pre-test 15 menit) secara mandiri tanpa melihat kunci, melakukan jeda belajar ulang 2 hari, lalu mengerjakan <em>Set B</em> (<em>phishing</em>, 15 menit) untuk memperoleh data skor dan pola miskonsepsi yang nyata.</p>
+</section>
+<section id="sumber-yang-diperiksa-deklarasi-ai" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-yang-diperiksa-deklarasi-ai">Sumber yang diperiksa &amp; deklarasi AI</h2>
+<ul>
+<li><strong>Sumber rujukan:</strong> Flavell (1979) dan Roediger &amp; Karpicke (2006) diperiksa langsung untuk akurasi sitasi pada <a href="../../portfolio/UAS/Paper.html">Paper.qmd</a>; seluruh perhitungan probabilitas bersyarat (<code>Set A</code>: <code>90/585 ≈ 15,4%</code> dan <code>66,7%</code>; <code>Set B</code>: <code>160/1.140 ≈ 14,0%</code> dan <code>47,1%</code>) dihitung ulang secara manual.</li>
+<li><strong>Deklarasi AI:</strong> Pada <code>S-L02</code>, AI digunakan secara terbatas untuk membantu menyusun draf soal pilihan ganda dan distraktor berbasis daftar <code>M1–M6</code>. Keluaran kunci AI yang salah (<code>18%</code> untuk soal A3) <strong>ditolak dan dikoreksi</strong> menjadi <code>15,4%</code>. Pada <a href="../../portfolio/UAS/Paper.html">Paper.qmd</a> dan <a href="../../portfolio/UAS/Slide.html">Slide.qmd</a>, AI dipakai untuk menyunting struktur kalimat agar selaras dengan TAIDA; seluruh klaim yang menyatakan artefak sudah terbukti efektif secara empiris ditolak karena uji <em>pre/post</em> belum dilaksanakan. Tidak ada data pribadi mahasiswa atau salinan utuh slide dosen yang diunggah ke AI.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
